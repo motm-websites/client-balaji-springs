@@ -1,0 +1,2562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<style>img,svg,video{max-width:100%;height:auto;display:block}</style>
+<meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Balaji Springs — Industry Spring Solutions for Manufacturers &amp; OEMs</title>
+  <meta name="description" content="Balaji Springs supplies compression, extension, torsion, double-torsion, and custom springs for manufacturers and OEMs across agriculture, automotive, garage doors, industrial machinery, and more. Submit a technical enquiry to discuss your application.">
+  <meta name="theme-color" content="#646263">
+  <meta property="og:title" content="Balaji Springs — Industry Spring Solutions for Manufacturers &amp; OEMs">
+  <meta property="og:description" content="Balaji Springs supplies compression, extension, torsion, double-torsion, and custom springs for manufacturers and OEMs across agriculture, automotive, garage doors, industrial machinery, and more.">
+  <meta property="og:type" content="website">
+  <!-- DEPLOY STEP: replace these two og tags with absolute live URL -->
+  <meta property="og:url" content="">
+  <meta property="og:image" content="">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* ─── TOKENS ─────────────────────────────────────────────────────── */
+    :root {
+      --brand-bg: #ffffff;
+      --brand-fg: #111111;
+      --brand-accent: #646263;
+      --brand-accent-2: #ee2024;
+      --font-display: 'Space Grotesk', system-ui, sans-serif;
+      --font-body: 'Inter', system-ui, sans-serif;
+
+      /* Derived palette */
+      --canvas: #f8f7f6;
+      --panel: #ffffff;
+      --panel-alt: #f2f1ef;
+      --border: #e2e0de;
+      --border-strong: #c8c5c2;
+      --text-primary: #111111;
+      --text-secondary: #4a4846;
+      --text-muted: #7a7775;
+      --accent: #646263;
+      --accent-hover: #4e4d4c;
+      --accent-2: #ee2024;
+      --accent-2-hover: #c8181c;
+      --accent-muted: rgba(100,98,99,0.12);
+
+      /* Spacing scale */
+      --space-xs: 0.5rem;
+      --space-sm: 1rem;
+      --space-md: 1.5rem;
+      --space-lg: 2.5rem;
+      --space-xl: 4rem;
+      --space-2xl: 6rem;
+      --space-3xl: 8rem;
+
+      /* Easing */
+      --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+
+      /* Transitions */
+      --t-fast: 180ms;
+      --t-mid: 320ms;
+      --t-slow: 500ms;
+    }
+
+    /* ─── RESET ──────────────────────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { overflow-x: clip; scroll-behavior: smooth; }
+    body {
+      overflow-x: clip;
+      background: var(--canvas);
+      color: var(--text-primary);
+      font-family: var(--font-body);
+      font-size: 1rem;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    img, svg, video { max-width: 100%; height: auto; display: block; }
+    a { color: inherit; text-decoration: none; }
+    ul { list-style: none; }
+
+    /* ─── SKIP LINK ──────────────────────────────────────────────────── */
+    .skip-link {
+      position: absolute;
+      top: -100%;
+      left: 1rem;
+      z-index: 9999;
+      background: var(--accent);
+      color: #fff;
+      padding: 0.5rem 1rem;
+      border-radius: 4px;
+      font-size: 0.875rem;
+      font-family: var(--font-body);
+      transition: top var(--t-fast);
+    }
+    .skip-link:focus { top: 1rem; }
+
+    /* ─── TYPOGRAPHY ─────────────────────────────────────────────────── */
+    h1, h2, h3, h4 { font-family: var(--font-display); line-height: 1.18; letter-spacing: -0.02em; }
+    h1 { font-size: clamp(2rem, 5vw, 3.25rem); font-weight: 700; }
+    h2 { font-size: clamp(1.6rem, 3.5vw, 2.4rem); font-weight: 700; }
+    h3 { font-size: clamp(1.15rem, 2vw, 1.45rem); font-weight: 600; }
+    h4 { font-size: 1rem; font-weight: 600; letter-spacing: 0; }
+    p { max-width: 72ch; }
+    .kicker {
+      display: inline-block;
+      font-family: var(--font-body);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.75rem;
+    }
+
+    /* ─── BUTTONS ────────────────────────────────────────────────────── */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.75rem 1.75rem;
+      border-radius: 4px;
+      font-family: var(--font-body);
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: none;
+      transition: background var(--t-fast) var(--ease-out),
+                  color var(--t-fast) var(--ease-out),
+                  box-shadow var(--t-fast) var(--ease-out),
+                  transform var(--t-fast) var(--ease-out);
+      text-shadow: none;
+      white-space: nowrap;
+    }
+    .btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    .btn:active { transform: translateY(1px); }
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+    }
+    .btn-primary:hover { background: var(--accent-hover); box-shadow: 0 4px 16px rgba(100,98,99,0.22); }
+    .btn-secondary {
+      background: transparent;
+      color: var(--accent);
+      border: 1.5px solid var(--accent);
+    }
+    .btn-secondary:hover { background: var(--accent-muted); }
+    .btn-ghost {
+      background: rgba(255,255,255,0.12);
+      color: #fff;
+      border: 1.5px solid rgba(255,255,255,0.32);
+    }
+    .btn-ghost:hover { background: rgba(255,255,255,0.22); }
+
+    @media (pointer: coarse) {
+      .btn { min-height: 44px; }
+    }
+
+    /* ─── LAYOUT HELPERS ─────────────────────────────────────────────── */
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+    .section-pad { padding: var(--space-2xl) 0; }
+    .section-pad-lg { padding: var(--space-3xl) 0; }
+
+    /* ─── ENTRANCE ANIMATION ─────────────────────────────────────────── */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity var(--t-slow) var(--ease-out),
+                  transform var(--t-slow) var(--ease-out);
+    }
+    .reveal.in {
+      opacity: 1;
+      transform: none;
+    }
+    .reveal-delay-1 { transition-delay: 80ms; }
+    .reveal-delay-2 { transition-delay: 160ms; }
+    .reveal-delay-3 { transition-delay: 240ms; }
+    .reveal-delay-4 { transition-delay: 320ms; }
+    .reveal-delay-5 { transition-delay: 400ms; }
+    .reveal-delay-6 { transition-delay: 480ms; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal { opacity: 1; transform: none; transition: none; }
+    }
+
+    /* ─── BACKGROUND ENVIRONMENT ────────────────────────────────────── */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 60% 40% at 100% 0%, rgba(100,98,99,0.05) 0%, transparent 60%),
+        radial-gradient(ellipse 40% 60% at 0% 100%, rgba(100,98,99,0.04) 0%, transparent 60%);
+      pointer-events: none;
+      z-index: 0;
+    }
+    main { position: relative; z-index: 1; }
+
+    /* ─── NAV ────────────────────────────────────────────────────────── */
+    #nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      background: rgba(255,255,255,0.92);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid transparent;
+      transition: border-color var(--t-mid), box-shadow var(--t-mid), background var(--t-mid);
+    }
+    #nav.scrolled {
+      border-color: var(--border);
+      box-shadow: 0 2px 20px rgba(17,17,17,0.08);
+    }
+    #nav .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+      padding: 0 1.5rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    #nav .nav-logo {
+      display: flex;
+      align-items: center;
+      height: 40px;
+      flex-shrink: 0;
+    }
+    #nav .nav-logo img {
+      height: 40px;
+      width: auto;
+      object-fit: contain;
+      display: block;
+    }
+    #nav .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 0.25rem;
+    }
+    #nav .nav-links a {
+      font-family: var(--font-body);
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      padding: 0.5rem 0.875rem;
+      border-radius: 4px;
+      transition: color var(--t-fast), background var(--t-fast);
+    }
+    #nav .nav-links a:hover,
+    #nav .nav-links a[aria-current="page"] {
+      color: var(--accent);
+      background: var(--accent-muted);
+    }
+    #nav .nav-links a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    #nav .nav-cta { margin-left: 1rem; }
+
+    /* Mobile nav */
+    .nav-hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      background: none;
+      border: none;
+      padding: 8px;
+      border-radius: 4px;
+      transition: background var(--t-fast);
+    }
+    .nav-hamburger:hover { background: var(--accent-muted); }
+    .nav-hamburger:focus-visible { outline: 2px solid var(--accent); }
+    .nav-hamburger span {
+      display: block;
+      width: 22px;
+      height: 2px;
+      background: var(--text-primary);
+      border-radius: 2px;
+      transition: transform var(--t-mid) var(--ease-out), opacity var(--t-mid);
+    }
+    .nav-hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .nav-hamburger.open span:nth-child(2) { opacity: 0; }
+    .nav-hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    .nav-mobile {
+      display: none;
+      position: fixed;
+      inset: 68px 0 0;
+      background: rgba(255,255,255,0.97);
+      backdrop-filter: blur(20px);
+      z-index: 999;
+      padding: 1.5rem;
+      flex-direction: column;
+      gap: 0.25rem;
+      overflow-y: auto;
+    }
+    .nav-mobile.open { display: flex; }
+    .nav-mobile a {
+      font-family: var(--font-body);
+      font-size: 1rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      padding: 0.875rem 1rem;
+      border-radius: 6px;
+      transition: background var(--t-fast), color var(--t-fast);
+    }
+    .nav-mobile a:hover { background: var(--accent-muted); color: var(--accent); }
+    .nav-mobile a[aria-current="page"] { color: var(--accent); background: var(--accent-muted); }
+    .nav-mobile .nav-mobile-cta { margin-top: 0.75rem; }
+
+    @media (max-width: 768px) {
+      #nav .nav-links, #nav .nav-cta { display: none; }
+      .nav-hamburger { display: flex; }
+    }
+
+    /* ─── MARQUEE ────────────────────────────────────────────────────── */
+    .marquee-section {
+      background: var(--panel-alt);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 0.875rem 0;
+      overflow: hidden;
+      position: relative;
+      z-index: 2;
+    }
+    .marquee-track {
+      display: flex;
+      gap: 0;
+      width: max-content;
+      animation: marquee-scroll 38s linear infinite;
+    }
+    .marquee-track:hover { animation-play-state: paused; }
+    @keyframes marquee-scroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .marquee-item {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0 2.5rem;
+      font-family: var(--font-body);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+    .marquee-dot {
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: var(--accent);
+      flex-shrink: 0;
+      opacity: 0.5;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .marquee-track { animation: none; }
+    }
+
+    /* ─── HERO ───────────────────────────────────────────────────────── */
+    .page-hero {
+      position: relative;
+      min-height: 92vh;
+      display: flex;
+      align-items: center;
+      padding-top: 68px;
+      overflow: hidden;
+    }
+    .page-hero-bg {
+      position: absolute;
+      inset: 0;
+      background-image: url('assets/hero-spring-engineering.jpg');
+      background-size: cover;
+      background-position: center right;
+      z-index: 0;
+    }
+    .page-hero-scrim {
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(100deg, rgba(248,247,246,0.97) 0%, rgba(248,247,246,0.92) 40%, rgba(248,247,246,0.55) 65%, rgba(248,247,246,0.1) 100%);
+      z-index: 1;
+    }
+    .page-hero-content {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      padding: var(--space-3xl) 1.5rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .page-hero-inner {
+      max-width: 600px;
+    }
+    .page-hero-kicker {
+      font-family: var(--font-body);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 1.25rem;
+      display: flex;
+      align-items: center;
+      gap: 0.625rem;
+    }
+    .page-hero-kicker::before {
+      content: '';
+      display: inline-block;
+      width: 28px;
+      height: 2px;
+      background: var(--accent);
+      flex-shrink: 0;
+    }
+    .page-hero-inner h1 {
+      margin-bottom: 1.25rem;
+      color: var(--text-primary);
+    }
+    .page-hero-inner h1 .accent-line {
+      color: var(--accent);
+      position: relative;
+    }
+    .page-hero-inner .hero-lede {
+      font-size: 1.05rem;
+      color: var(--text-secondary);
+      line-height: 1.7;
+      margin-bottom: 0.875rem;
+      max-width: 58ch;
+    }
+    .page-hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.875rem;
+      margin-top: 2rem;
+      align-items: center;
+    }
+    .hero-trust {
+      margin-top: 2.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+    }
+    .hero-trust-item {
+      display: flex;
+      flex-direction: column;
+      gap: 0.125rem;
+    }
+    .hero-trust-label {
+      font-family: var(--font-body);
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+    .hero-trust-value {
+      font-family: var(--font-display);
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+    .hero-trust-divider {
+      width: 1px;
+      background: var(--border-strong);
+      align-self: stretch;
+    }
+
+    @media (max-width: 768px) {
+      .page-hero { min-height: auto; padding-top: 68px; }
+      .page-hero-bg { background-position: 70% center; }
+      .page-hero-scrim {
+        background: linear-gradient(180deg, rgba(248,247,246,0.97) 0%, rgba(248,247,246,0.92) 70%, rgba(248,247,246,0.75) 100%);
+      }
+      .page-hero-content { padding: var(--space-xl) 1.25rem var(--space-2xl); }
+      .page-hero-inner { max-width: 100%; }
+    }
+
+    /* ─── SECTION HEADERS ────────────────────────────────────────────── */
+    .section-header { margin-bottom: var(--space-lg); }
+    .section-header.center { text-align: center; }
+    .section-header.center p { margin-left: auto; margin-right: auto; }
+    .section-header h2 { margin-bottom: 0.875rem; }
+    .section-header p {
+      color: var(--text-secondary);
+      font-size: 1.05rem;
+      max-width: 66ch;
+    }
+
+    /* ─── INDUSTRIES GRID ────────────────────────────────────────────── */
+    #industries {
+      background: var(--panel-alt);
+      position: relative;
+      overflow: hidden;
+    }
+    #industries::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image: url('assets/industries-manufacturing-floor.jpg');
+      background-size: cover;
+      background-position: center;
+      opacity: 0.04;
+      z-index: 0;
+    }
+    #industries .container { position: relative; z-index: 1; }
+    .industries-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.25rem;
+      margin-top: var(--space-lg);
+    }
+    .industry-card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.75rem 1.5rem;
+      position: relative;
+      overflow: hidden;
+      transition: border-color var(--t-mid) var(--ease-out),
+                  box-shadow var(--t-mid) var(--ease-out),
+                  transform var(--t-mid) var(--ease-out);
+    }
+    .industry-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: var(--accent);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform var(--t-mid) var(--ease-out);
+    }
+    .industry-card:hover {
+      border-color: var(--accent);
+      box-shadow: 0 8px 32px rgba(100,98,99,0.12);
+      transform: translateY(-3px);
+    }
+    .industry-card:hover::before { transform: scaleX(1); }
+    .industry-card-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 8px;
+      background: var(--accent-muted);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1rem;
+      transition: background var(--t-mid);
+    }
+    .industry-card:hover .industry-card-icon { background: rgba(100,98,99,0.2); }
+    .industry-card-icon svg { width: 20px; height: 20px; stroke: var(--accent); fill: none; stroke-width: 1.75; }
+    .industry-card h3 {
+      font-size: 1rem;
+      font-weight: 600;
+      margin-bottom: 0.625rem;
+      color: var(--text-primary);
+    }
+    .industry-card p {
+      font-size: 0.875rem;
+      color: var(--text-secondary);
+      line-height: 1.6;
+      max-width: none;
+    }
+
+    @media (max-width: 1024px) { .industries-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 600px) { .industries-grid { grid-template-columns: 1fr; } }
+
+    /* ─── SPRING TYPES ───────────────────────────────────────────────── */
+    #spring-types { background: var(--panel); }
+    .spring-types-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--space-xl);
+      align-items: start;
+    }
+    .spring-types-image {
+      position: sticky;
+      top: 90px;
+    }
+    .spring-types-image img {
+      width: 100%;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+    .spring-type-list { display: flex; flex-direction: column; gap: 0; }
+    .spring-type-item {
+      border-bottom: 1px solid var(--border);
+      padding: 1.5rem 0;
+    }
+    .spring-type-item:first-child { padding-top: 0; }
+    .spring-type-header {
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+      margin-bottom: 0.5rem;
+    }
+    .spring-type-num {
+      font-family: var(--font-display);
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--accent-muted);
+      padding: 0.2rem 0.5rem;
+      border-radius: 4px;
+      letter-spacing: 0.05em;
+      flex-shrink: 0;
+      margin-top: 0.1rem;
+    }
+    .spring-type-item h3 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      flex: 1;
+    }
+    .spring-type-item p {
+      font-size: 0.875rem;
+      color: var(--text-secondary);
+      line-height: 1.65;
+      max-width: none;
+      padding-left: 2.375rem;
+    }
+
+    @media (max-width: 900px) {
+      .spring-types-layout { grid-template-columns: 1fr; }
+      .spring-types-image { position: static; margin-bottom: var(--space-lg); }
+    }
+
+    /* ─── APPROACH ───────────────────────────────────────────────────── */
+    #approach {
+      background: var(--canvas);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .split-band {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--space-xl);
+      align-items: stretch;
+    }
+    .split-image-col {
+      position: relative;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .split-image-col img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .split-content-col {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+      justify-content: center;
+    }
+    .split-content-col h2 { margin-bottom: 0.25rem; }
+    .split-content-col p {
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+      line-height: 1.75;
+      max-width: 58ch;
+    }
+    .approach-steps {
+      display: flex;
+      flex-direction: column;
+      gap: 0.875rem;
+      margin-top: 0.5rem;
+    }
+    .approach-step {
+      display: flex;
+      gap: 0.875rem;
+      align-items: flex-start;
+    }
+    .approach-step-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+      flex-shrink: 0;
+      margin-top: 0.55rem;
+    }
+    .approach-step p {
+      font-size: 0.875rem;
+      color: var(--text-secondary);
+      margin: 0;
+      max-width: none;
+    }
+    .approach-step strong { color: var(--text-primary); font-weight: 600; }
+
+    @media (max-width: 900px) {
+      .split-band { grid-template-columns: 1fr; }
+      .split-image-col { min-height: 280px; max-height: 380px; }
+      .split-image-col img { height: 100%; }
+    }
+
+    /* ─── PAIN POINTS ────────────────────────────────────────────────── */
+    #pain-points { background: #1a1918; }
+    #pain-points .section-header h2 { color: #f5f4f2; }
+    #pain-points .section-header p { color: rgba(245,244,242,0.62); }
+    #pain-points .kicker { color: rgba(245,244,242,0.55); }
+    .pain-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1px;
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .pain-card {
+      background: rgba(255,255,255,0.04);
+      padding: 1.75rem 1.5rem;
+      position: relative;
+      transition: background var(--t-mid);
+    }
+    .pain-card:hover { background: rgba(255,255,255,0.08); }
+    .pain-card-num {
+      font-family: var(--font-display);
+      font-size: 2.25rem;
+      font-weight: 700;
+      color: rgba(100,98,99,0.35);
+      line-height: 1;
+      margin-bottom: 0.875rem;
+      letter-spacing: -0.03em;
+    }
+    .pain-card h3 {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: #f5f4f2;
+      margin-bottom: 0.5rem;
+    }
+    .pain-card p {
+      font-size: 0.825rem;
+      color: rgba(245,244,242,0.55);
+      line-height: 1.65;
+      max-width: none;
+    }
+
+    @media (max-width: 1024px) { .pain-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 600px) { .pain-grid { grid-template-columns: 1fr; } }
+
+    /* ─── CUSTOM REQUIREMENTS ────────────────────────────────────────── */
+    #custom-requirements {
+      background: var(--panel-alt);
+      position: relative;
+      overflow: hidden;
+    }
+    .custom-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--space-xl);
+      align-items: stretch;
+    }
+    .custom-image-col {
+      border-radius: 10px;
+      overflow: hidden;
+      position: relative;
+    }
+    .custom-image-col img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .custom-content-col { display: flex; flex-direction: column; gap: 1.25rem; justify-content: center; }
+    .custom-content-col p {
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+      line-height: 1.75;
+      max-width: 58ch;
+    }
+    .custom-bullets {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      padding: 1.25rem 1.25rem;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+    .custom-bullet {
+      display: flex;
+      gap: 0.75rem;
+      align-items: flex-start;
+    }
+    .custom-bullet-icon {
+      color: var(--accent);
+      flex-shrink: 0;
+      margin-top: 0.2rem;
+    }
+    .custom-bullet-icon svg { width: 16px; height: 16px; stroke: currentColor; fill: none; stroke-width: 2.5; }
+    .custom-bullet p {
+      font-size: 0.875rem;
+      color: var(--text-secondary);
+      max-width: none;
+      margin: 0;
+    }
+
+    @media (max-width: 900px) {
+      .custom-layout { grid-template-columns: 1fr; }
+      .custom-image-col { min-height: 260px; max-height: 360px; }
+    }
+
+    /* ─── WHO WE SERVE ───────────────────────────────────────────────── */
+    #who-we-serve {
+      background: var(--panel);
+      position: relative;
+      overflow: hidden;
+    }
+    .wws-image-band {
+      position: relative;
+      width: 100%;
+      height: 280px;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: var(--space-lg);
+    }
+    .wws-image-band img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .wws-image-band-scrim {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(17,17,17,0) 30%, rgba(17,17,17,0.65) 100%);
+    }
+    .wws-image-band-caption {
+      position: absolute;
+      bottom: 1.5rem;
+      left: 1.75rem;
+      right: 1.75rem;
+      font-family: var(--font-display);
+      font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+      font-weight: 700;
+      color: #fff;
+    }
+    .wws-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+    }
+    .wws-card {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.5rem 1.25rem;
+      position: relative;
+      transition: border-color var(--t-mid), box-shadow var(--t-mid), transform var(--t-mid) var(--ease-out);
+    }
+    .wws-card:hover {
+      border-color: var(--border-strong);
+      box-shadow: 0 4px 20px rgba(17,17,17,0.06);
+      transform: translateY(-2px);
+    }
+    .wws-card h3 {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 0.5rem;
+    }
+    .wws-card p {
+      font-size: 0.82rem;
+      color: var(--text-secondary);
+      line-height: 1.6;
+      max-width: none;
+    }
+
+    @media (max-width: 1024px) { .wws-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 600px) { .wws-grid { grid-template-columns: 1fr; } }
+
+    /* ─── ENQUIRY FORM ───────────────────────────────────────────────── */
+    #enquiry-form {
+      background: var(--canvas);
+      border-top: 1px solid var(--border);
+    }
+    .form-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--space-2xl);
+      align-items: start;
+    }
+    .form-intro p {
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+      line-height: 1.75;
+      margin-bottom: 1rem;
+      max-width: 52ch;
+    }
+    .form-contact-block {
+      margin-top: 2rem;
+      padding: 1.25rem;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+    .form-contact-label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 0.5rem;
+    }
+    .form-contact-value {
+      font-size: 0.9rem;
+      color: var(--text-primary);
+      font-weight: 500;
+    }
+    .form-contact-value a { color: var(--accent); }
+    .form-contact-value a:hover { text-decoration: underline; }
+    .form-checklist {
+      margin-top: 1.5rem;
+    }
+    .form-checklist-title {
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 0.625rem;
+    }
+    .form-checklist-items { display: flex; flex-direction: column; gap: 0.375rem; }
+    .form-checklist-item {
+      display: flex;
+      gap: 0.625rem;
+      align-items: flex-start;
+      font-size: 0.825rem;
+      color: var(--text-secondary);
+    }
+    .form-checklist-item svg { width: 14px; height: 14px; stroke: var(--accent); fill: none; stroke-width: 2.5; flex-shrink: 0; margin-top: 0.25rem; }
+
+    /* Form itself */
+    .enquiry-form-box {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 2rem;
+    }
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+    .form-field { margin-bottom: 1rem; }
+    .form-field:last-child { margin-bottom: 0; }
+    .form-field label {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      margin-bottom: 0.375rem;
+      letter-spacing: 0.02em;
+    }
+    .form-field label .req {
+      color: var(--accent-2);
+      margin-left: 2px;
+    }
+    .form-field input,
+    .form-field textarea,
+    .form-field select {
+      width: 100%;
+      padding: 0.625rem 0.875rem;
+      border: 1.5px solid var(--border);
+      border-radius: 6px;
+      font-family: var(--font-body);
+      font-size: 0.9rem;
+      color: var(--text-primary);
+      background: var(--panel);
+      transition: border-color var(--t-fast), box-shadow var(--t-fast);
+      appearance: none;
+      -webkit-appearance: none;
+    }
+    .form-field input::placeholder,
+    .form-field textarea::placeholder { color: var(--text-muted); }
+    .form-field input:focus,
+    .form-field textarea:focus,
+    .form-field select:focus {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(100,98,99,0.12);
+    }
+    .form-field textarea { resize: vertical; min-height: 110px; line-height: 1.6; }
+    .form-field select {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%237a7775' stroke-width='2'%3E%3Cpath d='M4 6l4 4 4-4'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 0.75rem center;
+      padding-right: 2.25rem;
+    }
+    .form-submit-row {
+      margin-top: 1.25rem;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .form-submit-row .btn { min-width: 180px; }
+    .form-status {
+      font-size: 0.875rem;
+      line-height: 1.5;
+      display: none;
+      padding: 0.75rem 1rem;
+      border-radius: 6px;
+      flex: 1;
+    }
+    .form-status.success {
+      display: block;
+      background: rgba(100,98,99,0.08);
+      color: var(--accent-hover);
+      border: 1px solid rgba(100,98,99,0.2);
+    }
+    .form-status.error {
+      display: block;
+      background: rgba(238,32,36,0.06);
+      color: #b81519;
+      border: 1px solid rgba(238,32,36,0.2);
+    }
+
+    @media (max-width: 960px) { .form-layout { grid-template-columns: 1fr; } .form-intro { order: -1; } }
+    @media (max-width: 600px) { .form-row { grid-template-columns: 1fr; } .enquiry-form-box { padding: 1.25rem; } }
+
+    /* ─── FOOTER CTA ─────────────────────────────────────────────────── */
+    #footer-cta {
+      background: var(--accent);
+      position: relative;
+      overflow: hidden;
+    }
+    #footer-cta::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 80% 80% at 80% 50%, rgba(255,255,255,0.07) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .footer-cta-inner {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 1.5rem;
+      position: relative;
+      z-index: 1;
+      padding: var(--space-2xl) 1.5rem;
+      max-width: 640px;
+      margin: 0 auto;
+    }
+    .footer-cta-inner .kicker { color: rgba(255,255,255,0.6); }
+    .footer-cta-inner h2 { color: #fff; font-size: clamp(1.5rem, 3.5vw, 2rem); }
+    .footer-cta-inner p { color: rgba(255,255,255,0.78); font-size: 1rem; line-height: 1.7; max-width: 52ch; }
+    .footer-cta-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.875rem;
+      justify-content: center;
+    }
+    .footer-cta-divider {
+      width: 40px;
+      height: 2px;
+      background: rgba(255,255,255,0.3);
+      border-radius: 2px;
+    }
+
+    /* ─── SELF-DRAWING SVG DIVIDERS ──────────────────────────────────── */
+    .svg-divider {
+      width: 100%;
+      overflow: visible;
+      display: block;
+      margin: 0;
+      line-height: 0;
+    }
+    .draw-line {
+      stroke-dasharray: 1200;
+      stroke-dashoffset: 1200;
+      transition: stroke-dashoffset 1.2s var(--ease-out);
+    }
+    .draw-line.drawn { stroke-dashoffset: 0; }
+    @media (prefers-reduced-motion: reduce) { .draw-line { stroke-dashoffset: 0; } }
+
+    /* ─── FLOATING SCROLL CUE ────────────────────────────────────────── */
+    .scroll-cue {
+      position: absolute;
+      bottom: 2rem;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.5rem;
+      z-index: 5;
+      opacity: 0.5;
+      animation: scroll-cue-pulse 2.4s ease-in-out infinite;
+    }
+    .scroll-cue-line {
+      width: 1px;
+      height: 40px;
+      background: linear-gradient(180deg, transparent 0%, var(--accent) 100%);
+    }
+    .scroll-cue-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+    @keyframes scroll-cue-pulse {
+      0%, 100% { opacity: 0.3; transform: translateX(-50%) translateY(0); }
+      50% { opacity: 0.7; transform: translateX(-50%) translateY(6px); }
+    }
+    @media (max-width: 768px) { .scroll-cue { display: none; } }
+    @media (prefers-reduced-motion: reduce) { .scroll-cue { animation: none; } }
+
+    /* ─── MISC UTILITY ───────────────────────────────────────────────── */
+    .accent-text { color: var(--accent); }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+
+    /* ─── RESPONSIVE FONT SCALE ──────────────────────────────────────── */
+    @media (max-width: 600px) {
+      :root { --space-xl: 3rem; --space-2xl: 4rem; --space-3xl: 5rem; }
+    }
+  </style>
+<style id="split-band-fix">.split-band{align-items:stretch}.split-image-col img{height:100%;object-fit:cover}</style>
+</head>
+<body>
+<nav id="nav">
+  <style>
+    #nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      background: var(--brand-bg, #ffffff);
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+      font-family: var(--font-body, 'Inter', system-ui, sans-serif);
+    }
+
+    #nav.scrolled {
+      border-bottom-color: rgba(100, 98, 99, 0.15);
+      box-shadow: 0 2px 24px rgba(17, 17, 17, 0.08);
+      background: rgba(255, 255, 255, 0.97);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+
+    #nav .nav-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 24px;
+      height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    #nav .nav-logo-wrap {
+      flex-shrink: 0;
+      height: 42px;
+      display: flex;
+      align-items: center;
+      text-decoration: none;
+    }
+
+    #nav .nav-logo-wrap img {
+      height: 42px;
+      width: auto;
+      max-width: 180px;
+      object-fit: contain;
+      display: block;
+    }
+
+    #nav .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      flex-wrap: nowrap;
+    }
+
+    #nav .nav-links li {
+      margin: 0;
+      padding: 0;
+    }
+
+    #nav .nav-links a {
+      display: block;
+      padding: 8px 11px;
+      font-family: var(--font-body, 'Inter', system-ui, sans-serif);
+      font-size: 0.78rem;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+      color: var(--brand-fg, #111111);
+      text-decoration: none;
+      border-radius: 6px;
+      transition: color 0.2s ease, background 0.2s ease;
+      white-space: nowrap;
+    }
+
+    #nav .nav-links a:hover {
+      color: var(--brand-accent-2, #ee2024);
+      background: rgba(238, 32, 36, 0.06);
+    }
+
+    #nav .nav-links a.nav-cta {
+      background: var(--brand-accent, #646263);
+      color: #ffffff;
+      padding: 8px 16px;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 0.78rem;
+      letter-spacing: 0.03em;
+      transition: background 0.2s ease, transform 0.15s ease;
+    }
+
+    #nav .nav-links a.nav-cta:hover {
+      background: var(--brand-accent-2, #ee2024);
+      color: #ffffff;
+      transform: translateY(-1px);
+    }
+
+    #nav .nav-hamburger {
+      display: none;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 5px;
+      width: 40px;
+      height: 40px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 4px;
+      border-radius: 6px;
+      flex-shrink: 0;
+      transition: background 0.2s ease;
+    }
+
+    #nav .nav-hamburger:hover {
+      background: rgba(100, 98, 99, 0.08);
+    }
+
+    #nav .nav-hamburger span {
+      display: block;
+      width: 22px;
+      height: 2px;
+      background: var(--brand-fg, #111111);
+      border-radius: 2px;
+      transition: transform 0.3s ease, opacity 0.3s ease;
+      transform-origin: center;
+    }
+
+    #nav.menu-open .nav-hamburger span:nth-child(1) {
+      transform: translateY(7px) rotate(45deg);
+    }
+
+    #nav.menu-open .nav-hamburger span:nth-child(2) {
+      opacity: 0;
+      transform: scaleX(0);
+    }
+
+    #nav.menu-open .nav-hamburger span:nth-child(3) {
+      transform: translateY(-7px) rotate(-45deg);
+    }
+
+    #nav .nav-mobile-drawer {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      right: 0;
+      background: var(--brand-bg, #ffffff);
+      border-bottom: 1px solid rgba(100, 98, 99, 0.15);
+      box-shadow: 0 8px 32px rgba(17, 17, 17, 0.1);
+      padding: 12px 16px 20px;
+      overflow: hidden;
+      max-height: 0;
+      opacity: 0;
+      transition: max-height 0.35s ease, opacity 0.25s ease, padding 0.3s ease;
+    }
+
+    #nav.menu-open .nav-mobile-drawer {
+      max-height: 600px;
+      opacity: 1;
+    }
+
+    #nav .nav-mobile-drawer ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    #nav .nav-mobile-drawer ul li a {
+      display: block;
+      padding: 11px 14px;
+      font-family: var(--font-body, 'Inter', system-ui, sans-serif);
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--brand-fg, #111111);
+      text-decoration: none;
+      border-radius: 7px;
+      transition: color 0.2s ease, background 0.2s ease;
+    }
+
+    #nav .nav-mobile-drawer ul li a:hover {
+      color: var(--brand-accent-2, #ee2024);
+      background: rgba(238, 32, 36, 0.06);
+    }
+
+    #nav .nav-mobile-drawer ul li a.nav-cta {
+      margin-top: 8px;
+      background: var(--brand-accent, #646263);
+      color: #ffffff;
+      text-align: center;
+      font-weight: 600;
+    }
+
+    #nav .nav-mobile-drawer ul li a.nav-cta:hover {
+      background: var(--brand-accent-2, #ee2024);
+      color: #ffffff;
+    }
+
+    @media (max-width: 1080px) {
+      #nav .nav-links {
+        gap: 2px;
+      }
+      #nav .nav-links a {
+        padding: 7px 8px;
+        font-size: 0.74rem;
+      }
+      #nav .nav-links a.nav-cta {
+        padding: 7px 13px;
+      }
+    }
+
+    @media (max-width: 860px) {
+      #nav .nav-links {
+        display: none;
+      }
+      #nav .nav-hamburger {
+        display: flex;
+      }
+      #nav .nav-mobile-drawer {
+        display: block;
+      }
+    }
+  </style>
+
+  <div class="nav-inner">
+    <a href="/" class="nav-logo-wrap" aria-label="Balaji Springs — home">
+      <img
+        src="https://pvrcpiefixytcqxneunr.supabase.co/storage/v1/object/public/lpb-images/logos/balaji-springs.png"
+        alt="Balaji Springs"
+        loading="eager"
+        decoding="async"
+      />
+    </a>
+
+    <ul class="nav-links" role="list">
+      <li><a href="#industries">Industries</a></li>
+      <li><a href="#spring-types">Spring Types</a></li>
+      <li><a href="#approach">Our Approach</a></li>
+      <li><a href="#pain-points">Challenges</a></li>
+      <li><a href="#custom-requirements">Custom</a></li>
+      <li><a href="#who-we-serve">Who We Serve</a></li>
+      <li><a href="#enquiry-form" class="nav-cta">Submit Enquiry</a></li>
+    </ul>
+
+    <button
+      class="nav-hamburger"
+      aria-label="Toggle navigation menu"
+      aria-expanded="false"
+      aria-controls="nav-mobile-menu"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+
+  <div class="nav-mobile-drawer" id="nav-mobile-menu" aria-hidden="true">
+    <ul role="list">
+      <li><a href="#industries">Industries</a></li>
+      <li><a href="#spring-types">Spring Types</a></li>
+      <li><a href="#approach">Our Approach</a></li>
+      <li><a href="#pain-points">Common Challenges</a></li>
+      <li><a href="#custom-requirements">Custom Requirements</a></li>
+      <li><a href="#who-we-serve">Who We Serve</a></li>
+      <li><a href="#enquiry-form" class="nav-cta">Submit Enquiry</a></li>
+    </ul>
+  </div>
+
+  <script>
+    (function () {
+      try {
+        var nav = document.getElementById('nav');
+        if (!nav) return;
+
+        // Scroll state
+        function onScroll() {
+          if (window.scrollY > 20) {
+            nav.classList.add('scrolled');
+          } else {
+            nav.classList.remove('scrolled');
+          }
+        }
+        window.addEventListener('scroll', onScroll, { passive: true });
+        onScroll();
+
+        // Hamburger toggle
+        var btn = nav.querySelector('.nav-hamburger');
+        var drawer = nav.querySelector('.nav-mobile-drawer');
+        if (btn && drawer) {
+          btn.addEventListener('click', function () {
+            var isOpen = nav.classList.toggle('menu-open');
+            btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+            drawer.setAttribute('aria-hidden', isOpen ? 'false' : 'true');
+          });
+
+          // Close on link click
+          var mobileLinks = drawer.querySelectorAll('a');
+          mobileLinks.forEach(function (link) {
+            link.addEventListener('click', function () {
+              nav.classList.remove('menu-open');
+              btn.setAttribute('aria-expanded', 'false');
+              drawer.setAttribute('aria-hidden', 'true');
+            });
+          });
+        }
+
+        // Smooth scroll for all in-page anchors
+        nav.addEventListener('click', function (e) {
+          var a = e.target.closest('a[href^="#"]');
+          if (!a) return;
+          var target = document.querySelector(a.getAttribute('href'));
+          if (!target) return;
+          e.preventDefault();
+          var navHeight = nav.offsetHeight || 68;
+          var top = target.getBoundingClientRect().top + window.scrollY - navHeight - 12;
+          window.scrollTo({ top: top, behavior: 'smooth' });
+        });
+      } catch (e) {}
+    })();
+  </script>
+</nav>
+<a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- SHARED NAV (also produced autonomously as a self-contained header for this single-page context) -->
+  <nav id="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="/" class="nav-logo" aria-label="Balaji Springs — Home">
+        <img
+          src="https://pvrcpiefixytcqxneunr.supabase.co/storage/v1/object/public/lpb-images/logos/balaji-springs.png"
+          alt="Balaji Springs"
+          height="40"
+          style="height:40px;width:auto;object-fit:contain;"
+        >
+      </a>
+      <div class="nav-links" role="list">
+        <a href="/" aria-current="page" role="listitem">Home</a>
+      </div>
+      <div class="nav-cta">
+        <a href="#enquiry-form" class="btn btn-primary" style="padding:0.55rem 1.25rem;font-size:0.825rem;">Submit Enquiry</a>
+      </div>
+      <button class="nav-hamburger" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-mobile">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="nav-mobile" id="nav-mobile" role="navigation" aria-label="Mobile navigation">
+    <a href="/" aria-current="page">Home</a>
+    <a href="#industries">Industries</a>
+    <a href="#spring-types">Spring Types</a>
+    <a href="#approach">Our Approach</a>
+    <a href="#enquiry-form">Submit Enquiry</a>
+    <a href="#enquiry-form" class="btn btn-primary nav-mobile-cta" style="width:100%;justify-content:center;margin-top:0.5rem;">Submit a Technical Enquiry</a>
+  </div>
+
+  <main id="main" tabindex="-1">
+
+    <!-- ═══ HERO ══════════════════════════════════════════════════════════ -->
+    <section class="page-hero" id="hero">
+      <div class="page-hero-bg" aria-hidden="true"></div>
+      <div class="page-hero-scrim" aria-hidden="true"></div>
+
+      <div class="page-hero-content">
+        <div class="page-hero-inner">
+          <p class="page-hero-kicker reveal">Precision Spring Solutions for Manufacturers &amp; OEMs</p>
+
+          <h1 class="reveal reveal-delay-1">
+            Spring Solutions That Start With
+            <span class="accent-line">Your Application</span>
+          </h1>
+
+          <p class="hero-lede reveal reveal-delay-2">
+            Balaji Springs works with manufacturers, OEMs, and engineering teams who need more than a catalogue part number. Every enquiry begins with a conversation about what the spring actually does: the function it performs, the load it must carry, the environment it operates in, and the cycle it must sustain.
+          </p>
+
+          <p class="hero-lede reveal reveal-delay-3">
+            Across agriculture and farm equipment, garage door systems, automotive and commercial vehicles, industrial doors, roller shutters, and industrial machinery, the right spring specification can determine whether an assembly performs reliably or creates recurring maintenance problems.
+          </p>
+
+          <div class="page-hero-actions reveal reveal-delay-4">
+            <a href="#enquiry-form" class="btn btn-primary" style="font-size:0.95rem;padding:0.875rem 2rem;">Submit a Technical Enquiry</a>
+            <a href="#approach" class="btn btn-secondary" style="font-size:0.95rem;">Our Approach</a>
+          </div>
+
+          <div class="hero-trust reveal reveal-delay-5">
+            <div class="hero-trust-item">
+              <span class="hero-trust-label">Applications</span>
+              <span class="hero-trust-value">6+ Industries</span>
+            </div>
+            <div class="hero-trust-divider" aria-hidden="true"></div>
+            <div class="hero-trust-item">
+              <span class="hero-trust-label">Spring Types</span>
+              <span class="hero-trust-value">5 Categories</span>
+            </div>
+            <div class="hero-trust-divider" aria-hidden="true"></div>
+            <div class="hero-trust-item">
+              <span class="hero-trust-label">Custom Development</span>
+              <span class="hero-trust-value">Available</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-cue" aria-hidden="true">
+        <div class="scroll-cue-line"></div>
+        <div class="scroll-cue-dot"></div>
+      </div>
+    </section>
+
+    <!-- ═══ MARQUEE ═══════════════════════════════════════════════════════ -->
+    <div class="marquee-section" aria-hidden="true">
+      <div class="marquee-track">
+        <!-- First copy -->
+        <span class="marquee-item"><span class="marquee-dot"></span>Agriculture &amp; Farm Equipment</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Garage Door Systems</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Automotive &amp; Commercial Vehicles</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Industrial Doors &amp; Roller Shutters</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Industrial Machinery</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Specialised OEM Applications</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Compression Springs</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Extension Springs</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Torsion Springs</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Double-Torsion Springs</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Custom Spring Development</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Technical Consultation</span>
+        <!-- Second copy for seamless loop -->
+        <span class="marquee-item"><span class="marquee-dot"></span>Agriculture &amp; Farm Equipment</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Garage Door Systems</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Automotive &amp; Commercial Vehicles</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Industrial Doors &amp; Roller Shutters</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Industrial Machinery</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Specialised OEM Applications</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Compression Springs</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Extension Springs</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Torsion Springs</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Double-Torsion Springs</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Custom Spring Development</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Technical Consultation</span>
+      </div>
+    </div>
+
+    <!-- ═══ INDUSTRIES ════════════════════════════════════════════════════ -->
+    <section class="section-pad" id="industries">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="kicker">Industries We Serve</span>
+          <h2>Contexts We Understand</h2>
+          <p>Spring requirements differ considerably from one industry to the next. The loading profile of a garage door counterbalance spring, the corrosion demands on an agricultural implement spring, and the precision tolerance requirements of an automotive component are each distinct engineering problems.</p>
+        </div>
+
+        <div class="industries-grid">
+          <div class="industry-card reveal reveal-delay-1">
+            <div class="industry-card-icon" aria-hidden="true">
+              <!-- Tractor / Agriculture icon -->
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="7" cy="17" r="3"/><circle cx="17" cy="17" r="2"/><path d="M4 17V8l3-4h7l3 4v3M10 4v4M4 12h12"/></svg>
+            </div>
+            <h3>Agriculture and Farm Equipment</h3>
+            <p>Agricultural machinery operates in some of the most demanding conditions a spring can encounter: soil contact, moisture, dust, vibration, and seasonal load variation. Springs used in seeders, cultivators, harvesters, and implement linkages need to be specified with those operating realities in mind.</p>
+          </div>
+
+          <div class="industry-card reveal reveal-delay-2">
+            <div class="industry-card-icon" aria-hidden="true">
+              <!-- Door icon -->
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18M14 12h1"/></svg>
+            </div>
+            <h3>Garage Doors and Door Systems</h3>
+            <p>Torsion and extension springs are central to the counterbalance mechanism of overhead garage doors. Correct specification of spring dimensions, wire diameter, and cycle rating relative to door weight and travel is important to both performance and service life.</p>
+          </div>
+
+          <div class="industry-card reveal reveal-delay-3">
+            <div class="industry-card-icon" aria-hidden="true">
+              <!-- Car icon -->
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l2-5h14l2 5M3 11v5h1m16 0h1v-5M5 16h14M7 16v2m10-2v2"/><circle cx="7" cy="18" r="1"/><circle cx="17" cy="18" r="1"/></svg>
+            </div>
+            <h3>Automotive and Commercial Vehicles</h3>
+            <p>Component manufacturers and tier suppliers working in automotive and commercial vehicle applications often require springs produced to precise dimensional and force tolerances, suitable for integration into larger assemblies where consistency across production quantities matters.</p>
+          </div>
+
+          <div class="industry-card reveal reveal-delay-4">
+            <div class="industry-card-icon" aria-hidden="true">
+              <!-- Shutter icon -->
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="3" rx="1"/><rect x="2" y="8" width="20" height="3" rx="1"/><rect x="2" y="13" width="20" height="3" rx="1"/><path d="M10 19l4-3v6l-4-3z"/></svg>
+            </div>
+            <h3>Industrial Doors and Roller Shutters</h3>
+            <p>Commercial and industrial door systems, including roller shutters and high-cycle industrial doors, depend on springs that can sustain repeated operation across demanding duty cycles. Specification requirements can vary significantly with door size, weight, and installation environment.</p>
+          </div>
+
+          <div class="industry-card reveal reveal-delay-5">
+            <div class="industry-card-icon" aria-hidden="true">
+              <!-- Gear / machinery icon -->
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.22 4.22l2.12 2.12M17.66 17.66l2.12 2.12M2 12h3M19 12h3M4.22 19.78l2.12-2.12M17.66 6.34l2.12-2.12"/></svg>
+            </div>
+            <h3>Industrial Machinery and Equipment</h3>
+            <p>Machinery manufacturers frequently encounter spring requirements that fall outside standard catalogue offerings, whether due to dimensional constraints, force requirements, or the nature of the operating environment. Custom and semi-custom spring development can be appropriate for these contexts.</p>
+          </div>
+
+          <div class="industry-card reveal reveal-delay-6">
+            <div class="industry-card-icon" aria-hidden="true">
+              <!-- OEM / circuit icon -->
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7 8h10M7 12h6M7 16h8"/></svg>
+            </div>
+            <h3>Specialised OEM Applications</h3>
+            <p>OEMs developing new products, updating existing designs, or sourcing replacement components for discontinued parts can discuss their requirements with our team. Whether the need is a prototype quantity or a production supply, we can engage at the specification stage.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ SPRING TYPES ══════════════════════════════════════════════════ -->
+    <section class="section-pad" id="spring-types">
+      <div class="container">
+        <div class="spring-types-layout">
+          <div class="spring-types-image reveal">
+            <img
+              src="assets/spring-types-variety.jpg"
+              alt="Five spring varieties — compression, extension, torsion, double-torsion, and custom — arranged in a flat-lay on grey"
+              width="1200" height="900"
+              loading="lazy"
+            >
+          </div>
+
+          <div>
+            <div class="section-header reveal">
+              <span class="kicker">Spring Types</span>
+              <h2>Five Categories of Spring Product</h2>
+              <p>The right type for a given application depends on the direction and nature of the load, the available space, the required movement, and the function the spring needs to perform within the assembly.</p>
+            </div>
+
+            <div class="spring-type-list">
+              <div class="spring-type-item reveal reveal-delay-1">
+                <div class="spring-type-header">
+                  <span class="spring-type-num">01</span>
+                  <h3>Compression Springs</h3>
+                </div>
+                <p>Compression springs resist a compressive force and return to their free length when that force is removed. They are among the most widely used spring types across industrial, automotive, and machinery applications. Dimensional parameters including free length, outer diameter, wire diameter, and spring rate determine their suitability for a given application.</p>
+              </div>
+
+              <div class="spring-type-item reveal reveal-delay-2">
+                <div class="spring-type-header">
+                  <span class="spring-type-num">02</span>
+                  <h3>Extension Springs</h3>
+                </div>
+                <p>Extension springs store energy under tensile load and pull back toward their natural length when the load is released. They are commonly used where two components need to be drawn together or returned to a rest position. End configuration and initial tension are important specification considerations alongside dimensional parameters.</p>
+              </div>
+
+              <div class="spring-type-item reveal reveal-delay-3">
+                <div class="spring-type-header">
+                  <span class="spring-type-num">03</span>
+                  <h3>Torsion Springs</h3>
+                </div>
+                <p>Torsion springs exert a rotational force, or torque, when twisted through an arc. They are widely used in counterbalance systems, hinges, latches, and mechanisms where rotational resistance or return force is needed. Leg configuration, coil direction, and deflection angle are key application parameters.</p>
+              </div>
+
+              <div class="spring-type-item reveal reveal-delay-4">
+                <div class="spring-type-header">
+                  <span class="spring-type-num">04</span>
+                  <h3>Double-Torsion Springs</h3>
+                </div>
+                <p>Double-torsion springs consist of two coil sections wound in opposite directions and connected at a central point, providing balanced torque on both sides of a pivot. They are used in applications where load symmetry or a specific torque profile is required across a mechanism.</p>
+              </div>
+
+              <div class="spring-type-item reveal reveal-delay-5">
+                <div class="spring-type-header">
+                  <span class="spring-type-num">05</span>
+                  <h3>Custom Spring Development</h3>
+                </div>
+                <p>Where a standard spring type does not meet the dimensional, force, material, or functional requirements of the application, custom spring development may be appropriate. Customers can share drawings, physical samples, or written specifications as a starting point for a technical discussion.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ APPROACH ══════════════════════════════════════════════════════ -->
+    <section class="section-pad" id="approach">
+      <div class="container">
+        <div class="split-band">
+          <div class="split-image-col reveal">
+            <img
+              src="assets/approach-technical-discussion.jpg"
+              alt="Two engineers reviewing technical spring drawings and components at a workbench"
+              width="1200" height="900"
+              loading="lazy"
+            >
+          </div>
+
+          <div class="split-content-col reveal reveal-delay-2">
+            <span class="kicker">Our Approach</span>
+            <h2>Application Before Specification</h2>
+            <p>A spring is specified correctly only when its role within the assembly is properly understood. Matching a nominal dimension without accounting for operating load, deflection range, environmental exposure, duty cycle, and available space can result in a component that fits but does not perform reliably over time.</p>
+            <p>At Balaji Springs, engagement begins with understanding what the spring is being asked to do.</p>
+
+            <div class="approach-steps">
+              <div class="approach-step">
+                <div class="approach-step-dot" aria-hidden="true"></div>
+                <p><strong>Function and load:</strong> what the spring must do, the forces it must manage, the movement it must accommodate.</p>
+              </div>
+              <div class="approach-step">
+                <div class="approach-step-dot" aria-hidden="true"></div>
+                <p><strong>Environment and cycle:</strong> the conditions the spring operates in and how frequently it will be asked to work.</p>
+              </div>
+              <div class="approach-step">
+                <div class="approach-step-dot" aria-hidden="true"></div>
+                <p><strong>Type and material:</strong> which spring type may be suitable, what material considerations apply, and what dimensional parameters are worth examining.</p>
+              </div>
+              <div class="approach-step">
+                <div class="approach-step-dot" aria-hidden="true"></div>
+                <p><strong>Early engagement welcome:</strong> if you are at an early stage of a project, a replacement sourcing exercise, or a redesign, we are happy to engage at whatever point is useful.</p>
+              </div>
+            </div>
+
+            <p style="font-size:0.875rem;color:var(--text-secondary);font-style:italic;margin-top:0.5rem;">This approach is not about making simple selections more complicated. It is about making sure the specification discussion is grounded in the actual application rather than a catalogue default.</p>
+
+            <div style="margin-top:0.5rem;">
+              <a href="#enquiry-form" class="btn btn-primary">Start the Conversation</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ PAIN POINTS ═══════════════════════════════════════════════════ -->
+    <section class="section-pad" id="pain-points">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="kicker" style="color:rgba(245,244,242,0.55);">Common Challenges</span>
+          <h2 style="color:#f5f4f2;">Common Spring-Related Challenges in Manufacturing</h2>
+          <p style="color:rgba(245,244,242,0.62);">Spring failures and performance issues in manufactured equipment rarely stay isolated. They tend to create downstream consequences: unplanned maintenance, production stoppages, warranty claims, or repeated procurement cycles for the same component.</p>
+        </div>
+
+        <div class="pain-grid">
+          <div class="pain-card reveal reveal-delay-1">
+            <div class="pain-card-num" aria-hidden="true">01</div>
+            <h3>Premature Spring Failure</h3>
+            <p>Springs that fail earlier than expected are often the result of repeated loading beyond the spring's design stress, unsuitable material for the environment, or design parameters that do not account for the actual duty cycle.</p>
+          </div>
+
+          <div class="pain-card reveal reveal-delay-2">
+            <div class="pain-card-num" aria-hidden="true">02</div>
+            <h3>Inconsistent Force and Performance</h3>
+            <p>When a spring does not match the load and deflection requirements of the application, performance across the assembly can become inconsistent, manifesting as variable output or poor mechanism response.</p>
+          </div>
+
+          <div class="pain-card reveal reveal-delay-3">
+            <div class="pain-card-num" aria-hidden="true">03</div>
+            <h3>Environmental Wear and Degradation</h3>
+            <p>Moisture, corrosion, dust, and temperature variation can degrade spring performance and service life significantly, particularly in agricultural, outdoor, or industrial environments.</p>
+          </div>
+
+          <div class="pain-card reveal reveal-delay-4">
+            <div class="pain-card-num" aria-hidden="true">04</div>
+            <h3>Difficulty Finding the Right Specification</h3>
+            <p>Standard spring ranges do not always meet the dimensional, force, or functional requirements of specialised machinery. When the application falls outside catalogue parameters, finding a suitable component becomes difficult.</p>
+          </div>
+
+          <div class="pain-card reveal reveal-delay-5">
+            <div class="pain-card-num" aria-hidden="true">05</div>
+            <h3>Unplanned Downtime from Spring Failures</h3>
+            <p>A spring failure within a larger assembly can halt equipment operation until the component is replaced. When the replacement is difficult to source or requires lead time, the maintenance event becomes a more significant disruption.</p>
+          </div>
+
+          <div class="pain-card reveal reveal-delay-6">
+            <div class="pain-card-num" aria-hidden="true">06</div>
+            <h3>Incorrect Spring Selection</h3>
+            <p>Selecting a spring based on a single parameter, such as outer diameter or free length, without considering load, travel, space constraints, material, environment, and operating cycle can result in a component that fits but causes reliability problems.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ CUSTOM REQUIREMENTS ═══════════════════════════════════════════ -->
+    <section class="section-pad" id="custom-requirements">
+      <div class="container">
+        <div class="custom-layout">
+          <div class="custom-image-col reveal">
+            <img
+              src="assets/custom-spring-development.jpg"
+              alt="Engineer's hands holding a precision spring beside a dimensional drawing, with callipers on a workshop desk"
+              width="1920" height="1080"
+              loading="lazy"
+            >
+          </div>
+
+          <div class="custom-content-col reveal reveal-delay-2">
+            <span class="kicker">Custom Spring Requirements</span>
+            <h2>When a Standard Spring Is Not Enough</h2>
+            <p>Not every spring requirement can be met by a standard product. Machinery with tight spatial constraints, assemblies that demand a specific force profile, replacement components for discontinued equipment, and new product development programmes can all present specifications that fall outside what a catalogue range covers.</p>
+            <p>The starting point can be a dimensional drawing, a physical sample of the existing spring, a written specification, or a description of what the spring needs to achieve. From there, the discussion can cover wire diameter, outer and inner dimensions, free length, end configurations, spring rate, material suitability, and any environmental or fatigue considerations relevant to the application.</p>
+
+            <div class="custom-bullets">
+              <p class="form-contact-label" style="font-size:0.72rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--text-muted);margin-bottom:0.5rem;">Custom development is appropriate for:</p>
+              <div class="custom-bullet">
+                <span class="custom-bullet-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span>
+                <p>Replacement parts for obsolete or difficult-to-source components</p>
+              </div>
+              <div class="custom-bullet">
+                <span class="custom-bullet-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span>
+                <p>Prototype quantities for new product or product revision programmes</p>
+              </div>
+              <div class="custom-bullet">
+                <span class="custom-bullet-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span>
+                <p>Specialised OEM applications where standard springs do not meet dimensional or performance requirements</p>
+              </div>
+              <div class="custom-bullet">
+                <span class="custom-bullet-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span>
+                <p>Industrial machinery with non-standard spring envelopes or load profiles</p>
+              </div>
+            </div>
+
+            <div>
+              <a href="#enquiry-form" class="btn btn-primary">Discuss a Custom Requirement</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ WHO WE SERVE ══════════════════════════════════════════════════ -->
+    <section class="section-pad" id="who-we-serve">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="kicker">Who We Work With</span>
+          <h2>Manufacturers, OEMs, and Engineering Teams</h2>
+          <p>Balaji Springs works in business-to-business contexts with manufacturers, OEMs, and engineering teams that require spring components for their equipment or products. If your requirement involves specification support, custom development, or production sourcing, you are likely in the right place.</p>
+        </div>
+
+        <div class="wws-image-band reveal">
+          <img
+            src="assets/who-we-serve-team.jpg"
+            alt="Production line inside a mid-size manufacturing facility with workers at multiple stations"
+            width="1920" height="1080"
+            loading="lazy"
+          >
+          <div class="wws-image-band-scrim" aria-hidden="true"></div>
+          <div class="wws-image-band-caption">Built for manufacturing and engineering teams</div>
+        </div>
+
+        <div class="wws-grid">
+          <div class="wws-card reveal reveal-delay-1">
+            <h3>Agricultural Equipment Manufacturers</h3>
+            <p>Manufacturers of farm machinery, implements, and related equipment requiring springs suited to the demands of agricultural operating environments.</p>
+          </div>
+
+          <div class="wws-card reveal reveal-delay-2">
+            <h3>Garage Door System Manufacturers and Installers</h3>
+            <p>Companies producing or installing overhead garage door systems that depend on correctly specified torsion or extension springs for reliable counterbalance performance.</p>
+          </div>
+
+          <div class="wws-card reveal reveal-delay-3">
+            <h3>Automotive and Commercial Vehicle Component Manufacturers</h3>
+            <p>Tier suppliers and component manufacturers requiring springs produced to consistent dimensional and force tolerances for integration into automotive or commercial vehicle assemblies.</p>
+          </div>
+
+          <div class="wws-card reveal reveal-delay-4">
+            <h3>Industrial Door and Roller Shutter Manufacturers</h3>
+            <p>Manufacturers of industrial and commercial door systems, including roller shutters and high-cycle doors, requiring springs suited to demanding duty cycles.</p>
+          </div>
+
+          <div class="wws-card reveal reveal-delay-5">
+            <h3>Industrial Machinery and Equipment Manufacturers</h3>
+            <p>Machinery manufacturers whose applications fall outside standard spring catalogues and require custom or semi-custom spring specification and supply.</p>
+          </div>
+
+          <div class="wws-card reveal reveal-delay-6">
+            <h3>OEMs and Engineering Development Teams</h3>
+            <p>Original equipment manufacturers and engineering teams developing new products, revising existing designs, or sourcing replacement components for obsolete or discontinued parts.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ ENQUIRY FORM ═══════════════════════════════════════════════════ -->
+    <section class="section-pad" id="enquiry-form">
+      <div class="container">
+        <div class="form-layout">
+          <div class="form-intro reveal">
+            <span class="kicker">Submit a Technical Enquiry</span>
+            <h2>Describe Your Application</h2>
+            <p>To discuss a spring requirement, share what you know about the application and we will take it from there. You do not need a complete specification to start the conversation.</p>
+            <p>A description of the function, the equipment type, and the general operating conditions is sufficient to begin a productive technical discussion. If you have a drawing, a sample specification, or measurements of an existing spring, include those details.</p>
+            <p>The more context you can share about load requirements, deflection range, environment, and operating cycle, the more specific our response can be.</p>
+
+            <div class="form-checklist" style="margin-top:1.25rem;">
+              <p class="form-checklist-title">Helpful information to include:</p>
+              <div class="form-checklist-items">
+                <div class="form-checklist-item">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  Your name, company, and industry or equipment type
+                </div>
+                <div class="form-checklist-item">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  The spring type, if known (compression, extension, torsion, double-torsion, or custom)
+                </div>
+                <div class="form-checklist-item">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  Any dimensional or force parameters you have available
+                </div>
+                <div class="form-checklist-item">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  Whether this is a new application, replacement component, or development programme
+                </div>
+              </div>
+            </div>
+
+            <div class="form-contact-block" style="margin-top:1.5rem;">
+              <p class="form-contact-label">Direct contact</p>
+              <p class="form-contact-value">
+                <a href="mailto:bsplsales@balajisprings.com">bsplsales@balajisprings.com</a>
+              </p>
+            </div>
+          </div>
+
+          <div class="reveal reveal-delay-2">
+            <div class="enquiry-form-box">
+              <form id="contact-form" novalidate>
+                <div class="form-row">
+                  <div class="form-field">
+                    <label for="cf-name">Name <span class="req" aria-hidden="true">*</span></label>
+                    <input type="text" id="cf-name" name="name" placeholder="Your name" required autocomplete="name">
+                  </div>
+                  <div class="form-field">
+                    <label for="cf-company">Company <span class="req" aria-hidden="true">*</span></label>
+                    <input type="text" id="cf-company" name="company" placeholder="Your company" required autocomplete="organization">
+                  </div>
+                </div>
+
+                <div class="form-row">
+                  <div class="form-field">
+                    <label for="cf-email">Email <span class="req" aria-hidden="true">*</span></label>
+                    <input type="email" id="cf-email" name="email" placeholder="your@email.com" required autocomplete="email">
+                  </div>
+                  <div class="form-field">
+                    <label for="cf-phone">Phone</label>
+                    <input type="tel" id="cf-phone" name="phone" placeholder="Phone number (optional)" autocomplete="tel">
+                  </div>
+                </div>
+
+                <div class="form-field">
+                  <label for="cf-spring-type">Spring Type (if known)</label>
+                  <select id="cf-spring-type" name="spring_type">
+                    <option value="">— Select a type —</option>
+                    <option value="compression">Compression Springs</option>
+                    <option value="extension">Extension Springs</option>
+                    <option value="torsion">Torsion Springs</option>
+                    <option value="double-torsion">Double-Torsion Springs</option>
+                    <option value="custom">Custom Spring Development</option>
+                    <option value="unsure">Not sure — need guidance</option>
+                  </select>
+                </div>
+
+                <div class="form-field">
+                  <label for="cf-message">Application and Requirements <span class="req" aria-hidden="true">*</span></label>
+                  <textarea id="cf-message" name="message" rows="6" placeholder="Describe the application: what the spring does, the equipment type, the operating environment, any dimensional or force parameters you have, and whether this is for a new design, replacement, or development programme." required></textarea>
+                </div>
+
+                <div class="form-submit-row">
+                  <button type="submit" class="btn btn-primary" id="cf-submit">Submit a Technical Enquiry</button>
+                  <div class="form-status" id="cf-status" role="alert" aria-live="polite"></div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ FOOTER CTA ════════════════════════════════════════════════════ -->
+    <section id="footer-cta">
+      <div class="footer-cta-inner">
+        <span class="kicker">Ready to Discuss Your Requirement?</span>
+        <div class="footer-cta-divider" aria-hidden="true"></div>
+        <h2>We Engage at Any Stage of Your Project</h2>
+        <p>Whether you are at the early stages of a design, working through a replacement sourcing problem, or developing a new product that includes spring components, we are happy to engage at whatever stage is useful. There is no requirement to have a finished specification before reaching out.</p>
+        <div class="footer-cta-actions">
+          <a href="#enquiry-form" class="btn btn-ghost">Get in Touch</a>
+          <a href="mailto:bsplsales@balajisprings.com" class="btn" style="background:rgba(255,255,255,0.15);color:#fff;border:1.5px solid rgba(255,255,255,0.25);">bsplsales@balajisprings.com</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- SHARED FOOTER placeholder — injected automatically by the system -->
+  <footer role="contentinfo" style="background:#1a1918;border-top:1px solid rgba(255,255,255,0.08);padding:2rem 1.5rem;text-align:center;">
+    <div style="max-width:1200px;margin:0 auto;display:flex;flex-direction:column;align-items:center;gap:1rem;">
+      <img
+        src="https://pvrcpiefixytcqxneunr.supabase.co/storage/v1/object/public/lpb-images/logos/balaji-springs.png"
+        alt="Balaji Springs"
+        style="height:32px;width:auto;object-fit:contain;opacity:0.75;"
+      >
+      <p style="font-size:0.8rem;color:rgba(245,244,242,0.4);max-width:60ch;">
+        Balaji Springs — precision spring solutions for manufacturers and OEMs across agriculture, automotive, garage doors, industrial machinery, and specialised applications.
+      </p>
+      <p style="font-size:0.78rem;color:rgba(245,244,242,0.3);">
+        <a href="mailto:bsplsales@balajisprings.com" style="color:rgba(245,244,242,0.5);text-decoration:none;" onmouseover="this.style.color='rgba(245,244,242,0.8)'" onmouseout="this.style.color='rgba(245,244,242,0.5)'">bsplsales@balajisprings.com</a>
+      </p>
+      <p style="font-size:0.72rem;color:rgba(245,244,242,0.22);">&copy; 2025 Balaji Springs. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- MAIN SCRIPT -->
+  <script>
+    (function () {
+      'use strict';
+
+      // ─── NAV SCROLL STATE ─────────────────────────────────────────────
+      try {
+        const nav = document.getElementById('nav');
+        if (nav) {
+          const onNavScroll = () => {
+            nav.classList.toggle('scrolled', window.scrollY > 24);
+          };
+          window.addEventListener('scroll', onNavScroll, { passive: true });
+          onNavScroll();
+        }
+      } catch (e) {}
+
+      // ─── MOBILE NAV TOGGLE ────────────────────────────────────────────
+      try {
+        const hamburger = document.querySelector('.nav-hamburger');
+        const mobileNav = document.getElementById('nav-mobile');
+        if (hamburger && mobileNav) {
+          hamburger.addEventListener('click', () => {
+            const open = mobileNav.classList.toggle('open');
+            hamburger.classList.toggle('open', open);
+            hamburger.setAttribute('aria-expanded', open ? 'true' : 'false');
+            document.body.style.overflow = open ? 'hidden' : '';
+          });
+
+          // Close on link click
+          mobileNav.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+              mobileNav.classList.remove('open');
+              hamburger.classList.remove('open');
+              hamburger.setAttribute('aria-expanded', 'false');
+              document.body.style.overflow = '';
+            });
+          });
+
+          // Close on escape
+          document.addEventListener('keydown', e => {
+            if (e.key === 'Escape' && mobileNav.classList.contains('open')) {
+              mobileNav.classList.remove('open');
+              hamburger.classList.remove('open');
+              hamburger.setAttribute('aria-expanded', 'false');
+              document.body.style.overflow = '';
+              hamburger.focus();
+            }
+          });
+        }
+      } catch (e) {}
+
+      // ─── SCROLL REVEAL (IntersectionObserver) ─────────────────────────
+      try {
+        const revealEls = document.querySelectorAll('.reveal');
+        if (revealEls.length > 0 && 'IntersectionObserver' in window) {
+          const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('in');
+                observer.unobserve(entry.target);
+              }
+            });
+          }, { threshold: 0.1, rootMargin: '0px 0px -48px 0px' });
+
+          revealEls.forEach(el => observer.observe(el));
+        } else {
+          // Fallback: show all
+          revealEls.forEach(el => el.classList.add('in'));
+        }
+      } catch (e) {
+        document.querySelectorAll('.reveal').forEach(el => el.classList.add('in'));
+      }
+
+      // ─── SVG DRAW LINES ───────────────────────────────────────────────
+      try {
+        const drawLines = document.querySelectorAll('.draw-line');
+        if (drawLines.length > 0 && 'IntersectionObserver' in window) {
+          const drawObs = new IntersectionObserver(entries => {
+            entries.forEach(e => {
+              if (e.isIntersecting) {
+                e.target.classList.add('drawn');
+                drawObs.unobserve(e.target);
+              }
+            });
+          }, { threshold: 0.3 });
+          drawLines.forEach(el => drawObs.observe(el));
+        }
+      } catch (e) {}
+
+      // ─── ANIMATE LOOPING SECTIONS OFF-SCREEN ──────────────────────────
+      try {
+        const animatedSections = document.querySelectorAll('.marquee-section');
+        if ('IntersectionObserver' in window && animatedSections.length > 0) {
+          const animObs = new IntersectionObserver(entries => {
+            entries.forEach(e => {
+              const track = e.target.querySelector('.marquee-track');
+              if (track) track.style.animationPlayState = e.isIntersecting ? 'running' : 'paused';
+            });
+          }, { threshold: 0 });
+          animatedSections.forEach(s => animObs.observe(s));
+        }
+      } catch (e) {}
+
+      // ─── PAUSE ON HIDDEN TAB ──────────────────────────────────────────
+      try {
+        document.addEventListener('visibilitychange', () => {
+          if (document.hidden) {
+            document.body.classList.add('paused');
+          } else {
+            document.body.classList.remove('paused');
+          }
+        });
+      } catch (e) {}
+
+      // ─── SMOOTH SCROLL FOR IN-PAGE ANCHORS ───────────────────────────
+      try {
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+          anchor.addEventListener('click', function (e) {
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+              e.preventDefault();
+              target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+              // Move focus for accessibility
+              if (target.tabIndex < 0) target.setAttribute('tabindex', '-1');
+              target.focus({ preventScroll: true });
+            }
+          });
+        });
+      } catch (e) {}
+
+      // ─── HERO SCROLL CUE HIDE ON SCROLL ──────────────────────────────
+      try {
+        const scrollCue = document.querySelector('.scroll-cue');
+        if (scrollCue) {
+          const hideCue = () => {
+            if (window.scrollY > 80) {
+              scrollCue.style.opacity = '0';
+              scrollCue.style.pointerEvents = 'none';
+            } else {
+              scrollCue.style.opacity = '';
+              scrollCue.style.pointerEvents = '';
+            }
+          };
+          window.addEventListener('scroll', hideCue, { passive: true });
+        }
+      } catch (e) {}
+
+    })();
+
+    // ─── PAUSE BODY CLASS (animation-play-state helper) ──────────────
+    try {
+      const styleEl = document.createElement('style');
+      styleEl.textContent = 'body.paused *, body.paused *::before, body.paused *::after { animation-play-state: paused !important; }';
+      document.head.appendChild(styleEl);
+    } catch (e) {}
+  </script>
+
+  <!-- CONTACT FORM SCRIPT (isolated — see OPERATING MODE) -->
+  <script>
+    (function () {
+      'use strict';
+      const PROJECT_ID = "balaji-springs";
+
+      const form = document.getElementById('contact-form');
+      const submitBtn = document.getElementById('cf-submit');
+      const statusEl = document.getElementById('cf-status');
+
+      if (!form || !submitBtn || !statusEl) return;
+
+      function showStatus(type, message) {
+        statusEl.className = 'form-status ' + type;
+        statusEl.textContent = message;
+        statusEl.style.display = 'block';
+      }
+
+      function hideStatus() {
+        statusEl.className = 'form-status';
+        statusEl.style.display = 'none';
+        statusEl.textContent = '';
+      }
+
+      form.addEventListener('submit', async function (e) {
+        e.preventDefault();
+        hideStatus();
+
+        const name = (form.querySelector('#cf-name') || {}).value || '';
+        const email = (form.querySelector('#cf-email') || {}).value || '';
+        const phone = (form.querySelector('#cf-phone') || {}).value || '';
+        const company = (form.querySelector('#cf-company') || {}).value || '';
+        const springType = (form.querySelector('#cf-spring-type') || {}).value || '';
+        const message = (form.querySelector('#cf-message') || {}).value || '';
+
+        if (!name.trim() || !email.trim() || !message.trim() || !company.trim()) {
+          showStatus('error', 'Please fill in your name, company, email, and application description before submitting.');
+          return;
+        }
+
+        const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (!emailPattern.test(email.trim())) {
+          showStatus('error', 'Please enter a valid email address.');
+          return;
+        }
+
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Sending...';
+
+        const fullMessage = springType
+          ? 'Spring Type: ' + springType + '\n\n' + message
+          : message;
+
+        try {
+          const res = await fetch('https://studio.b2botix.ai/api/leads', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              projectId: PROJECT_ID,
+              name: name.trim(),
+              email: email.trim(),
+              phone: phone.trim(),
+              company: company.trim(),
+              message: fullMessage.trim()
+            })
+          });
+
+          if (res.ok) {
+            showStatus('success', 'Your enquiry has been received. We will review the details and respond with a consultative reply based on the information you have shared.');
+            form.reset();
+          } else {
+            let errMsg = 'There was a problem submitting your enquiry. Please try again or email us directly at bsplsales@balajisprings.com.';
+            try {
+              const data = await res.json();
+              if (data && data.error) errMsg = data.error;
+            } catch (_) {}
+            showStatus('error', errMsg);
+          }
+        } catch (err) {
+          showStatus('error', 'Unable to send your enquiry at this time. Please email us directly at bsplsales@balajisprings.com.');
+        } finally {
+          submitBtn.disabled = false;
+          submitBtn.textContent = 'Submit a Technical Enquiry';
+        }
+      });
+    })();
+  </script><footer id="footer">
+  <style>
+    #footer {
+      background: var(--brand-fg, #111111);
+      color: rgba(255, 255, 255, 0.75);
+      font-family: var(--font-body, 'Inter', system-ui, sans-serif);
+      font-size: 0.875rem;
+      line-height: 1.6;
+      padding: 64px 24px 32px;
+    }
+
+    #footer .footer-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+    }
+
+    #footer .footer-top {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 48px 40px;
+      padding-bottom: 48px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    #footer .footer-brand {}
+
+    #footer .footer-brand-logo {
+      height: 38px;
+      width: auto;
+      max-width: 160px;
+      object-fit: contain;
+      display: block;
+      margin-bottom: 18px;
+      filter: brightness(0) invert(1);
+      opacity: 0.9;
+    }
+
+    #footer .footer-tagline {
+      font-size: 0.875rem;
+      color: rgba(255, 255, 255, 0.6);
+      line-height: 1.65;
+      max-width: 280px;
+      margin: 0 0 22px;
+    }
+
+    #footer .footer-contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 10px;
+      font-size: 0.85rem;
+      color: rgba(255, 255, 255, 0.65);
+    }
+
+    #footer .footer-contact-item a {
+      color: rgba(255, 255, 255, 0.75);
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    #footer .footer-contact-item a:hover {
+      color: var(--brand-accent-2, #ee2024);
+    }
+
+    #footer .footer-contact-icon {
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+      margin-top: 2px;
+      opacity: 0.5;
+    }
+
+    #footer .footer-col-title {
+      font-family: var(--font-display, 'Space Grotesk', system-ui, sans-serif);
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.35);
+      margin: 0 0 18px;
+    }
+
+    #footer .footer-nav-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    #footer .footer-nav-list a {
+      font-size: 0.875rem;
+      color: rgba(255, 255, 255, 0.65);
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    #footer .footer-nav-list a:hover {
+      color: var(--brand-accent-2, #ee2024);
+    }
+
+    #footer .footer-enquiry-block {
+      padding: 24px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 12px;
+    }
+
+    #footer .footer-enquiry-block p {
+      font-size: 0.85rem;
+      color: rgba(255, 255, 255, 0.55);
+      margin: 0 0 14px;
+      line-height: 1.5;
+    }
+
+    #footer .footer-enquiry-btn {
+      display: inline-block;
+      padding: 10px 20px;
+      background: var(--brand-accent, #646263);
+      color: #ffffff;
+      font-family: var(--font-body, 'Inter', system-ui, sans-serif);
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      text-decoration: none;
+      border-radius: 7px;
+      transition: background 0.2s ease, transform 0.15s ease;
+      text-shadow: none;
+    }
+
+    #footer .footer-enquiry-btn:hover {
+      background: var(--brand-accent-2, #ee2024);
+      transform: translateY(-1px);
+    }
+
+    #footer .footer-bottom {
+      padding-top: 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    #footer .footer-copy {
+      font-size: 0.78rem;
+      color: rgba(255, 255, 255, 0.35);
+      margin: 0;
+    }
+
+    #footer .footer-made {
+      font-size: 0.78rem;
+      color: rgba(255, 255, 255, 0.25);
+    }
+
+    #footer .footer-divider {
+      display: inline-block;
+      margin: 0 8px;
+      opacity: 0.3;
+    }
+
+    @media (max-width: 860px) {
+      #footer .footer-top {
+        grid-template-columns: 1fr 1fr;
+        gap: 36px 28px;
+      }
+
+      #footer .footer-brand {
+        grid-column: 1 / -1;
+      }
+
+      #footer .footer-tagline {
+        max-width: 100%;
+      }
+    }
+
+    @media (max-width: 560px) {
+      #footer {
+        padding: 48px 20px 28px;
+      }
+
+      #footer .footer-top {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+
+      #footer .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+      }
+    }
+  </style>
+
+  <div class="footer-inner">
+    <div class="footer-top">
+
+      <!-- Brand column -->
+      <div class="footer-brand">
+        <img
+          src="https://pvrcpiefixytcqxneunr.supabase.co/storage/v1/object/public/lpb-images/logos/balaji-springs.png"
+          alt="Balaji Springs"
+          class="footer-brand-logo"
+          loading="lazy"
+          decoding="async"
+        />
+        <p class="footer-tagline">
+          Precision-engineered springs for demanding industrial applications. Built to your specification, delivered with consistency.
+        </p>
+        <div class="footer-contact-item">
+          <svg class="footer-contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
+          </svg>
+          <a href="mailto:bsplsales@balajisprings.com">bsplsales@balajisprings.com</a>
+        </div>
+      </div>
+
+      <!-- Quick nav -->
+      <div class="footer-col">
+        <p class="footer-col-title">Explore</p>
+        <ul class="footer-nav-list" role="list">
+          <li><a href="#industries">Industries</a></li>
+          <li><a href="#spring-types">Spring Types</a></li>
+          <li><a href="#approach">Our Approach</a></li>
+          <li><a href="#pain-points">Common Challenges</a></li>
+          <li><a href="#custom-requirements">Custom Requirements</a></li>
+          <li><a href="#who-we-serve">Who We Serve</a></li>
+        </ul>
+      </div>
+
+      <!-- Enquiry CTA -->
+      <div class="footer-col">
+        <p class="footer-col-title">Get in Touch</p>
+        <div class="footer-enquiry-block">
+          <p>Have a custom spring requirement? Tell us your specifications and we'll respond promptly.</p>
+          <a href="#enquiry-form" class="footer-enquiry-btn">Submit an Enquiry</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p class="footer-copy">
+        &copy; <span id="footer-year"></span> Balaji Springs. All rights reserved.
+      </p>
+      <span class="footer-made">Precision manufacturing, every order.</span>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      try {
+        var yearEl = document.getElementById('footer-year');
+        if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+        // Smooth scroll for footer anchor links
+        var footer = document.getElementById('footer');
+        if (footer) {
+          footer.addEventListener('click', function (e) {
+            var a = e.target.closest('a[href^="#"]');
+            if (!a) return;
+            var target = document.querySelector(a.getAttribute('href'));
+            if (!target) return;
+            e.preventDefault();
+            var nav = document.getElementById('nav');
+            var navHeight = nav ? nav.offsetHeight : 68;
+            var top = target.getBoundingClientRect().top + window.scrollY - navHeight - 12;
+            window.scrollTo({ top: top, behavior: 'smooth' });
+          });
+        }
+      } catch (e) {}
+    })();
+  </script>
+</footer>
+</body>
+</html>
+
