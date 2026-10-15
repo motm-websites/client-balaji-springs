@@ -4,11 +4,11 @@
 <style>img,svg,video{max-width:100%;height:auto;display:block}</style>
 <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Balaji Springs — Industry Spring Solutions for Manufacturers &amp; OEMs</title>
-  <meta name="description" content="Balaji Springs supplies compression, extension, torsion, double-torsion, and custom springs for manufacturers and OEMs across agriculture, automotive, garage doors, industrial machinery, and more. Submit a technical enquiry to discuss your application.">
+  <title>Balaji Springs — The Right Spring Starts with Understanding Your Application</title>
+  <meta name="description" content="Balaji Springs provides spring solutions tailored to application requirements, helping manufacturers find the right balance of performance, durability, and precision.">
   <meta name="theme-color" content="#646263">
-  <meta property="og:title" content="Balaji Springs — Industry Spring Solutions for Manufacturers &amp; OEMs">
-  <meta property="og:description" content="Balaji Springs supplies compression, extension, torsion, double-torsion, and custom springs for manufacturers and OEMs across agriculture, automotive, garage doors, industrial machinery, and more.">
+  <meta property="og:title" content="Balaji Springs — The Right Spring Starts with Understanding Your Application">
+  <meta property="og:description" content="Balaji Springs provides spring solutions tailored to application requirements, helping manufacturers find the right balance of performance, durability, and precision.">
   <meta property="og:type" content="website">
   <!-- DEPLOY STEP: replace these two og tags with absolute live URL -->
   <meta property="og:url" content="">
@@ -201,122 +201,6 @@
     }
     main { position: relative; z-index: 1; }
 
-    /* ─── NAV ────────────────────────────────────────────────────────── */
-    #nav {
-      position: fixed;
-      top: 0;
-      left: 0;
-      right: 0;
-      z-index: 1000;
-      background: rgba(255,255,255,0.92);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      border-bottom: 1px solid transparent;
-      transition: border-color var(--t-mid), box-shadow var(--t-mid), background var(--t-mid);
-    }
-    #nav.scrolled {
-      border-color: var(--border);
-      box-shadow: 0 2px 20px rgba(17,17,17,0.08);
-    }
-    #nav .nav-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      height: 68px;
-      padding: 0 1.5rem;
-      max-width: 1200px;
-      margin: 0 auto;
-    }
-    #nav .nav-logo {
-      display: flex;
-      align-items: center;
-      height: 40px;
-      flex-shrink: 0;
-    }
-    #nav .nav-logo img {
-      height: 40px;
-      width: auto;
-      object-fit: contain;
-      display: block;
-    }
-    #nav .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 0.25rem;
-    }
-    #nav .nav-links a {
-      font-family: var(--font-body);
-      font-size: 0.875rem;
-      font-weight: 500;
-      color: var(--text-secondary);
-      padding: 0.5rem 0.875rem;
-      border-radius: 4px;
-      transition: color var(--t-fast), background var(--t-fast);
-    }
-    #nav .nav-links a:hover,
-    #nav .nav-links a[aria-current="page"] {
-      color: var(--accent);
-      background: var(--accent-muted);
-    }
-    #nav .nav-links a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-    #nav .nav-cta { margin-left: 1rem; }
-
-    /* Mobile nav */
-    .nav-hamburger {
-      display: none;
-      flex-direction: column;
-      gap: 5px;
-      cursor: pointer;
-      background: none;
-      border: none;
-      padding: 8px;
-      border-radius: 4px;
-      transition: background var(--t-fast);
-    }
-    .nav-hamburger:hover { background: var(--accent-muted); }
-    .nav-hamburger:focus-visible { outline: 2px solid var(--accent); }
-    .nav-hamburger span {
-      display: block;
-      width: 22px;
-      height: 2px;
-      background: var(--text-primary);
-      border-radius: 2px;
-      transition: transform var(--t-mid) var(--ease-out), opacity var(--t-mid);
-    }
-    .nav-hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
-    .nav-hamburger.open span:nth-child(2) { opacity: 0; }
-    .nav-hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
-
-    .nav-mobile {
-      display: none;
-      position: fixed;
-      inset: 68px 0 0;
-      background: rgba(255,255,255,0.97);
-      backdrop-filter: blur(20px);
-      z-index: 999;
-      padding: 1.5rem;
-      flex-direction: column;
-      gap: 0.25rem;
-      overflow-y: auto;
-    }
-    .nav-mobile.open { display: flex; }
-    .nav-mobile a {
-      font-family: var(--font-body);
-      font-size: 1rem;
-      font-weight: 500;
-      color: var(--text-secondary);
-      padding: 0.875rem 1rem;
-      border-radius: 6px;
-      transition: background var(--t-fast), color var(--t-fast);
-    }
-    .nav-mobile a:hover { background: var(--accent-muted); color: var(--accent); }
-    .nav-mobile a[aria-current="page"] { color: var(--accent); background: var(--accent-muted); }
-    .nav-mobile .nav-mobile-cta { margin-top: 0.75rem; }
-
-    @media (max-width: 768px) {
-      #nav .nav-links, #nav .nav-cta { display: none; }
-      .nav-hamburger { display: flex; }
-    }
 
     /* ─── MARQUEE ────────────────────────────────────────────────────── */
     .marquee-section {
@@ -814,8 +698,8 @@
     }
 
     /* ─── WHO WE SERVE ───────────────────────────────────────────────── */
-    #who-we-serve {
-      background: var(--panel);
+    #why-us {
+      background: var(--canvas);
       position: relative;
       overflow: hidden;
     }
@@ -881,7 +765,7 @@
     @media (max-width: 600px) { .wws-grid { grid-template-columns: 1fr; } }
 
     /* ─── ENQUIRY FORM ───────────────────────────────────────────────── */
-    #enquiry-form {
+    #contact {
       background: var(--canvas);
       border-top: 1px solid var(--border);
     }
@@ -1129,6 +1013,355 @@
     }
   </style>
 <style id="split-band-fix">.split-band{align-items:stretch}.split-image-col img{height:100%;object-fit:cover}</style>
+<style id="content-sections">
+  /* Hero supporting text */
+  .page-hero-inner .hero-support {
+    margin-top: 1.5rem;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    max-width: 52ch;
+  }
+
+  /* Shared tick list */
+  .tick-list { display: flex; flex-direction: column; gap: 0.5rem; }
+  .tick-list li {
+    position: relative;
+    padding-left: 1.4rem;
+    font-size: 0.925rem;
+    color: var(--text-secondary);
+    line-height: 1.55;
+  }
+  .tick-list li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0.5em;
+    width: 8px;
+    height: 8px;
+    border-radius: 2px;
+    background: var(--accent-2);
+  }
+  .tick-list-cols { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.6rem 2rem; }
+  @media (max-width: 600px) { .tick-list-cols { grid-template-columns: 1fr; } }
+
+  /* Problem section */
+  .pain-subhead {
+    color: #f5f4f2;
+    text-align: center;
+    margin-bottom: var(--space-md);
+  }
+  #pain-points .section-header p + p { margin-top: 0.75rem; }
+  .pain-card-solution {
+    background: var(--accent-2) !important;
+    border-color: transparent !important;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  .pain-card-solution .pain-card-num {
+    font-size: 0.75rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.85);
+  }
+  .pain-card-solution h3, .pain-card-solution p { color: #fff !important; }
+  .pain-card-solution .btn { align-self: flex-start; margin-top: auto; }
+
+  /* Industry tabs */
+  .ind-tabs {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 0.5rem;
+    margin-bottom: var(--space-md);
+  }
+  .ind-tab {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.625rem;
+    padding: 1rem;
+    text-align: left;
+    font-family: var(--font-body);
+    font-size: 0.85rem;
+    font-weight: 600;
+    line-height: 1.3;
+    color: var(--text-secondary);
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    cursor: pointer;
+    transition: border-color var(--t-fast), background var(--t-fast), color var(--t-fast), box-shadow var(--t-fast);
+  }
+  .ind-tab:hover { border-color: var(--border-strong); color: var(--text-primary); }
+  .ind-tab:focus-visible { outline: 2px solid var(--accent-2); outline-offset: 2px; }
+  .ind-tab[aria-selected="true"] {
+    border-color: var(--accent-2);
+    color: var(--text-primary);
+    box-shadow: 0 6px 20px rgba(17,17,17,0.08);
+  }
+  .ind-tab-num {
+    display: block;
+    font-family: var(--font-display);
+    font-size: 0.7rem;
+    letter-spacing: 0.1em;
+    color: var(--text-muted);
+    margin-bottom: 0.2rem;
+  }
+  .ind-tab[aria-selected="true"] .ind-tab-num { color: var(--accent-2); }
+  .ind-tab-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    background: var(--accent-muted);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .ind-tab-icon svg { width: 18px; height: 18px; stroke: var(--accent); fill: none; stroke-width: 1.75; }
+  .ind-tab[aria-selected="true"] .ind-tab-icon { background: rgba(238,32,36,0.1); }
+  .ind-tab[aria-selected="true"] .ind-tab-icon svg { stroke: var(--accent-2); }
+
+  .ind-panel {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: clamp(1.5rem, 4vw, 2.75rem);
+    display: flex;
+    flex-direction: column;
+    gap: 1.75rem;
+    align-items: flex-start;
+  }
+  .ind-panel[hidden] { display: none; }
+  .ind-panel-head { display: flex; flex-direction: column; gap: 0.75rem; }
+  .ind-panel-label {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent-2);
+  }
+  .ind-panel-head p { color: var(--text-secondary); line-height: 1.7; }
+  .ind-cols {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.25rem;
+    width: 100%;
+  }
+  .ind-cols-single { grid-template-columns: 1fr; max-width: 640px; }
+  .ind-col {
+    background: var(--canvas);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  .ind-col h4 {
+    font-size: 0.8rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--text-primary);
+  }
+  .ind-col p { font-size: 0.925rem; color: var(--text-secondary); line-height: 1.6; }
+  .ind-note {
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+    background: rgba(238,32,36,0.06);
+    border-left: 3px solid var(--accent-2);
+    padding: 0.875rem 1rem;
+    border-radius: 0 8px 8px 0;
+    max-width: none;
+  }
+  .ind-note strong { color: var(--accent-2); }
+  @media (max-width: 1024px) {
+    .ind-tabs { grid-template-columns: repeat(3, 1fr); }
+    .ind-cols { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 600px) {
+    .ind-tabs { grid-template-columns: repeat(2, 1fr); }
+    .ind-tab { padding: 0.75rem; font-size: 0.78rem; }
+    .ind-panel .btn { white-space: normal; text-align: center; }
+  }
+
+  /* Spring types */
+  .spring-type-meta {
+    margin-top: 0.75rem;
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 0.4rem 1rem;
+    font-size: 0.875rem;
+  }
+  .spring-type-meta dt { font-weight: 600; color: var(--text-primary); }
+  .spring-type-meta dd { color: var(--text-secondary); }
+  @media (max-width: 600px) {
+    .spring-type-meta { grid-template-columns: 1fr; gap: 0.15rem; }
+    .spring-type-meta dd { margin-bottom: 0.5rem; }
+  }
+  .help-box {
+    margin-top: var(--space-md);
+    padding: 1.5rem;
+    border-radius: 12px;
+    background: var(--canvas);
+    border: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    align-items: flex-start;
+  }
+  .help-box p { color: var(--text-secondary); font-size: 0.95rem; }
+
+  /* Spring engineering */
+  #engineering { background: var(--canvas); }
+  .edu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.25rem;
+  }
+  .edu-card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  .edu-card-tall { grid-row: span 2; }
+  .edu-card h3 { font-size: 1.1rem; }
+  .edu-card p { font-size: 0.925rem; color: var(--text-secondary); line-height: 1.65; }
+  .takeaway {
+    margin-top: var(--space-lg);
+    padding: clamp(1.5rem, 4vw, 2.25rem);
+    border-radius: 14px;
+    background: #1a1918;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+  }
+  .takeaway .kicker { color: rgba(245,244,242,0.6); }
+  .takeaway p {
+    color: #f5f4f2;
+    font-family: var(--font-display);
+    font-size: clamp(1.1rem, 2.2vw, 1.4rem);
+    font-weight: 600;
+    line-height: 1.4;
+    margin-top: 0.5rem;
+    max-width: 52ch;
+  }
+  @media (max-width: 1024px) {
+    .edu-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 600px) {
+    .edu-grid { grid-template-columns: 1fr; }
+    .edu-card-tall { grid-row: auto; }
+    .takeaway .btn { white-space: normal; text-align: center; }
+  }
+
+  /* Custom development */
+  .steps-title { margin: var(--space-xl) 0 var(--space-md); }
+  .steps-grid {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.25rem;
+  }
+  .step-card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.625rem;
+  }
+  .step-num {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: var(--accent-2);
+    color: #fff;
+    font-family: var(--font-display);
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .step-card p { font-size: 0.9rem; color: var(--text-secondary); line-height: 1.6; }
+  .info-box {
+    margin-top: var(--space-lg);
+    padding: clamp(1.5rem, 4vw, 2.25rem);
+    border-radius: 14px;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    align-items: flex-start;
+  }
+  @media (max-width: 1024px) { .steps-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 600px) { .steps-grid { grid-template-columns: 1fr; } }
+
+  /* Quality */
+  #quality { background: var(--panel); }
+  .approach-title { font-size: 1.05rem; margin-top: 0.5rem; }
+
+  /* Why us */
+  .wws-card-cta {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--canvas);
+  }
+
+  /* FAQ */
+  #faq { background: var(--panel); }
+  .faq-container { max-width: 860px; }
+  .faq-list { display: flex; flex-direction: column; gap: 0.75rem; }
+  .faq-item {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--canvas);
+    transition: border-color var(--t-fast);
+  }
+  .faq-item[open] { border-color: var(--border-strong); }
+  .faq-item summary {
+    list-style: none;
+    cursor: pointer;
+    padding: 1.1rem 3rem 1.1rem 1.25rem;
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 1.02rem;
+    position: relative;
+  }
+  .faq-item summary::-webkit-details-marker { display: none; }
+  .faq-item summary::after {
+    content: '+';
+    position: absolute;
+    right: 1.25rem;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 1.4rem;
+    font-weight: 400;
+    color: var(--accent-2);
+  }
+  .faq-item[open] summary::after { content: '\2212'; }
+  .faq-item summary:focus-visible { outline: 2px solid var(--accent-2); outline-offset: 2px; border-radius: 10px; }
+  .faq-item p { padding: 0 1.25rem 1.25rem; color: var(--text-secondary); line-height: 1.7; }
+
+  /* Contact */
+  .form-title { margin-bottom: 0.5rem; }
+  .form-desc { color: var(--text-secondary); font-size: 0.925rem; margin-bottom: 1.5rem; }
+
+  /* Nav: switch to the drawer earlier so all links fit */
+  @media (max-width: 1180px) {
+    body #nav .nav-links { display: none; }
+    body #nav .nav-hamburger { display: flex; }
+    body #nav .nav-mobile-drawer { display: block; }
+  }
+</style>
 </head>
 <body>
 <nav id="nav">
@@ -1364,7 +1597,7 @@
   <div class="nav-inner">
     <a href="/" class="nav-logo-wrap" aria-label="Balaji Springs — home">
       <img
-        src="https://pvrcpiefixytcqxneunr.supabase.co/storage/v1/object/public/lpb-images/logos/balaji-springs.png"
+        src="assets/Balaji_Logo.webp"
         alt="Balaji Springs"
         loading="eager"
         decoding="async"
@@ -1374,11 +1607,12 @@
     <ul class="nav-links" role="list">
       <li><a href="#industries">Industries</a></li>
       <li><a href="#spring-types">Spring Types</a></li>
-      <li><a href="#approach">Our Approach</a></li>
-      <li><a href="#pain-points">Challenges</a></li>
-      <li><a href="#custom-requirements">Custom</a></li>
-      <li><a href="#who-we-serve">Who We Serve</a></li>
-      <li><a href="#enquiry-form" class="nav-cta">Submit Enquiry</a></li>
+      <li><a href="#engineering">Spring Engineering</a></li>
+      <li><a href="#custom-requirements">Custom Springs</a></li>
+      <li><a href="#quality">Quality</a></li>
+      <li><a href="#why-us">Why Us</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact" class="nav-cta">Discuss Your Spring Requirement</a></li>
     </ul>
 
     <button
@@ -1397,11 +1631,12 @@
     <ul role="list">
       <li><a href="#industries">Industries</a></li>
       <li><a href="#spring-types">Spring Types</a></li>
-      <li><a href="#approach">Our Approach</a></li>
-      <li><a href="#pain-points">Common Challenges</a></li>
-      <li><a href="#custom-requirements">Custom Requirements</a></li>
-      <li><a href="#who-we-serve">Who We Serve</a></li>
-      <li><a href="#enquiry-form" class="nav-cta">Submit Enquiry</a></li>
+      <li><a href="#engineering">Spring Engineering</a></li>
+      <li><a href="#custom-requirements">Custom Springs</a></li>
+      <li><a href="#quality">Quality</a></li>
+      <li><a href="#why-us">Why Us</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact" class="nav-cta">Discuss Your Spring Requirement</a></li>
     </ul>
   </div>
 
@@ -1460,83 +1695,36 @@
 </nav>
 <a class="skip-link" href="#main">Skip to content</a>
 
-  <!-- SHARED NAV (also produced autonomously as a self-contained header for this single-page context) -->
-  <nav id="nav" role="navigation" aria-label="Main navigation">
-    <div class="nav-inner">
-      <a href="/" class="nav-logo" aria-label="Balaji Springs — Home">
-        <img
-          src="https://pvrcpiefixytcqxneunr.supabase.co/storage/v1/object/public/lpb-images/logos/balaji-springs.png"
-          alt="Balaji Springs"
-          height="40"
-          style="height:40px;width:auto;object-fit:contain;"
-        >
-      </a>
-      <div class="nav-links" role="list">
-        <a href="/" aria-current="page" role="listitem">Home</a>
-      </div>
-      <div class="nav-cta">
-        <a href="#enquiry-form" class="btn btn-primary" style="padding:0.55rem 1.25rem;font-size:0.825rem;">Submit Enquiry</a>
-      </div>
-      <button class="nav-hamburger" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-mobile">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </nav>
-
-  <div class="nav-mobile" id="nav-mobile" role="navigation" aria-label="Mobile navigation">
-    <a href="/" aria-current="page">Home</a>
-    <a href="#industries">Industries</a>
-    <a href="#spring-types">Spring Types</a>
-    <a href="#approach">Our Approach</a>
-    <a href="#enquiry-form">Submit Enquiry</a>
-    <a href="#enquiry-form" class="btn btn-primary nav-mobile-cta" style="width:100%;justify-content:center;margin-top:0.5rem;">Submit a Technical Enquiry</a>
-  </div>
-
   <main id="main" tabindex="-1">
 
-    <!-- ═══ HERO ══════════════════════════════════════════════════════════ -->
+    <!-- ═══ SECTION 1: HERO ═══════════════════════════════════════════════ -->
     <section class="page-hero" id="hero">
       <div class="page-hero-bg" aria-hidden="true"></div>
       <div class="page-hero-scrim" aria-hidden="true"></div>
 
       <div class="page-hero-content">
         <div class="page-hero-inner">
-          <p class="page-hero-kicker reveal">Precision Spring Solutions for Manufacturers &amp; OEMs</p>
-
-          <h1 class="reveal reveal-delay-1">
-            Spring Solutions That Start With
-            <span class="accent-line">Your Application</span>
+          <h1 class="reveal">
+            The Right Spring Starts with
+            <span class="accent-line">Understanding Your Application.</span>
           </h1>
 
+          <p class="hero-lede reveal reveal-delay-1">
+            Every industry has unique mechanical challenges. From agricultural machinery and garage doors to automotive systems and industrial equipment, the right spring plays a critical role in movement, load management, and reliable operation.
+          </p>
+
           <p class="hero-lede reveal reveal-delay-2">
-            Balaji Springs works with manufacturers, OEMs, and engineering teams who need more than a catalogue part number. Every enquiry begins with a conversation about what the spring actually does: the function it performs, the load it must carry, the environment it operates in, and the cycle it must sustain.
+            Balaji Springs provides spring solutions tailored to application requirements, helping manufacturers find the right balance of performance, durability, and precision.
           </p>
 
-          <p class="hero-lede reveal reveal-delay-3">
-            Across agriculture and farm equipment, garage door systems, automotive and commercial vehicles, industrial doors, roller shutters, and industrial machinery, the right spring specification can determine whether an assembly performs reliably or creates recurring maintenance problems.
+          <div class="page-hero-actions reveal reveal-delay-3">
+            <a href="#contact" class="btn btn-primary" style="font-size:0.95rem;padding:0.875rem 2rem;">Discuss Your Spring Requirement</a>
+            <a href="#industries" class="btn btn-secondary" style="font-size:0.95rem;">Explore Industry Solutions</a>
+          </div>
+
+          <p class="hero-support reveal reveal-delay-4">
+            Looking for a standard spring or a custom-engineered solution? Share your application requirements with our team.
           </p>
-
-          <div class="page-hero-actions reveal reveal-delay-4">
-            <a href="#enquiry-form" class="btn btn-primary" style="font-size:0.95rem;padding:0.875rem 2rem;">Submit a Technical Enquiry</a>
-            <a href="#approach" class="btn btn-secondary" style="font-size:0.95rem;">Our Approach</a>
-          </div>
-
-          <div class="hero-trust reveal reveal-delay-5">
-            <div class="hero-trust-item">
-              <span class="hero-trust-label">Applications</span>
-              <span class="hero-trust-value">6+ Industries</span>
-            </div>
-            <div class="hero-trust-divider" aria-hidden="true"></div>
-            <div class="hero-trust-item">
-              <span class="hero-trust-label">Spring Types</span>
-              <span class="hero-trust-value">5 Categories</span>
-            </div>
-            <div class="hero-trust-divider" aria-hidden="true"></div>
-            <div class="hero-trust-item">
-              <span class="hero-trust-label">Custom Development</span>
-              <span class="hero-trust-value">Available</span>
-            </div>
-          </div>
         </div>
       </div>
 
@@ -1551,108 +1739,326 @@
       <div class="marquee-track">
         <!-- First copy -->
         <span class="marquee-item"><span class="marquee-dot"></span>Agriculture &amp; Farm Equipment</span>
-        <span class="marquee-item"><span class="marquee-dot"></span>Garage Door Systems</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Garage Doors &amp; Door Systems</span>
         <span class="marquee-item"><span class="marquee-dot"></span>Automotive &amp; Commercial Vehicles</span>
         <span class="marquee-item"><span class="marquee-dot"></span>Industrial Doors &amp; Roller Shutters</span>
-        <span class="marquee-item"><span class="marquee-dot"></span>Industrial Machinery</span>
-        <span class="marquee-item"><span class="marquee-dot"></span>Specialised OEM Applications</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Industrial Machinery &amp; Equipment</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Other OEM &amp; Specialized Applications</span>
         <span class="marquee-item"><span class="marquee-dot"></span>Compression Springs</span>
         <span class="marquee-item"><span class="marquee-dot"></span>Extension Springs</span>
         <span class="marquee-item"><span class="marquee-dot"></span>Torsion Springs</span>
         <span class="marquee-item"><span class="marquee-dot"></span>Double-Torsion Springs</span>
-        <span class="marquee-item"><span class="marquee-dot"></span>Custom Spring Development</span>
-        <span class="marquee-item"><span class="marquee-dot"></span>Technical Consultation</span>
         <!-- Second copy for seamless loop -->
         <span class="marquee-item"><span class="marquee-dot"></span>Agriculture &amp; Farm Equipment</span>
-        <span class="marquee-item"><span class="marquee-dot"></span>Garage Door Systems</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Garage Doors &amp; Door Systems</span>
         <span class="marquee-item"><span class="marquee-dot"></span>Automotive &amp; Commercial Vehicles</span>
         <span class="marquee-item"><span class="marquee-dot"></span>Industrial Doors &amp; Roller Shutters</span>
-        <span class="marquee-item"><span class="marquee-dot"></span>Industrial Machinery</span>
-        <span class="marquee-item"><span class="marquee-dot"></span>Specialised OEM Applications</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Industrial Machinery &amp; Equipment</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Other OEM &amp; Specialized Applications</span>
         <span class="marquee-item"><span class="marquee-dot"></span>Compression Springs</span>
         <span class="marquee-item"><span class="marquee-dot"></span>Extension Springs</span>
         <span class="marquee-item"><span class="marquee-dot"></span>Torsion Springs</span>
         <span class="marquee-item"><span class="marquee-dot"></span>Double-Torsion Springs</span>
-        <span class="marquee-item"><span class="marquee-dot"></span>Custom Spring Development</span>
-        <span class="marquee-item"><span class="marquee-dot"></span>Technical Consultation</span>
       </div>
     </div>
 
-    <!-- ═══ INDUSTRIES ════════════════════════════════════════════════════ -->
-    <section class="section-pad" id="industries">
+    <!-- ═══ SECTION 2: THE PROBLEM ════════════════════════════════════════ -->
+    <section class="section-pad" id="pain-points">
       <div class="container">
         <div class="section-header center reveal">
-          <span class="kicker">Industries We Serve</span>
-          <h2>Contexts We Understand</h2>
-          <p>Spring requirements differ considerably from one industry to the next. The loading profile of a garage door counterbalance spring, the corrosion demands on an agricultural implement spring, and the precision tolerance requirements of an automotive component are each distinct engineering problems.</p>
+          <span class="kicker">Why Spring Selection Matters</span>
+          <h2>A Small Component Can Make a Big Difference.</h2>
+          <p>Springs are essential components in countless mechanical systems. They store and release energy, absorb movement, apply force, and help mechanisms operate as intended.</p>
+          <p>However, selecting the wrong spring can affect the performance of the entire assembly.</p>
         </div>
 
-        <div class="industries-grid">
-          <div class="industry-card reveal reveal-delay-1">
-            <div class="industry-card-icon" aria-hidden="true">
-              <!-- Tractor / Agriculture icon -->
-              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="7" cy="17" r="3"/><circle cx="17" cy="17" r="2"/><path d="M4 17V8l3-4h7l3 4v3M10 4v4M4 12h12"/></svg>
-            </div>
-            <h3>Agriculture and Farm Equipment</h3>
-            <p>Agricultural machinery operates in some of the most demanding conditions a spring can encounter: soil contact, moisture, dust, vibration, and seasonal load variation. Springs used in seeders, cultivators, harvesters, and implement linkages need to be specified with those operating realities in mind.</p>
+        <h3 class="pain-subhead reveal">Common Spring-Related Challenges</h3>
+
+        <div class="pain-grid">
+          <div class="pain-card reveal reveal-delay-1">
+            <div class="pain-card-num" aria-hidden="true">01</div>
+            <h3>Premature Spring Failure</h3>
+            <p>Repeated loading, excessive stress, unsuitable materials, or incorrect design parameters can contribute to fatigue and early failure.</p>
           </div>
 
-          <div class="industry-card reveal reveal-delay-2">
-            <div class="industry-card-icon" aria-hidden="true">
-              <!-- Door icon -->
-              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18M14 12h1"/></svg>
-            </div>
-            <h3>Garage Doors and Door Systems</h3>
-            <p>Torsion and extension springs are central to the counterbalance mechanism of overhead garage doors. Correct specification of spring dimensions, wire diameter, and cycle rating relative to door weight and travel is important to both performance and service life.</p>
+          <div class="pain-card reveal reveal-delay-2">
+            <div class="pain-card-num" aria-hidden="true">02</div>
+            <h3>Inconsistent Force and Performance</h3>
+            <p>A spring that does not match the application's load and deflection requirements may affect movement, positioning, and mechanical performance.</p>
           </div>
 
-          <div class="industry-card reveal reveal-delay-3">
-            <div class="industry-card-icon" aria-hidden="true">
-              <!-- Car icon -->
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l2-5h14l2 5M3 11v5h1m16 0h1v-5M5 16h14M7 16v2m10-2v2"/><circle cx="7" cy="18" r="1"/><circle cx="17" cy="18" r="1"/></svg>
-            </div>
-            <h3>Automotive and Commercial Vehicles</h3>
-            <p>Component manufacturers and tier suppliers working in automotive and commercial vehicle applications often require springs produced to precise dimensional and force tolerances, suitable for integration into larger assemblies where consistency across production quantities matters.</p>
+          <div class="pain-card reveal reveal-delay-3">
+            <div class="pain-card-num" aria-hidden="true">03</div>
+            <h3>Wear in Demanding Environments</h3>
+            <p>Moisture, corrosion, dust, temperature variations, and operating conditions can influence spring performance over time.</p>
           </div>
 
-          <div class="industry-card reveal reveal-delay-4">
-            <div class="industry-card-icon" aria-hidden="true">
-              <!-- Shutter icon -->
-              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="3" rx="1"/><rect x="2" y="8" width="20" height="3" rx="1"/><rect x="2" y="13" width="20" height="3" rx="1"/><path d="M10 19l4-3v6l-4-3z"/></svg>
-            </div>
-            <h3>Industrial Doors and Roller Shutters</h3>
-            <p>Commercial and industrial door systems, including roller shutters and high-cycle industrial doors, depend on springs that can sustain repeated operation across demanding duty cycles. Specification requirements can vary significantly with door size, weight, and installation environment.</p>
+          <div class="pain-card reveal reveal-delay-4">
+            <div class="pain-card-num" aria-hidden="true">04</div>
+            <h3>Difficulty Finding the Right Specification</h3>
+            <p>Standard springs may not always meet the dimensional, force, or functional requirements of specialized machinery.</p>
           </div>
 
-          <div class="industry-card reveal reveal-delay-5">
-            <div class="industry-card-icon" aria-hidden="true">
-              <!-- Gear / machinery icon -->
-              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.22 4.22l2.12 2.12M17.66 17.66l2.12 2.12M2 12h3M19 12h3M4.22 19.78l2.12-2.12M17.66 6.34l2.12-2.12"/></svg>
-            </div>
-            <h3>Industrial Machinery and Equipment</h3>
-            <p>Machinery manufacturers frequently encounter spring requirements that fall outside standard catalogue offerings, whether due to dimensional constraints, force requirements, or the nature of the operating environment. Custom and semi-custom spring development can be appropriate for these contexts.</p>
+          <div class="pain-card reveal reveal-delay-5">
+            <div class="pain-card-num" aria-hidden="true">05</div>
+            <h3>Unplanned Maintenance and Downtime</h3>
+            <p>Spring-related failures can require component replacement, maintenance intervention, and equipment downtime.</p>
           </div>
 
-          <div class="industry-card reveal reveal-delay-6">
-            <div class="industry-card-icon" aria-hidden="true">
-              <!-- OEM / circuit icon -->
-              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7 8h10M7 12h6M7 16h8"/></svg>
-            </div>
-            <h3>Specialised OEM Applications</h3>
-            <p>OEMs developing new products, updating existing designs, or sourcing replacement components for discontinued parts can discuss their requirements with our team. Whether the need is a prototype quantity or a production supply, we can engage at the specification stage.</p>
+          <div class="pain-card pain-card-solution reveal reveal-delay-6">
+            <div class="pain-card-num" aria-hidden="true">The Solution</div>
+            <h3>Choosing the right spring begins with understanding the application.</h3>
+            <p>Load requirements, operating movement, available space, material selection, environmental conditions, and expected operating cycles all influence spring selection.</p>
+            <a href="#contact" class="btn btn-ghost">Let’s Understand Your Application</a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ═══ SPRING TYPES ══════════════════════════════════════════════════ -->
+    <!-- ═══ SECTION 3: INDUSTRY-WISE SPRING SOLUTIONS ═════════════════════ -->
+    <section class="section-pad" id="industries">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="kicker">Industry-Wise Spring Solutions</span>
+          <h2>Engineered for the Applications That Keep Industries Moving.</h2>
+          <p>Different industries demand different spring characteristics. Explore common application challenges and the factors to consider when selecting a spring solution.</p>
+        </div>
+
+        <div class="ind-tabs reveal" role="tablist" aria-label="Industries">
+          <button class="ind-tab" role="tab" id="tab-agri" aria-controls="panel-agri" aria-selected="true">
+            <span class="ind-tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="7" cy="17" r="3"/><circle cx="17" cy="17" r="2"/><path d="M4 17V8l3-4h7l3 4v3M10 4v4M4 12h12"/></svg></span>
+            <span><span class="ind-tab-num">01</span>Agriculture &amp; Farm Equipment</span>
+          </button>
+          <button class="ind-tab" role="tab" id="tab-garage" aria-controls="panel-garage" aria-selected="false" tabindex="-1">
+            <span class="ind-tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18M14 12h1"/></svg></span>
+            <span><span class="ind-tab-num">02</span>Garage Doors &amp; Door Systems</span>
+          </button>
+          <button class="ind-tab" role="tab" id="tab-auto" aria-controls="panel-auto" aria-selected="false" tabindex="-1">
+            <span class="ind-tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 11l2-5h14l2 5M3 11v5h1m16 0h1v-5M5 16h14M7 16v2m10-2v2"/><circle cx="7" cy="18" r="1"/><circle cx="17" cy="18" r="1"/></svg></span>
+            <span><span class="ind-tab-num">03</span>Automotive &amp; Commercial Vehicles</span>
+          </button>
+          <button class="ind-tab" role="tab" id="tab-shutter" aria-controls="panel-shutter" aria-selected="false" tabindex="-1">
+            <span class="ind-tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="3" rx="1"/><rect x="2" y="8" width="20" height="3" rx="1"/><rect x="2" y="13" width="20" height="3" rx="1"/><path d="M10 19l4-3v6l-4-3z"/></svg></span>
+            <span><span class="ind-tab-num">04</span>Industrial Doors &amp; Roller Shutters</span>
+          </button>
+          <button class="ind-tab" role="tab" id="tab-machinery" aria-controls="panel-machinery" aria-selected="false" tabindex="-1">
+            <span class="ind-tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.22 4.22l2.12 2.12M17.66 17.66l2.12 2.12M2 12h3M19 12h3M4.22 19.78l2.12-2.12M17.66 6.34l2.12-2.12"/></svg></span>
+            <span><span class="ind-tab-num">05</span>Industrial Machinery &amp; Equipment</span>
+          </button>
+          <button class="ind-tab" role="tab" id="tab-oem" aria-controls="panel-oem" aria-selected="false" tabindex="-1">
+            <span class="ind-tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7 8h10M7 12h6M7 16h8"/></svg></span>
+            <span><span class="ind-tab-num">06</span>Other OEM &amp; Specialized Applications</span>
+          </button>
+        </div>
+
+        <!-- 01 Agriculture -->
+        <div class="ind-panel" role="tabpanel" id="panel-agri" aria-labelledby="tab-agri">
+          <div class="ind-panel-head">
+            <span class="ind-panel-label">01. Agriculture &amp; Farm Equipment</span>
+            <h3>Reliable Spring Solutions for Agricultural Machinery</h3>
+            <p>Agricultural equipment operates under changing field conditions, repeated mechanical movement, vibration, and exposure to dust and moisture. Spring performance can influence equipment operation, component movement, and maintenance requirements.</p>
+          </div>
+          <div class="ind-cols">
+            <div class="ind-col">
+              <h4>Common Challenges</h4>
+              <ul class="tick-list">
+                <li>Repeated loading and vibration during field operations.</li>
+                <li>Fatigue caused by demanding operating cycles.</li>
+                <li>Exposure to moisture, dust, and corrosive environments.</li>
+                <li>The need for application-specific dimensions and mechanical performance.</li>
+              </ul>
+            </div>
+            <div class="ind-col">
+              <h4>How the Right Spring Helps</h4>
+              <p>A suitable spring design considers the equipment's operating load, movement, material requirements, environmental exposure, and expected service conditions.</p>
+              <p>Balaji Springs can help evaluate spring requirements for suitable agricultural machinery and related applications.</p>
+            </div>
+            <div class="ind-col">
+              <h4>Potential Applications</h4>
+              <ul class="tick-list">
+                <li>Agricultural implements and machinery.</li>
+                <li>Rake wheels and spring tines.</li>
+                <li>Mechanical linkages and moving assemblies.</li>
+                <li>Custom spring requirements for farm equipment.</li>
+              </ul>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn-primary">Discuss Your Agricultural Equipment Requirements</a>
+        </div>
+
+        <!-- 02 Garage Doors -->
+        <div class="ind-panel" role="tabpanel" id="panel-garage" aria-labelledby="tab-garage" hidden>
+          <div class="ind-panel-head">
+            <span class="ind-panel-label">02. Garage Doors &amp; Door Systems</span>
+            <h3>Smooth Door Operation Starts with the Right Spring.</h3>
+            <p>Garage door systems rely on properly specified springs to assist with counterbalancing door weight and supporting controlled movement. Incorrect spring selection or deterioration can affect system operation and safety.</p>
+          </div>
+          <div class="ind-cols">
+            <div class="ind-col">
+              <h4>Common Challenges</h4>
+              <ul class="tick-list">
+                <li>Inconsistent door balance.</li>
+                <li>Spring fatigue after repeated opening and closing.</li>
+                <li>Incorrect spring specifications for door weight and geometry.</li>
+                <li>Replacement difficulties when original specifications are unavailable.</li>
+              </ul>
+            </div>
+            <div class="ind-col">
+              <h4>How the Right Spring Helps</h4>
+              <p>Spring selection should consider door weight, drum and shaft configuration, required torque, operating cycles, dimensions, and system design.</p>
+              <p>Balaji Springs offers relevant spring and garage door hardware solutions to help customers address their application requirements.</p>
+            </div>
+            <div class="ind-col">
+              <h4>Potential Applications</h4>
+              <ul class="tick-list">
+                <li>Residential garage doors.</li>
+                <li>Commercial garage door systems.</li>
+                <li>Industrial door mechanisms.</li>
+                <li>Torsion spring assemblies and compatible hardware.</li>
+              </ul>
+            </div>
+          </div>
+          <p class="ind-note"><strong>Important:</strong> Garage door torsion springs store substantial mechanical energy. Installation, adjustment, and replacement should be performed by qualified professionals.</p>
+          <a href="#contact" class="btn btn-primary">Find the Right Solution for Your Garage Door System</a>
+        </div>
+
+        <!-- 03 Automotive -->
+        <div class="ind-panel" role="tabpanel" id="panel-auto" aria-labelledby="tab-auto" hidden>
+          <div class="ind-panel-head">
+            <span class="ind-panel-label">03. Automotive &amp; Commercial Vehicles</span>
+            <h3>Precision Springs for Demanding Automotive Applications.</h3>
+            <p>Automotive components operate under repeated mechanical loads, vibration, temperature variations, and demanding performance requirements. Spring selection is an important consideration in designing and maintaining reliable assemblies.</p>
+          </div>
+          <div class="ind-cols">
+            <div class="ind-col">
+              <h4>Common Challenges</h4>
+              <ul class="tick-list">
+                <li>Repeated stress and fatigue.</li>
+                <li>Inconsistent force or return movement.</li>
+                <li>Limited installation space and dimensional constraints.</li>
+                <li>Material and quality requirements for specific applications.</li>
+              </ul>
+            </div>
+            <div class="ind-col">
+              <h4>How the Right Spring Helps</h4>
+              <p>A suitable spring solution starts with clearly defined dimensions, material properties, load requirements, operating conditions, and applicable quality standards.</p>
+            </div>
+            <div class="ind-col">
+              <h4>Potential Applications</h4>
+              <ul class="tick-list">
+                <li>Automotive mechanisms and assemblies.</li>
+                <li>Engine and valve-related applications, where suitable.</li>
+                <li>Brake-related spring components, where suitable.</li>
+                <li>Commercial vehicle and industrial vehicle components.</li>
+              </ul>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn-primary">Discuss Your Automotive Spring Requirements</a>
+        </div>
+
+        <!-- 04 Industrial Doors -->
+        <div class="ind-panel" role="tabpanel" id="panel-shutter" aria-labelledby="tab-shutter" hidden>
+          <div class="ind-panel-head">
+            <span class="ind-panel-label">04. Industrial Doors &amp; Roller Shutters</span>
+            <h3>Designed Around Repeated Movement and Operating Loads.</h3>
+            <p>Industrial doors and roller shutter systems require mechanical components that support their intended movement and operating conditions.</p>
+            <p>Spring selection can influence the balance, return force, and overall operation of the mechanism.</p>
+          </div>
+          <div class="ind-cols">
+            <div class="ind-col">
+              <h4>Common Challenges</h4>
+              <ul class="tick-list">
+                <li>Repeated opening and closing cycles.</li>
+                <li>Inconsistent lifting or return force.</li>
+                <li>Corrosion exposure in demanding environments.</li>
+                <li>Matching spring specifications to a particular door mechanism.</li>
+              </ul>
+            </div>
+            <div class="ind-col">
+              <h4>How the Right Spring Helps</h4>
+              <p>The correct specification considers the mechanism's design, load, travel, operating frequency, material, and environmental exposure.</p>
+            </div>
+            <div class="ind-col">
+              <h4>Potential Applications</h4>
+              <ul class="tick-list">
+                <li>Industrial door mechanisms.</li>
+                <li>Roller shutter assemblies.</li>
+                <li>Commercial access systems.</li>
+                <li>Custom spring requirements for door manufacturers.</li>
+              </ul>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn-primary">Share Your Door System Specifications</a>
+        </div>
+
+        <!-- 05 Industrial Machinery -->
+        <div class="ind-panel" role="tabpanel" id="panel-machinery" aria-labelledby="tab-machinery" hidden>
+          <div class="ind-panel-head">
+            <span class="ind-panel-label">05. Industrial Machinery &amp; Equipment</span>
+            <h3>Custom Spring Solutions for Your Engineering Requirements.</h3>
+            <p>Industrial machinery depends on components that deliver the required force, movement, and mechanical response. When a standard spring does not fit the application, a customized solution may be necessary.</p>
+          </div>
+          <div class="ind-cols">
+            <div class="ind-col">
+              <h4>Common Challenges</h4>
+              <ul class="tick-list">
+                <li>Non-standard dimensions or installation constraints.</li>
+                <li>Specific load and deflection requirements.</li>
+                <li>Repeated mechanical stress.</li>
+                <li>Replacement of obsolete or difficult-to-source components.</li>
+              </ul>
+            </div>
+            <div class="ind-col">
+              <h4>How the Right Spring Helps</h4>
+              <p>Spring development begins with understanding the component's purpose, operating loads, available space, material requirements, and performance expectations.</p>
+            </div>
+            <div class="ind-col">
+              <h4>Potential Applications</h4>
+              <ul class="tick-list">
+                <li>Industrial machinery and equipment.</li>
+                <li>Mechanical assemblies.</li>
+                <li>Manufacturing equipment.</li>
+                <li>Custom OEM components.</li>
+                <li>Specialized spring requirements.</li>
+              </ul>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn-primary">Discuss a Custom Spring Solution</a>
+        </div>
+
+        <!-- 06 Other OEM -->
+        <div class="ind-panel" role="tabpanel" id="panel-oem" aria-labelledby="tab-oem" hidden>
+          <div class="ind-panel-head">
+            <span class="ind-panel-label">06. Other OEM &amp; Specialized Applications</span>
+            <h3>When Standard Specifications Are Not Enough.</h3>
+            <p>Every machine is designed around a particular set of operating conditions. Specialized applications may require springs with unique dimensions, force characteristics, materials, or configurations.</p>
+            <p>Balaji Springs can assess custom spring enquiries based on drawings, samples, specifications, and application details.</p>
+          </div>
+          <div class="ind-cols ind-cols-single">
+            <div class="ind-col">
+              <h4>Potential Requirements</h4>
+              <ul class="tick-list">
+                <li>Custom dimensions.</li>
+                <li>Application-specific spring characteristics.</li>
+                <li>Prototype and product-development requirements.</li>
+                <li>Replacement springs based on existing samples.</li>
+                <li>Production requirements for OEMs and equipment manufacturers.</li>
+              </ul>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn-primary">Share Your Custom Spring Requirement</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ SECTION 4: UNDERSTANDING SPRING TYPES ═════════════════════════ -->
     <section class="section-pad" id="spring-types">
       <div class="container">
         <div class="spring-types-layout">
           <div class="spring-types-image reveal">
             <img
               src="assets/spring-types-variety.jpg"
-              alt="Five spring varieties — compression, extension, torsion, double-torsion, and custom — arranged in a flat-lay on grey"
+              alt="Compression, extension, torsion and double-torsion springs arranged on a grey surface"
               width="1200" height="900"
               loading="lazy"
             >
@@ -1660,9 +2066,9 @@
 
           <div>
             <div class="section-header reveal">
-              <span class="kicker">Spring Types</span>
-              <h2>Five Categories of Spring Product</h2>
-              <p>The right type for a given application depends on the direction and nature of the load, the available space, the required movement, and the function the spring needs to perform within the assembly.</p>
+              <span class="kicker">Understanding Spring Types</span>
+              <h2>Which Type of Spring Does Your Application Need?</h2>
+              <p>Different spring designs perform different mechanical functions. Understanding these differences is the first step toward selecting a suitable component.</p>
             </div>
 
             <div class="spring-type-list">
@@ -1671,7 +2077,13 @@
                   <span class="spring-type-num">01</span>
                   <h3>Compression Springs</h3>
                 </div>
-                <p>Compression springs resist a compressive force and return to their free length when that force is removed. They are among the most widely used spring types across industrial, automotive, and machinery applications. Dimensional parameters including free length, outer diameter, wire diameter, and spring rate determine their suitability for a given application.</p>
+                <p>Compression springs resist compressive forces and return toward their original shape when the load is removed, within their elastic operating range.</p>
+                <dl class="spring-type-meta">
+                  <dt>Common Applications</dt>
+                  <dd>Mechanical assemblies, equipment mechanisms, automotive components, and industrial devices.</dd>
+                  <dt>Selection Factors</dt>
+                  <dd>Free length, outside diameter, wire diameter, spring rate, working load, and available compression travel.</dd>
+                </dl>
               </div>
 
               <div class="spring-type-item reveal reveal-delay-2">
@@ -1679,7 +2091,13 @@
                   <span class="spring-type-num">02</span>
                   <h3>Extension Springs</h3>
                 </div>
-                <p>Extension springs store energy under tensile load and pull back toward their natural length when the load is released. They are commonly used where two components need to be drawn together or returned to a rest position. End configuration and initial tension are important specification considerations alongside dimensional parameters.</p>
+                <p>Extension springs resist pulling forces and are designed to extend under load.</p>
+                <dl class="spring-type-meta">
+                  <dt>Common Applications</dt>
+                  <dd>Door mechanisms, return mechanisms, agricultural equipment, and mechanical assemblies.</dd>
+                  <dt>Selection Factors</dt>
+                  <dd>Initial tension, extended length, hook configuration, working load, and expected operating cycles.</dd>
+                </dl>
               </div>
 
               <div class="spring-type-item reveal reveal-delay-3">
@@ -1687,7 +2105,13 @@
                   <span class="spring-type-num">03</span>
                   <h3>Torsion Springs</h3>
                 </div>
-                <p>Torsion springs exert a rotational force, or torque, when twisted through an arc. They are widely used in counterbalance systems, hinges, latches, and mechanisms where rotational resistance or return force is needed. Leg configuration, coil direction, and deflection angle are key application parameters.</p>
+                <p>Torsion springs generate torque when rotated through their intended angular range.</p>
+                <dl class="spring-type-meta">
+                  <dt>Common Applications</dt>
+                  <dd>Garage doors, hinges, counterbalance systems, and other rotational mechanisms.</dd>
+                  <dt>Selection Factors</dt>
+                  <dd>Torque requirement, angular deflection, winding direction, coil dimensions, material, and fatigue requirements.</dd>
+                </dl>
               </div>
 
               <div class="spring-type-item reveal reveal-delay-4">
@@ -1695,120 +2119,85 @@
                   <span class="spring-type-num">04</span>
                   <h3>Double-Torsion Springs</h3>
                 </div>
-                <p>Double-torsion springs consist of two coil sections wound in opposite directions and connected at a central point, providing balanced torque on both sides of a pivot. They are used in applications where load symmetry or a specific torque profile is required across a mechanism.</p>
+                <p>Double-torsion springs consist of two torsion spring sections connected by a central portion and can provide torque within suitable mechanical arrangements.</p>
+                <dl class="spring-type-meta">
+                  <dt>Common Applications</dt>
+                  <dd>Specialized mechanisms requiring coordinated rotational spring action.</dd>
+                  <dt>Selection Factors</dt>
+                  <dd>Geometry, torque requirements, operating angles, mounting configuration, and available space.</dd>
+                </dl>
               </div>
+            </div>
 
-              <div class="spring-type-item reveal reveal-delay-5">
-                <div class="spring-type-header">
-                  <span class="spring-type-num">05</span>
-                  <h3>Custom Spring Development</h3>
-                </div>
-                <p>Where a standard spring type does not meet the dimensional, force, material, or functional requirements of the application, custom spring development may be appropriate. Customers can share drawings, physical samples, or written specifications as a starting point for a technical discussion.</p>
-              </div>
+            <div class="help-box reveal">
+              <h3>Need Help Identifying the Right Spring?</h3>
+              <p>You do not need to know the exact spring type before contacting us. Share your application details, drawing, or existing component information.</p>
+              <a href="#contact" class="btn btn-primary">Get Help with Spring Selection</a>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ═══ APPROACH ══════════════════════════════════════════════════════ -->
-    <section class="section-pad" id="approach">
-      <div class="container">
-        <div class="split-band">
-          <div class="split-image-col reveal">
-            <img
-              src="assets/approach-technical-discussion.jpg"
-              alt="Two engineers reviewing technical spring drawings and components at a workbench"
-              width="1200" height="900"
-              loading="lazy"
-            >
-          </div>
-
-          <div class="split-content-col reveal reveal-delay-2">
-            <span class="kicker">Our Approach</span>
-            <h2>Application Before Specification</h2>
-            <p>A spring is specified correctly only when its role within the assembly is properly understood. Matching a nominal dimension without accounting for operating load, deflection range, environmental exposure, duty cycle, and available space can result in a component that fits but does not perform reliably over time.</p>
-            <p>At Balaji Springs, engagement begins with understanding what the spring is being asked to do.</p>
-
-            <div class="approach-steps">
-              <div class="approach-step">
-                <div class="approach-step-dot" aria-hidden="true"></div>
-                <p><strong>Function and load:</strong> what the spring must do, the forces it must manage, the movement it must accommodate.</p>
-              </div>
-              <div class="approach-step">
-                <div class="approach-step-dot" aria-hidden="true"></div>
-                <p><strong>Environment and cycle:</strong> the conditions the spring operates in and how frequently it will be asked to work.</p>
-              </div>
-              <div class="approach-step">
-                <div class="approach-step-dot" aria-hidden="true"></div>
-                <p><strong>Type and material:</strong> which spring type may be suitable, what material considerations apply, and what dimensional parameters are worth examining.</p>
-              </div>
-              <div class="approach-step">
-                <div class="approach-step-dot" aria-hidden="true"></div>
-                <p><strong>Early engagement welcome:</strong> if you are at an early stage of a project, a replacement sourcing exercise, or a redesign, we are happy to engage at whatever point is useful.</p>
-              </div>
-            </div>
-
-            <p style="font-size:0.875rem;color:var(--text-secondary);font-style:italic;margin-top:0.5rem;">This approach is not about making simple selections more complicated. It is about making sure the specification discussion is grounded in the actual application rather than a catalogue default.</p>
-
-            <div style="margin-top:0.5rem;">
-              <a href="#enquiry-form" class="btn btn-primary">Start the Conversation</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══ PAIN POINTS ═══════════════════════════════════════════════════ -->
-    <section class="section-pad" id="pain-points">
+    <!-- ═══ SECTION 5: SPRING ENGINEERING ═════════════════════════════════ -->
+    <section class="section-pad" id="engineering">
       <div class="container">
         <div class="section-header center reveal">
-          <span class="kicker" style="color:rgba(245,244,242,0.55);">Common Challenges</span>
-          <h2 style="color:#f5f4f2;">Common Spring-Related Challenges in Manufacturing</h2>
-          <p style="color:rgba(245,244,242,0.62);">Spring failures and performance issues in manufactured equipment rarely stay isolated. They tend to create downstream consequences: unplanned maintenance, production stoppages, warranty claims, or repeated procurement cycles for the same component.</p>
+          <span class="kicker">Spring Engineering</span>
+          <h2>Understand the Factors That Influence Spring Performance.</h2>
+          <p>Selecting a spring involves more than matching its physical dimensions. The right choice depends on how the spring will operate within the complete mechanical system.</p>
         </div>
 
-        <div class="pain-grid">
-          <div class="pain-card reveal reveal-delay-1">
-            <div class="pain-card-num" aria-hidden="true">01</div>
-            <h3>Premature Spring Failure</h3>
-            <p>Springs that fail earlier than expected are often the result of repeated loading beyond the spring's design stress, unsuitable material for the environment, or design parameters that do not account for the actual duty cycle.</p>
-          </div>
+        <div class="edu-grid">
+          <article class="edu-card reveal reveal-delay-1">
+            <h3>What Is Spring Rate?</h3>
+            <p>Spring rate describes the force required to produce a unit of deflection in a linear spring, within its intended operating range.</p>
+            <p>A spring with an unsuitable rate may not deliver the required force or movement for the application.</p>
+          </article>
 
-          <div class="pain-card reveal reveal-delay-2">
-            <div class="pain-card-num" aria-hidden="true">02</div>
-            <h3>Inconsistent Force and Performance</h3>
-            <p>When a spring does not match the load and deflection requirements of the application, performance across the assembly can become inconsistent, manifesting as variable output or poor mechanism response.</p>
-          </div>
+          <article class="edu-card edu-card-tall reveal reveal-delay-2">
+            <h3>Why Does a Spring Fail Prematurely?</h3>
+            <p>Several factors can contribute to spring failure:</p>
+            <ul class="tick-list">
+              <li>Excessive operating stress.</li>
+              <li>Repeated loading and fatigue.</li>
+              <li>Incorrect dimensions or design parameters.</li>
+              <li>Unsuitable material selection.</li>
+              <li>Corrosion or environmental exposure.</li>
+              <li>Improper installation or operation.</li>
+            </ul>
+            <p>Understanding the operating conditions helps engineers identify the likely causes and evaluate appropriate corrective actions.</p>
+          </article>
 
-          <div class="pain-card reveal reveal-delay-3">
-            <div class="pain-card-num" aria-hidden="true">03</div>
-            <h3>Environmental Wear and Degradation</h3>
-            <p>Moisture, corrosion, dust, and temperature variation can degrade spring performance and service life significantly, particularly in agricultural, outdoor, or industrial environments.</p>
-          </div>
+          <article class="edu-card reveal reveal-delay-3">
+            <h3>How Does Material Selection Affect Spring Performance?</h3>
+            <p>Material selection influences strength, elasticity, fatigue behaviour, corrosion resistance, and temperature suitability.</p>
+            <p>The correct material depends on the application's mechanical requirements and operating environment.</p>
+          </article>
 
-          <div class="pain-card reveal reveal-delay-4">
-            <div class="pain-card-num" aria-hidden="true">04</div>
-            <h3>Difficulty Finding the Right Specification</h3>
-            <p>Standard spring ranges do not always meet the dimensional, force, or functional requirements of specialised machinery. When the application falls outside catalogue parameters, finding a suitable component becomes difficult.</p>
-          </div>
+          <article class="edu-card reveal reveal-delay-4">
+            <h3>Why Are Working Load and Deflection Important?</h3>
+            <p>Working load describes the force acting on a spring, while deflection describes the change in its dimensions or position under that load.</p>
+            <p>Both factors must be considered to determine whether a spring is suitable for the intended operating conditions.</p>
+          </article>
 
-          <div class="pain-card reveal reveal-delay-5">
-            <div class="pain-card-num" aria-hidden="true">05</div>
-            <h3>Unplanned Downtime from Spring Failures</h3>
-            <p>A spring failure within a larger assembly can halt equipment operation until the component is replaced. When the replacement is difficult to source or requires lead time, the maintenance event becomes a more significant disruption.</p>
-          </div>
+          <article class="edu-card reveal reveal-delay-5">
+            <h3>What Is Spring Fatigue?</h3>
+            <p>Spring fatigue is the progressive development of damage under repeated loading and unloading. Design, material quality, stress levels, surface condition, and operating conditions can all affect fatigue life.</p>
+          </article>
+        </div>
 
-          <div class="pain-card reveal reveal-delay-6">
-            <div class="pain-card-num" aria-hidden="true">06</div>
-            <h3>Incorrect Spring Selection</h3>
-            <p>Selecting a spring based on a single parameter, such as outer diameter or free length, without considering load, travel, space constraints, material, environment, and operating cycle can result in a component that fits but causes reliability problems.</p>
+        <div class="takeaway reveal">
+          <div>
+            <span class="kicker">The Takeaway</span>
+            <p>A spring should be selected according to its function within the complete system—not simply by its appearance or nominal dimensions.</p>
           </div>
+          <a href="#contact" class="btn btn-primary">Discuss Your Technical Requirements with Our Team</a>
         </div>
       </div>
     </section>
 
-    <!-- ═══ CUSTOM REQUIREMENTS ═══════════════════════════════════════════ -->
+    <!-- ═══ SECTION 6: CUSTOM SPRING DEVELOPMENT ══════════════════════════ -->
     <section class="section-pad" id="custom-requirements">
       <div class="container">
         <div class="custom-layout">
@@ -1822,128 +2211,190 @@
           </div>
 
           <div class="custom-content-col reveal reveal-delay-2">
-            <span class="kicker">Custom Spring Requirements</span>
-            <h2>When a Standard Spring Is Not Enough</h2>
-            <p>Not every spring requirement can be met by a standard product. Machinery with tight spatial constraints, assemblies that demand a specific force profile, replacement components for discontinued equipment, and new product development programmes can all present specifications that fall outside what a catalogue range covers.</p>
-            <p>The starting point can be a dimensional drawing, a physical sample of the existing spring, a written specification, or a description of what the spring needs to achieve. From there, the discussion can cover wire diameter, outer and inner dimensions, free length, end configurations, spring rate, material suitability, and any environmental or fatigue considerations relevant to the application.</p>
+            <span class="kicker">Custom Spring Development</span>
+            <h2>Have a Specific Requirement? Start with Your Application.</h2>
+            <p>Not every engineering challenge can be solved with a standard component. Custom spring development can help address specific dimensional, load, movement, and installation requirements.</p>
+            <p>Balaji Springs welcomes enquiries from manufacturers and businesses seeking suitable spring solutions for their applications.</p>
+          </div>
+        </div>
 
-            <div class="custom-bullets">
-              <p class="form-contact-label" style="font-size:0.72rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--text-muted);margin-bottom:0.5rem;">Custom development is appropriate for:</p>
-              <div class="custom-bullet">
-                <span class="custom-bullet-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span>
-                <p>Replacement parts for obsolete or difficult-to-source components</p>
+        <h3 class="steps-title reveal">Our Approach</h3>
+        <ol class="steps-grid">
+          <li class="step-card reveal reveal-delay-1">
+            <span class="step-num" aria-hidden="true">1</span>
+            <h4>Understand the Application</h4>
+            <p>Share the equipment type, component function, operating conditions, and the problem you need to solve.</p>
+          </li>
+          <li class="step-card reveal reveal-delay-2">
+            <span class="step-num" aria-hidden="true">2</span>
+            <h4>Review Technical Requirements</h4>
+            <p>Provide available drawings, dimensions, samples, working loads, deflection requirements, or other specifications.</p>
+          </li>
+          <li class="step-card reveal reveal-delay-3">
+            <span class="step-num" aria-hidden="true">3</span>
+            <h4>Evaluate the Spring Requirements</h4>
+            <p>The required spring type, material, dimensions, and design parameters can be assessed against the intended application.</p>
+          </li>
+          <li class="step-card reveal reveal-delay-4">
+            <span class="step-num" aria-hidden="true">4</span>
+            <h4>Discuss the Suitable Solution</h4>
+            <p>The next steps, feasibility, specifications, quantities, and commercial requirements can be discussed based on the project.</p>
+          </li>
+        </ol>
+
+        <div class="info-box reveal">
+          <h3>Information That Helps Us Understand Your Requirement</h3>
+          <ul class="tick-list tick-list-cols">
+            <li>Component drawing or sample.</li>
+            <li>Spring type, if known.</li>
+            <li>Wire diameter and spring dimensions.</li>
+            <li>Working load and required movement.</li>
+            <li>Operating environment.</li>
+            <li>Expected operating cycles.</li>
+            <li>Required quantity and delivery expectations.</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary">Submit Your Custom Spring Enquiry</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ SECTION 7: MANUFACTURING & QUALITY ════════════════════════════ -->
+    <section class="section-pad" id="quality">
+      <div class="container">
+        <div class="split-band">
+          <div class="split-image-col reveal">
+            <img
+              src="assets/industries-manufacturing-floor.jpg"
+              alt="Spring manufacturing floor"
+              width="1200" height="900"
+              loading="lazy"
+            >
+          </div>
+
+          <div class="split-content-col reveal reveal-delay-2">
+            <span class="kicker">Manufacturing &amp; Quality</span>
+            <h2>Precision Begins with the Right Specifications.</h2>
+            <p>Spring performance depends on the relationship between design, material, manufacturing, and the operating conditions of the final application.</p>
+            <p>When evaluating a spring supplier, customers should consider the supplier's ability to understand technical requirements and provide appropriate manufacturing and quality support.</p>
+
+            <h3 class="approach-title">Key Areas to Evaluate</h3>
+            <div class="approach-steps">
+              <div class="approach-step">
+                <div class="approach-step-dot" aria-hidden="true"></div>
+                <p><strong>Application Understanding:</strong> A clear understanding of how the spring functions within the customer's equipment.</p>
               </div>
-              <div class="custom-bullet">
-                <span class="custom-bullet-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span>
-                <p>Prototype quantities for new product or product revision programmes</p>
+              <div class="approach-step">
+                <div class="approach-step-dot" aria-hidden="true"></div>
+                <p><strong>Material Suitability:</strong> Selection of materials appropriate for the intended mechanical and environmental conditions.</p>
               </div>
-              <div class="custom-bullet">
-                <span class="custom-bullet-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span>
-                <p>Specialised OEM applications where standard springs do not meet dimensional or performance requirements</p>
+              <div class="approach-step">
+                <div class="approach-step-dot" aria-hidden="true"></div>
+                <p><strong>Dimensional Requirements:</strong> Attention to the specified dimensions, tolerances, and configuration.</p>
               </div>
-              <div class="custom-bullet">
-                <span class="custom-bullet-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span>
-                <p>Industrial machinery with non-standard spring envelopes or load profiles</p>
+              <div class="approach-step">
+                <div class="approach-step-dot" aria-hidden="true"></div>
+                <p><strong>Performance Evaluation:</strong> Appropriate inspection and testing based on the product specifications and application requirements.</p>
+              </div>
+              <div class="approach-step">
+                <div class="approach-step-dot" aria-hidden="true"></div>
+                <p><strong>Production Consistency:</strong> Processes that support repeatable results for the required production quantity.</p>
               </div>
             </div>
 
-            <div>
-              <a href="#enquiry-form" class="btn btn-primary">Discuss a Custom Requirement</a>
+            <div style="margin-top:0.5rem;">
+              <a href="#contact" class="btn btn-primary">Discuss Your Manufacturing Requirements</a>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ═══ WHO WE SERVE ══════════════════════════════════════════════════ -->
-    <section class="section-pad" id="who-we-serve">
+    <!-- ═══ SECTION 8: WHY WORK WITH BALAJI SPRINGS ═══════════════════════ -->
+    <section class="section-pad" id="why-us">
       <div class="container">
         <div class="section-header center reveal">
-          <span class="kicker">Who We Work With</span>
-          <h2>Manufacturers, OEMs, and Engineering Teams</h2>
-          <p>Balaji Springs works in business-to-business contexts with manufacturers, OEMs, and engineering teams that require spring components for their equipment or products. If your requirement involves specification support, custom development, or production sourcing, you are likely in the right place.</p>
+          <span class="kicker">Why Work with Balaji Springs?</span>
+          <h2>A Spring Manufacturing Partner for Your Application Requirements.</h2>
+          <p>Finding the right spring supplier is about more than purchasing a component. It is about understanding your requirements and identifying a suitable solution for your equipment or product.</p>
         </div>
 
         <div class="wws-image-band reveal">
           <img
             src="assets/who-we-serve-team.jpg"
-            alt="Production line inside a mid-size manufacturing facility with workers at multiple stations"
+            alt="Production line inside a manufacturing facility"
             width="1920" height="1080"
             loading="lazy"
           >
           <div class="wws-image-band-scrim" aria-hidden="true"></div>
-          <div class="wws-image-band-caption">Built for manufacturing and engineering teams</div>
         </div>
 
         <div class="wws-grid">
           <div class="wws-card reveal reveal-delay-1">
-            <h3>Agricultural Equipment Manufacturers</h3>
-            <p>Manufacturers of farm machinery, implements, and related equipment requiring springs suited to the demands of agricultural operating environments.</p>
+            <h3>Application-Focused Approach</h3>
+            <p>Begin with the function of the spring and the conditions in which it will operate.</p>
           </div>
-
           <div class="wws-card reveal reveal-delay-2">
-            <h3>Garage Door System Manufacturers and Installers</h3>
-            <p>Companies producing or installing overhead garage door systems that depend on correctly specified torsion or extension springs for reliable counterbalance performance.</p>
+            <h3>Product Selection Support</h3>
+            <p>Discuss the required spring type, dimensions, materials, and performance characteristics.</p>
           </div>
-
           <div class="wws-card reveal reveal-delay-3">
-            <h3>Automotive and Commercial Vehicle Component Manufacturers</h3>
-            <p>Tier suppliers and component manufacturers requiring springs produced to consistent dimensional and force tolerances for integration into automotive or commercial vehicle assemblies.</p>
+            <h3>Custom Requirement Discussions</h3>
+            <p>Share your drawings, samples, or specifications when standard products do not meet your needs.</p>
           </div>
-
           <div class="wws-card reveal reveal-delay-4">
-            <h3>Industrial Door and Roller Shutter Manufacturers</h3>
-            <p>Manufacturers of industrial and commercial door systems, including roller shutters and high-cycle doors, requiring springs suited to demanding duty cycles.</p>
+            <h3>Industry-Oriented Solutions</h3>
+            <p>Explore spring requirements across agriculture, garage doors, automotive, industrial machinery, and other suitable applications.</p>
           </div>
-
           <div class="wws-card reveal reveal-delay-5">
-            <h3>Industrial Machinery and Equipment Manufacturers</h3>
-            <p>Machinery manufacturers whose applications fall outside standard spring catalogues and require custom or semi-custom spring specification and supply.</p>
+            <h3>Business-to-Business Engagement</h3>
+            <p>Discuss your requirements for OEM components, replacement parts, and production quantities.</p>
           </div>
-
-          <div class="wws-card reveal reveal-delay-6">
-            <h3>OEMs and Engineering Development Teams</h3>
-            <p>Original equipment manufacturers and engineering teams developing new products, revising existing designs, or sourcing replacement components for obsolete or discontinued parts.</p>
+          <div class="wws-card wws-card-cta reveal reveal-delay-6">
+            <a href="#contact" class="btn btn-primary">Talk to Our Team</a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ═══ ENQUIRY FORM ═══════════════════════════════════════════════════ -->
-    <section class="section-pad" id="enquiry-form">
+    <!-- ═══ SECTION 9: FAQ ════════════════════════════════════════════════ -->
+    <section class="section-pad" id="faq">
+      <div class="container faq-container">
+        <div class="section-header center reveal">
+          <span class="kicker">FAQ</span>
+          <h2>Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-list reveal">
+          <details class="faq-item" open>
+            <summary>How do I select the right spring for my application?</summary>
+            <p>Start with the spring's function, operating load, movement, available space, environment, and expected operating cycles. Drawings or samples can help with the evaluation.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can I request a custom spring?</summary>
+            <p>You can submit a custom requirement for review. Feasibility depends on the spring design, material, dimensions, production requirements, and manufacturing capabilities.</p>
+          </details>
+          <details class="faq-item">
+            <summary>What information should I provide when requesting a quotation?</summary>
+            <p>Provide the spring type, drawing or sample, dimensions, material requirements, quantity, intended application, and any specific performance requirements available.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can you help if I do not know the spring type?</summary>
+            <p>Yes. Describe the equipment, explain the spring's function, and share photographs or drawings of the existing component where possible.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ CONTACT ═══════════════════════════════════════════════════════ -->
+    <section class="section-pad" id="contact">
       <div class="container">
         <div class="form-layout">
           <div class="form-intro reveal">
-            <span class="kicker">Submit a Technical Enquiry</span>
-            <h2>Describe Your Application</h2>
-            <p>To discuss a spring requirement, share what you know about the application and we will take it from there. You do not need a complete specification to start the conversation.</p>
-            <p>A description of the function, the equipment type, and the general operating conditions is sufficient to begin a productive technical discussion. If you have a drawing, a sample specification, or measurements of an existing spring, include those details.</p>
-            <p>The more context you can share about load requirements, deflection range, environment, and operating cycle, the more specific our response can be.</p>
-
-            <div class="form-checklist" style="margin-top:1.25rem;">
-              <p class="form-checklist-title">Helpful information to include:</p>
-              <div class="form-checklist-items">
-                <div class="form-checklist-item">
-                  <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                  Your name, company, and industry or equipment type
-                </div>
-                <div class="form-checklist-item">
-                  <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                  The spring type, if known (compression, extension, torsion, double-torsion, or custom)
-                </div>
-                <div class="form-checklist-item">
-                  <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                  Any dimensional or force parameters you have available
-                </div>
-                <div class="form-checklist-item">
-                  <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                  Whether this is a new application, replacement component, or development programme
-                </div>
-              </div>
-            </div>
+            <span class="kicker">Contact</span>
+            <h2>Let's Discuss Your Spring Requirements</h2>
 
             <div class="form-contact-block" style="margin-top:1.5rem;">
-              <p class="form-contact-label">Direct contact</p>
+              <p class="form-contact-label">Email</p>
               <p class="form-contact-value">
                 <a href="mailto:bsplsales@balajisprings.com">bsplsales@balajisprings.com</a>
               </p>
@@ -1952,49 +2403,63 @@
 
           <div class="reveal reveal-delay-2">
             <div class="enquiry-form-box">
+              <h3 class="form-title">Tell Us About Your Requirement</h3>
+              <p class="form-desc">Complete the form below, and our team will get in touch to discuss your spring requirements.</p>
               <form id="contact-form" novalidate>
                 <div class="form-row">
                   <div class="form-field">
-                    <label for="cf-name">Name <span class="req" aria-hidden="true">*</span></label>
-                    <input type="text" id="cf-name" name="name" placeholder="Your name" required autocomplete="name">
+                    <label for="cf-name">Full Name <span class="req" aria-hidden="true">*</span></label>
+                    <input type="text" id="cf-name" name="name" placeholder="Enter your full name" required autocomplete="name">
                   </div>
                   <div class="form-field">
-                    <label for="cf-company">Company <span class="req" aria-hidden="true">*</span></label>
-                    <input type="text" id="cf-company" name="company" placeholder="Your company" required autocomplete="organization">
+                    <label for="cf-company">Company Name <span class="req" aria-hidden="true">*</span></label>
+                    <input type="text" id="cf-company" name="company" placeholder="Enter your company name" required autocomplete="organization">
                   </div>
                 </div>
 
                 <div class="form-row">
                   <div class="form-field">
-                    <label for="cf-email">Email <span class="req" aria-hidden="true">*</span></label>
-                    <input type="email" id="cf-email" name="email" placeholder="your@email.com" required autocomplete="email">
+                    <label for="cf-email">Business Email Address <span class="req" aria-hidden="true">*</span></label>
+                    <input type="email" id="cf-email" name="email" placeholder="Enter your business email" required autocomplete="email">
                   </div>
                   <div class="form-field">
-                    <label for="cf-phone">Phone</label>
-                    <input type="tel" id="cf-phone" name="phone" placeholder="Phone number (optional)" autocomplete="tel">
+                    <label for="cf-phone">Phone Number <span class="req" aria-hidden="true">*</span></label>
+                    <input type="tel" id="cf-phone" name="phone" placeholder="Enter your contact number" required autocomplete="tel">
                   </div>
                 </div>
 
-                <div class="form-field">
-                  <label for="cf-spring-type">Spring Type (if known)</label>
-                  <select id="cf-spring-type" name="spring_type">
-                    <option value="">— Select a type —</option>
-                    <option value="compression">Compression Springs</option>
-                    <option value="extension">Extension Springs</option>
-                    <option value="torsion">Torsion Springs</option>
-                    <option value="double-torsion">Double-Torsion Springs</option>
-                    <option value="custom">Custom Spring Development</option>
-                    <option value="unsure">Not sure — need guidance</option>
-                  </select>
-                </div>
-
-                <div class="form-field">
-                  <label for="cf-message">Application and Requirements <span class="req" aria-hidden="true">*</span></label>
-                  <textarea id="cf-message" name="message" rows="6" placeholder="Describe the application: what the spring does, the equipment type, the operating environment, any dimensional or force parameters you have, and whether this is for a new design, replacement, or development programme." required></textarea>
+                <div class="form-row">
+                  <div class="form-field">
+                    <label for="cf-industry">Industry <span class="req" aria-hidden="true">*</span></label>
+                    <select id="cf-industry" name="industry" required>
+                      <option value="">Select industry</option>
+                      <option>Agriculture &amp; Farm Equipment</option>
+                      <option>Garage Doors &amp; Door Systems</option>
+                      <option>Automotive &amp; Commercial Vehicles</option>
+                      <option>Industrial Doors &amp; Roller Shutters</option>
+                      <option>Industrial Machinery &amp; Equipment</option>
+                      <option>Electrical &amp; Electronic Equipment</option>
+                      <option>Furniture &amp; Consumer Products</option>
+                      <option>Other Industries</option>
+                    </select>
+                  </div>
+                  <div class="form-field">
+                    <label for="cf-spring-type">Spring Type</label>
+                    <select id="cf-spring-type" name="spring_type">
+                      <option value="">Select spring type</option>
+                      <option>Compression Springs</option>
+                      <option>Extension Springs</option>
+                      <option>Torsion Springs</option>
+                      <option>Double-Torsion Springs</option>
+                      <option>Custom Spring Requirement</option>
+                      <option>Not Sure — Need Assistance</option>
+                      <option>General Product Enquiry</option>
+                    </select>
+                  </div>
                 </div>
 
                 <div class="form-submit-row">
-                  <button type="submit" class="btn btn-primary" id="cf-submit">Submit a Technical Enquiry</button>
+                  <button type="submit" class="btn btn-primary" id="cf-submit">Submit Your Requirement</button>
                   <div class="form-status" id="cf-status" role="alert" aria-live="polite"></div>
                 </div>
               </form>
@@ -2004,39 +2469,8 @@
       </div>
     </section>
 
-    <!-- ═══ FOOTER CTA ════════════════════════════════════════════════════ -->
-    <section id="footer-cta">
-      <div class="footer-cta-inner">
-        <span class="kicker">Ready to Discuss Your Requirement?</span>
-        <div class="footer-cta-divider" aria-hidden="true"></div>
-        <h2>We Engage at Any Stage of Your Project</h2>
-        <p>Whether you are at the early stages of a design, working through a replacement sourcing problem, or developing a new product that includes spring components, we are happy to engage at whatever stage is useful. There is no requirement to have a finished specification before reaching out.</p>
-        <div class="footer-cta-actions">
-          <a href="#enquiry-form" class="btn btn-ghost">Get in Touch</a>
-          <a href="mailto:bsplsales@balajisprings.com" class="btn" style="background:rgba(255,255,255,0.15);color:#fff;border:1.5px solid rgba(255,255,255,0.25);">bsplsales@balajisprings.com</a>
-        </div>
-      </div>
-    </section>
-
   </main>
 
-  <!-- SHARED FOOTER placeholder — injected automatically by the system -->
-  <footer role="contentinfo" style="background:#1a1918;border-top:1px solid rgba(255,255,255,0.08);padding:2rem 1.5rem;text-align:center;">
-    <div style="max-width:1200px;margin:0 auto;display:flex;flex-direction:column;align-items:center;gap:1rem;">
-      <img
-        src="https://pvrcpiefixytcqxneunr.supabase.co/storage/v1/object/public/lpb-images/logos/balaji-springs.png"
-        alt="Balaji Springs"
-        style="height:32px;width:auto;object-fit:contain;opacity:0.75;"
-      >
-      <p style="font-size:0.8rem;color:rgba(245,244,242,0.4);max-width:60ch;">
-        Balaji Springs — precision spring solutions for manufacturers and OEMs across agriculture, automotive, garage doors, industrial machinery, and specialised applications.
-      </p>
-      <p style="font-size:0.78rem;color:rgba(245,244,242,0.3);">
-        <a href="mailto:bsplsales@balajisprings.com" style="color:rgba(245,244,242,0.5);text-decoration:none;" onmouseover="this.style.color='rgba(245,244,242,0.8)'" onmouseout="this.style.color='rgba(245,244,242,0.5)'">bsplsales@balajisprings.com</a>
-      </p>
-      <p style="font-size:0.72rem;color:rgba(245,244,242,0.22);">&copy; 2025 Balaji Springs. All rights reserved.</p>
-    </div>
-  </footer>
 
   <!-- MAIN SCRIPT -->
   <script>
@@ -2196,6 +2630,37 @@
     } catch (e) {}
   </script>
 
+  <!-- INDUSTRY TABS -->
+  <script>
+    (function () {
+      try {
+        var tabs = Array.prototype.slice.call(document.querySelectorAll('.ind-tab'));
+        if (!tabs.length) return;
+        function select(tab, focus) {
+          tabs.forEach(function (t) {
+            var on = t === tab;
+            t.setAttribute('aria-selected', on ? 'true' : 'false');
+            t.tabIndex = on ? 0 : -1;
+            var panel = document.getElementById(t.getAttribute('aria-controls'));
+            if (panel) panel.hidden = !on;
+          });
+          if (focus) tab.focus();
+        }
+        tabs.forEach(function (tab, i) {
+          tab.addEventListener('click', function () { select(tab, false); });
+          tab.addEventListener('keydown', function (e) {
+            var next = null;
+            if (e.key === 'ArrowRight') next = tabs[(i + 1) % tabs.length];
+            else if (e.key === 'ArrowLeft') next = tabs[(i - 1 + tabs.length) % tabs.length];
+            else if (e.key === 'Home') next = tabs[0];
+            else if (e.key === 'End') next = tabs[tabs.length - 1];
+            if (next) { e.preventDefault(); select(next, true); }
+          });
+        });
+      } catch (e) {}
+    })();
+  </script>
+
   <!-- CONTACT FORM SCRIPT (isolated — see OPERATING MODE) -->
   <script>
     (function () {
@@ -2228,11 +2693,11 @@
         const email = (form.querySelector('#cf-email') || {}).value || '';
         const phone = (form.querySelector('#cf-phone') || {}).value || '';
         const company = (form.querySelector('#cf-company') || {}).value || '';
+        const industry = (form.querySelector('#cf-industry') || {}).value || '';
         const springType = (form.querySelector('#cf-spring-type') || {}).value || '';
-        const message = (form.querySelector('#cf-message') || {}).value || '';
 
-        if (!name.trim() || !email.trim() || !message.trim() || !company.trim()) {
-          showStatus('error', 'Please fill in your name, company, email, and application description before submitting.');
+        if (!name.trim() || !company.trim() || !email.trim() || !phone.trim() || !industry) {
+          showStatus('error', 'Please fill in all required fields.');
           return;
         }
 
@@ -2245,9 +2710,7 @@
         submitBtn.disabled = true;
         submitBtn.textContent = 'Sending...';
 
-        const fullMessage = springType
-          ? 'Spring Type: ' + springType + '\n\n' + message
-          : message;
+        const fullMessage = 'Industry: ' + industry + (springType ? '\nSpring Type: ' + springType : '');
 
         try {
           const res = await fetch('https://studio.b2botix.ai/api/leads', {
@@ -2264,7 +2727,7 @@
           });
 
           if (res.ok) {
-            showStatus('success', 'Your enquiry has been received. We will review the details and respond with a consultative reply based on the information you have shared.');
+            showStatus('success', 'Thank you. Our team will get in touch to discuss your spring requirements.');
             form.reset();
           } else {
             let errMsg = 'There was a problem submitting your enquiry. Please try again or email us directly at bsplsales@balajisprings.com.';
@@ -2278,19 +2741,33 @@
           showStatus('error', 'Unable to send your enquiry at this time. Please email us directly at bsplsales@balajisprings.com.');
         } finally {
           submitBtn.disabled = false;
-          submitBtn.textContent = 'Submit a Technical Enquiry';
+          submitBtn.textContent = 'Submit Your Requirement';
         }
       });
     })();
   </script><footer id="footer">
   <style>
     #footer {
-      background: var(--brand-fg, #111111);
-      color: rgba(255, 255, 255, 0.75);
+      position: relative;
+      background: var(--canvas, #f8f7f6);
+      color: var(--text-secondary, #4a4846);
       font-family: var(--font-body, 'Inter', system-ui, sans-serif);
-      font-size: 0.875rem;
+      font-size: 0.9rem;
       line-height: 1.6;
-      padding: 64px 24px 32px;
+      padding: 72px 24px 0;
+      border-top: 1px solid var(--border, #e2e0de);
+      overflow: hidden;
+    }
+
+    /* Brand stripe: grey → red, echoing the logo */
+    #footer::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--brand-accent, #646263) 0%, var(--brand-accent, #646263) 55%, var(--brand-accent-2, #ee2024) 55%, var(--brand-accent-2, #ee2024) 100%);
     }
 
     #footer .footer-inner {
@@ -2300,45 +2777,57 @@
 
     #footer .footer-top {
       display: grid;
-      grid-template-columns: 1.4fr 1fr 1fr;
-      gap: 48px 40px;
-      padding-bottom: 48px;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      grid-template-columns: 1.5fr 1fr 1.3fr;
+      gap: 48px 56px;
+      padding-bottom: 56px;
     }
 
-    #footer .footer-brand {}
-
     #footer .footer-brand-logo {
-      height: 38px;
+      height: 56px;
       width: auto;
-      max-width: 160px;
+      max-width: 220px;
       object-fit: contain;
       display: block;
-      margin-bottom: 18px;
-      filter: brightness(0) invert(1);
-      opacity: 0.9;
+      margin-bottom: 22px;
     }
 
     #footer .footer-tagline {
-      font-size: 0.875rem;
-      color: rgba(255, 255, 255, 0.6);
-      line-height: 1.65;
-      max-width: 280px;
-      margin: 0 0 22px;
+      font-size: 0.9rem;
+      color: var(--text-secondary, #4a4846);
+      line-height: 1.7;
+      max-width: 360px;
+      margin: 0 0 24px;
     }
 
     #footer .footer-contact-item {
-      display: flex;
-      align-items: flex-start;
-      gap: 10px;
-      margin-bottom: 10px;
-      font-size: 0.85rem;
-      color: rgba(255, 255, 255, 0.65);
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      max-width: 100%;
+    }
+
+    #footer .footer-contact-icon-wrap {
+      width: 36px;
+      height: 36px;
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      background: rgba(238, 32, 36, 0.1);
+      color: var(--brand-accent-2, #ee2024);
+    }
+
+    #footer .footer-contact-icon {
+      width: 16px;
+      height: 16px;
     }
 
     #footer .footer-contact-item a {
-      color: rgba(255, 255, 255, 0.75);
+      font-weight: 600;
+      color: var(--text-primary, #111111);
       text-decoration: none;
+      word-break: break-word;
       transition: color 0.2s ease;
     }
 
@@ -2346,22 +2835,26 @@
       color: var(--brand-accent-2, #ee2024);
     }
 
-    #footer .footer-contact-icon {
-      width: 16px;
-      height: 16px;
-      flex-shrink: 0;
-      margin-top: 2px;
-      opacity: 0.5;
-    }
-
     #footer .footer-col-title {
+      position: relative;
       font-family: var(--font-display, 'Space Grotesk', system-ui, sans-serif);
-      font-size: 0.7rem;
+      font-size: 0.78rem;
       font-weight: 700;
       letter-spacing: 0.12em;
       text-transform: uppercase;
-      color: rgba(255, 255, 255, 0.35);
-      margin: 0 0 18px;
+      color: var(--text-primary, #111111);
+      margin: 0 0 22px;
+      padding-bottom: 12px;
+    }
+
+    #footer .footer-col-title::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 28px;
+      height: 2px;
+      background: var(--brand-accent-2, #ee2024);
     }
 
     #footer .footer-nav-list {
@@ -2370,84 +2863,121 @@
       padding: 0;
       display: flex;
       flex-direction: column;
-      gap: 10px;
+      gap: 12px;
     }
 
     #footer .footer-nav-list a {
-      font-size: 0.875rem;
-      color: rgba(255, 255, 255, 0.65);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.9rem;
+      color: var(--text-secondary, #4a4846);
       text-decoration: none;
-      transition: color 0.2s ease;
+      transition: color 0.2s ease, transform 0.2s ease;
+    }
+
+    #footer .footer-nav-list a::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      flex-shrink: 0;
+      border-top: 2px solid var(--border-strong, #c8c5c2);
+      border-right: 2px solid var(--border-strong, #c8c5c2);
+      transform: rotate(45deg);
+      transition: border-color 0.2s ease;
     }
 
     #footer .footer-nav-list a:hover {
       color: var(--brand-accent-2, #ee2024);
+      transform: translateX(3px);
+    }
+
+    #footer .footer-nav-list a:hover::before {
+      border-color: var(--brand-accent-2, #ee2024);
     }
 
     #footer .footer-enquiry-block {
-      padding: 24px;
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 28px;
+      background: var(--panel, #ffffff);
+      border: 1px solid var(--border, #e2e0de);
+      border-left: 4px solid var(--brand-accent-2, #ee2024);
       border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(17, 17, 17, 0.06);
     }
 
     #footer .footer-enquiry-block p {
-      font-size: 0.85rem;
-      color: rgba(255, 255, 255, 0.55);
-      margin: 0 0 14px;
-      line-height: 1.5;
+      font-size: 0.9rem;
+      color: var(--text-secondary, #4a4846);
+      margin: 0 0 20px;
+      line-height: 1.6;
     }
 
     #footer .footer-enquiry-btn {
-      display: inline-block;
-      padding: 10px 20px;
-      background: var(--brand-accent, #646263);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 22px;
+      background: var(--brand-accent-2, #ee2024);
       color: #ffffff;
       font-family: var(--font-body, 'Inter', system-ui, sans-serif);
-      font-size: 0.82rem;
+      font-size: 0.85rem;
       font-weight: 600;
-      letter-spacing: 0.03em;
+      letter-spacing: 0.02em;
       text-decoration: none;
-      border-radius: 7px;
-      transition: background 0.2s ease, transform 0.15s ease;
-      text-shadow: none;
+      border-radius: 8px;
+      transition: background 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
     }
 
     #footer .footer-enquiry-btn:hover {
-      background: var(--brand-accent-2, #ee2024);
+      background: var(--accent-2-hover, #c8181c);
       transform: translateY(-1px);
+      box-shadow: 0 6px 16px rgba(238, 32, 36, 0.28);
+    }
+
+    #footer .footer-enquiry-btn svg {
+      width: 16px;
+      height: 16px;
+      transition: transform 0.2s ease;
+    }
+
+    #footer .footer-enquiry-btn:hover svg {
+      transform: translateX(3px);
     }
 
     #footer .footer-bottom {
-      padding-top: 28px;
+      border-top: 1px solid var(--border, #e2e0de);
+      padding: 22px 0 26px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 16px;
+      gap: 12px 24px;
       flex-wrap: wrap;
     }
 
     #footer .footer-copy {
-      font-size: 0.78rem;
-      color: rgba(255, 255, 255, 0.35);
+      font-size: 0.8rem;
+      color: var(--text-muted, #7a7775);
       margin: 0;
     }
 
-    #footer .footer-made {
-      font-size: 0.78rem;
-      color: rgba(255, 255, 255, 0.25);
+    #footer .footer-since {
+      font-family: var(--font-display, 'Space Grotesk', system-ui, sans-serif);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text-muted, #7a7775);
+      margin: 0;
     }
 
-    #footer .footer-divider {
-      display: inline-block;
-      margin: 0 8px;
-      opacity: 0.3;
+    #footer .footer-since span {
+      color: var(--brand-accent-2, #ee2024);
     }
 
-    @media (max-width: 860px) {
+    @media (max-width: 960px) {
       #footer .footer-top {
         grid-template-columns: 1fr 1fr;
-        gap: 36px 28px;
+        gap: 44px 40px;
       }
 
       #footer .footer-brand {
@@ -2455,24 +2985,51 @@
       }
 
       #footer .footer-tagline {
-        max-width: 100%;
+        max-width: 560px;
       }
     }
 
-    @media (max-width: 560px) {
+    @media (max-width: 640px) {
       #footer {
-        padding: 48px 20px 28px;
+        padding: 56px 16px 0;
       }
 
       #footer .footer-top {
         grid-template-columns: 1fr;
-        gap: 32px;
+        gap: 36px;
+        padding-bottom: 40px;
+      }
+
+      #footer .footer-brand-logo {
+        height: 46px;
+      }
+
+      #footer .footer-nav-list {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px 16px;
+      }
+
+      #footer .footer-enquiry-block {
+        padding: 22px;
+      }
+
+      #footer .footer-enquiry-btn {
+        width: 100%;
+        justify-content: center;
       }
 
       #footer .footer-bottom {
         flex-direction: column;
-        align-items: flex-start;
-        gap: 8px;
+        align-items: center;
+        text-align: center;
+        gap: 6px;
+      }
+    }
+
+    @media (max-width: 380px) {
+      #footer .footer-nav-list {
+        grid-template-columns: 1fr;
       }
     }
   </style>
@@ -2483,19 +3040,21 @@
       <!-- Brand column -->
       <div class="footer-brand">
         <img
-          src="https://pvrcpiefixytcqxneunr.supabase.co/storage/v1/object/public/lpb-images/logos/balaji-springs.png"
+          src="assets/Balaji_Logo.webp"
           alt="Balaji Springs"
           class="footer-brand-logo"
           loading="lazy"
           decoding="async"
         />
         <p class="footer-tagline">
-          Precision-engineered springs for demanding industrial applications. Built to your specification, delivered with consistency.
+          Balaji Springs provides spring solutions tailored to application requirements, helping manufacturers find the right balance of performance, durability, and precision.
         </p>
         <div class="footer-contact-item">
-          <svg class="footer-contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
-          </svg>
+          <span class="footer-contact-icon-wrap">
+            <svg class="footer-contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
+            </svg>
+          </span>
           <a href="mailto:bsplsales@balajisprings.com">bsplsales@balajisprings.com</a>
         </div>
       </div>
@@ -2506,19 +3065,23 @@
         <ul class="footer-nav-list" role="list">
           <li><a href="#industries">Industries</a></li>
           <li><a href="#spring-types">Spring Types</a></li>
-          <li><a href="#approach">Our Approach</a></li>
-          <li><a href="#pain-points">Common Challenges</a></li>
-          <li><a href="#custom-requirements">Custom Requirements</a></li>
-          <li><a href="#who-we-serve">Who We Serve</a></li>
+          <li><a href="#engineering">Spring Engineering</a></li>
+          <li><a href="#custom-requirements">Custom Springs</a></li>
+          <li><a href="#quality">Manufacturing &amp; Quality</a></li>
+          <li><a href="#why-us">Why Balaji Springs</a></li>
+          <li><a href="#faq">FAQ</a></li>
         </ul>
       </div>
 
       <!-- Enquiry CTA -->
       <div class="footer-col">
-        <p class="footer-col-title">Get in Touch</p>
+        <p class="footer-col-title">Contact</p>
         <div class="footer-enquiry-block">
-          <p>Have a custom spring requirement? Tell us your specifications and we'll respond promptly.</p>
-          <a href="#enquiry-form" class="footer-enquiry-btn">Submit an Enquiry</a>
+          <p>Looking for a standard spring or a custom-engineered solution? Share your application requirements with our team.</p>
+          <a href="#contact" class="footer-enquiry-btn">
+            Discuss Your Spring Requirement
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
         </div>
       </div>
 
@@ -2528,7 +3091,7 @@
       <p class="footer-copy">
         &copy; <span id="footer-year"></span> Balaji Springs. All rights reserved.
       </p>
-      <span class="footer-made">Precision manufacturing, every order.</span>
+      <p class="footer-since">Robust Flexibility <span>Since 1967</span></p>
     </div>
   </div>
 
