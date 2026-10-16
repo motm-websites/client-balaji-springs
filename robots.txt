@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://balaji-springs.b2botix.ai/sitemap.xml
