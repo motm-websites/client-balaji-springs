@@ -1,0 +1,36 @@
+# Regenerates pseo-sitemap.xml whenever PSEO pages change on main; the deploy picks up the resulting commit.
+name: PSEO sitemap
+
+on:
+  push:
+    branches: [main]
+    paths: ["pseo-pages/**", "scripts/generate-pseo-sitemap.js"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pseo-sitemap
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # full history for per-page <lastmod>
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node scripts/generate-pseo-sitemap.js
+      - name: Commit if changed
+        run: |
+          git diff --quiet -- pseo-sitemap.xml && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add pseo-sitemap.xml
+          git commit -m "pseo: regenerate pseo-sitemap.xml"
+          git pull --rebase origin main
+          git push

@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://balajisprings.co.in/sitemap.xml
+Sitemap: https://balajisprings.co.in/pseo-sitemap.xml
