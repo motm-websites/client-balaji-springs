@@ -1,5 +1,8 @@
 <nav id="nav">
   <style>
+    html {
+      scroll-padding-top: 80px;
+    }
     #nav {
       position: fixed;
       top: 0;
@@ -239,14 +242,14 @@
     </a>
 
     <ul class="nav-links" role="list">
-      <li><a href="#industries">Industries</a></li>
-      <li><a href="#spring-types">Spring Types</a></li>
-      <li><a href="#engineering">Spring Engineering</a></li>
-      <li><a href="#custom-requirements">Custom Springs</a></li>
-      <li><a href="#quality">Quality</a></li>
-      <li><a href="#why-us">Why Us</a></li>
-      <li><a href="#faq">FAQ</a></li>
-      <li><a href="#contact" class="nav-cta">Request a Quote</a></li>
+      <li><a href="/#industries">Industries</a></li>
+      <li><a href="/#spring-types">Spring Types</a></li>
+      <li><a href="/#engineering">Spring Engineering</a></li>
+      <li><a href="/#custom-requirements">Custom Springs</a></li>
+      <li><a href="/#quality">Quality</a></li>
+      <li><a href="/#why-us">Why Us</a></li>
+      <li><a href="/#faq">FAQ</a></li>
+      <li><a href="/#contact" class="nav-cta">Request a Quote</a></li>
     </ul>
 
     <button
@@ -263,14 +266,14 @@
 
   <div class="nav-mobile-drawer" id="nav-mobile-menu" aria-hidden="true">
     <ul role="list">
-      <li><a href="#industries">Industries</a></li>
-      <li><a href="#spring-types">Spring Types</a></li>
-      <li><a href="#engineering">Spring Engineering</a></li>
-      <li><a href="#custom-requirements">Custom Springs</a></li>
-      <li><a href="#quality">Quality</a></li>
-      <li><a href="#why-us">Why Us</a></li>
-      <li><a href="#faq">FAQ</a></li>
-      <li><a href="#contact" class="nav-cta">Request a Quote</a></li>
+      <li><a href="/#industries">Industries</a></li>
+      <li><a href="/#spring-types">Spring Types</a></li>
+      <li><a href="/#engineering">Spring Engineering</a></li>
+      <li><a href="/#custom-requirements">Custom Springs</a></li>
+      <li><a href="/#quality">Quality</a></li>
+      <li><a href="/#why-us">Why Us</a></li>
+      <li><a href="/#faq">FAQ</a></li>
+      <li><a href="/#contact" class="nav-cta">Request a Quote</a></li>
     </ul>
   </div>
 
@@ -314,9 +317,11 @@
 
         // Smooth scroll for all in-page anchors
         nav.addEventListener('click', function (e) {
-          var a = e.target.closest('a[href^="#"]');
+          var a = e.target.closest('a[href^="#"], a[href^="/#"]');
           if (!a) return;
-          var target = document.querySelector(a.getAttribute('href'));
+          var hrefVal = a.getAttribute('href');
+          var hashIdx = hrefVal.indexOf('#');
+          var target = hashIdx === -1 ? null : document.getElementById(hrefVal.slice(hashIdx + 1));
           if (!target) return;
           e.preventDefault();
           var navHeight = nav.offsetHeight || 68;
