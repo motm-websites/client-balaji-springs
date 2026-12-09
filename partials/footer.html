@@ -442,9 +442,11 @@
         var footer = document.getElementById('footer');
         if (footer) {
           footer.addEventListener('click', function (e) {
-            var a = e.target.closest('a[href^="#"]');
+            var a = e.target.closest('a[href^="#"], a[href^="/#"]');
             if (!a) return;
-            var target = document.querySelector(a.getAttribute('href'));
+            var hrefVal = a.getAttribute('href');
+            var hashIdx = hrefVal.indexOf('#');
+            var target = hashIdx === -1 ? null : document.getElementById(hrefVal.slice(hashIdx + 1));
             if (!target) return;
             e.preventDefault();
             var nav = document.getElementById('nav');
