@@ -1,0 +1,48 @@
+/* Shared additions for all pages. Guide base styles are in pseo.css. */
+.bs-crumbs{font-size:.85rem;line-height:1.5;margin:0 0 .75rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#5f5c5a}
+.bs-crumbs a,.pseo-generated-content .bs-crumbs a:not(.x):not(.y){color:#5f5c5a;text-decoration:none}
+.bs-crumbs a:hover{text-decoration:underline}
+.bs-updated,.pseo-generated-content p.bs-updated{font-size:.88rem;color:#5f5c5a;margin:.25rem 0 0}
+.pseo-generated-content .bs-safety{border-left:4px solid #ee2024;background:rgba(238,32,36,.07);padding:.9rem 1.1rem;font-weight:600}
+.pseo-generated-content .bs-related{margin-top:3rem}
+.bs-cta-actions,.pseo-generated-content p.bs-cta-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:.75rem;margin:1rem 0 0}
+.pseo-generated-content .bs-cta-actions .pseo-cta-button{margin-top:0}
+.pseo-cta-button.bs-cta-wa,.pseo-generated-content .pseo-cta-button.bs-cta-wa{background:#0b7a4b;color:#fff}
+.bs-guides .pseo-cta-button{display:inline-block;padding:.7rem 1.6rem;border-radius:999px;background:#d3161a;color:#fff;text-decoration:none;font-weight:600}
+.bs-wa-float{position:fixed;right:16px;bottom:16px;z-index:900;width:54px;height:54px;border-radius:50%;background:#0b7a4b;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.25);transition:opacity .2s}
+.bs-wa-float svg{width:30px;height:30px;fill:currentColor}
+.bs-wa-float:hover{background:#095f3a}
+.bs-wa-float:focus-visible{outline:3px solid #111;outline-offset:3px}
+.bs-wa-float.bs-hide{opacity:0;visibility:hidden}
+/* guides page */
+.bs-guides{padding:7rem 0 0;font-family:Inter,system-ui,sans-serif;color:#111}
+.bs-wrap{max-width:1200px;margin:0 auto;padding:0 1.5rem 4rem}
+.bs-guides h1{font-size:clamp(1.9rem,4.5vw,2.9rem);margin:0 0 1rem}
+.bs-intro{font-size:1.08rem;color:#4a4846;margin:0 0 1.75rem}
+.bs-search label{display:block;font-weight:600;margin-bottom:.4rem}
+.bs-search input{width:100%;max-width:460px;font:inherit;padding:.75rem 1rem;border:1px solid #8a8785;border-radius:8px;background:#fff}
+.bs-cards{list-style:none;margin:1.25rem 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:1.1rem}
+.bs-card{background:#fff;border:1px solid #e2e0de;border-radius:10px;padding:1.25rem;display:flex;flex-direction:column}
+.bs-card[hidden]{display:none}
+.bs-card h2{font-size:1.08rem;line-height:1.35;letter-spacing:0;margin:0 0 .5rem}
+.bs-card a:hover{color:#d3161a;text-decoration:underline}
+.bs-card p{font-size:.92rem;color:#4a4846;margin:0}
+.bs-card .bs-updated{margin-top:auto;padding-top:.75rem;font-size:.82rem}
+.bs-band{background:#1a1918;color:#fff;text-align:center;padding:3.5rem 1.5rem}
+.bs-band h2{margin:0 0 .75rem}
+.bs-band p{margin-left:auto;margin-right:auto}
+/* homepage */
+.bs-guide-cols{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem}
+.bs-guide-cols h3{margin-bottom:.9rem}
+.bs-links{list-style:none;margin:0 0 1.25rem;padding:0}
+.bs-links li{border-bottom:1px solid #e2e0de}
+.bs-links a{display:block;padding:.7rem 0;font-weight:500}
+.bs-links a:hover,.bs-more:hover{color:#d3161a}
+.bs-more{display:inline-block;margin-top:.9rem;font-size:.92rem;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.st-body .bs-more{margin-top:.35rem}
+.ind-panel .bs-more{margin-left:1rem}
+.bs-form-wa{font-size:.92rem;margin:1rem 0 0}
+.bs-form-wa a,.form-status a{font-weight:600;text-decoration:underline}
+.bs-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+@media (max-width:760px){.bs-guide-cols{grid-template-columns:1fr;gap:1.5rem}.ind-panel .bs-more{display:block;margin-left:0}}
+#footer .footer-contact-item + .footer-contact-item{margin-top:.6rem}

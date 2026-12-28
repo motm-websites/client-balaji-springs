@@ -2800,10 +2800,16 @@ OEM spring manufacturer in India">
                   <textarea id="cf-message" name="additional_requirements" placeholder="Share any additional requirements or details"></textarea>
                 </div>
 
+                <div class="bs-hp" aria-hidden="true">
+                  <label for="cf-website">Leave this field empty</label>
+                  <input type="text" id="cf-website" name="website" tabindex="-1" autocomplete="off">
+                </div>
+
                 <div class="form-submit-row">
                   <button type="submit" class="btn btn-primary" id="cf-submit">Request a Quote</button>
                   <div class="form-status" id="cf-status" role="alert" aria-live="polite"></div>
                 </div>
+                <p class="bs-form-wa">Have a drawing? <a href="https://wa.me/918484932492?text=Hello%2C%20I%20have%20a%20spring%20requirement." target="_blank" rel="noopener">Send it to us on WhatsApp.</a></p>
               </form>
             </div>
           </div>
@@ -3052,8 +3058,18 @@ OEM spring manufacturer in India">
           return;
         }
 
+        const thanks = 'Thank you. Our team will get in touch to discuss your spring requirements.';
+        // Hidden field: only bots fill it. Nothing is sent and nothing is counted.
+        if ((form.querySelector('#cf-website') || {}).value) {
+          showStatus('success', thanks);
+          form.reset();
+          return;
+        }
+
         submitBtn.disabled = true;
         submitBtn.textContent = 'Sending...';
+        const abort = new AbortController();
+        const timer = setTimeout(function () { abort.abort(); }, 15000);
 
         const fullMessage = 'Industry: ' + industry + (springType ? '\nSpring Type: ' + springType : '')
           + (country ? '\nCountry: ' + country : '')
@@ -3064,6 +3080,7 @@ OEM spring manufacturer in India">
           const res = await fetch('https://studio.forgegrowth.agency/api/leads', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
+            signal: abort.signal,
             body: JSON.stringify({
               projectId: PROJECT_ID,
               name: name.trim(),
@@ -3074,20 +3091,20 @@ OEM spring manufacturer in India">
             })
           });
 
-          if (res.ok) {
-            showStatus('success', 'Thank you. Our team will get in touch to discuss your spring requirements.');
-            form.reset();
-          } else {
-            let errMsg = 'There was a problem submitting your enquiry. Please try again or email us directly at bsplsales@balajisprings.com.';
-            try {
-              const data = await res.json();
-              if (data && data.error) errMsg = data.error;
-            } catch (_) {}
-            showStatus('error', errMsg);
-          }
+          if (!res.ok) throw new Error('not accepted');
+          showStatus('success', thanks);
+          form.reset();
+          if (typeof window.gtag === 'function') window.gtag('event', 'generate_lead', { form_id: 'enquiry_form', page_path: location.pathname });
         } catch (err) {
-          showStatus('error', 'Unable to send your enquiry at this time. Please email us directly at bsplsales@balajisprings.com.');
+          showStatus('error', 'We could not send your enquiry right now. Please message us on ');
+          const link = document.createElement('a');
+          link.href = 'https://wa.me/918484932492?text=Hello%2C%20I%20have%20a%20spring%20requirement.';
+          link.target = '_blank';
+          link.rel = 'noopener';
+          link.textContent = 'WhatsApp';
+          statusEl.append(link, '.');
         } finally {
+          clearTimeout(timer);
           submitBtn.disabled = false;
           submitBtn.textContent = 'Request a Quote';
         }
