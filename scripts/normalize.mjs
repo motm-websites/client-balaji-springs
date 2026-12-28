@@ -7,6 +7,16 @@ const md5 = (s) => createHash('md5').update(s).digest('hex');
 // The inline CSS blocks the pSEO tool puts in every guide. All of them are in /assets/pseo.css.
 const KNOWN_CSS = new Set(JSON.parse(read('scripts/known-css.json')));
 
+// The pSEO tool repeats the figures of a chart three times: in the picture, its hidden title and a hidden table.
+// Keep one heading, one visible table and the source line.
+function cleanChart(fig) {
+  const table = (fig.match(/<table[^>]*>([\s\S]*?)<\/table>/) || [])[1];
+  if (!table) return fig;
+  const heading = (fig.match(/<caption>([\s\S]*?)<\/caption>/) || [, 'Key figures at a glance'])[1];
+  const source = (fig.match(/<figcaption[^>]*>([\s\S]*?)<\/figcaption>/) || [])[1];
+  return `<h3>${heading}</h3>\n<table>${table.replace(/<caption>[\s\S]*?<\/caption>/, '')}</table>${source ? `\n<p>${source}</p>` : ''}\n`;
+}
+
 export function normalizeGuide(html, slug) {
   const g = parseGuide(html, slug);
   let end = html.search(/<\/head>/i);
@@ -54,7 +64,8 @@ export function normalizeGuide(html, slug) {
     .replace(/<a\b[^>]*class="pseo-floating-cta[^>]*>[\s\S]*?<\/a>/g, '')
     .replace(/<div class="pseo-resource-cta">[\s\S]*?<\/div>/g, '')
     .replace(/<section class="pseo-related-pages">[\s\S]*?<\/section>\s*/g, '')
-    .replace(/href="#contact"/g, 'href="/#contact"');
+    .replace(/href="#contact"/g, 'href="/#contact"')
+    .replace(/<figure class="pseo-figure pseo-chart"[\s\S]*?<\/figure>/g, cleanChart);
   const day = indiaDate(modified);
   main = main.replace(/<h1[^>]*>[\s\S]*?<\/h1>/, (h1) => `<nav class="bs-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">›</span> <a href="/pseo-pages/">Guides</a> <span aria-hidden="true">›</span> <span aria-current="page">${esc(g.short)}</span></nav>
     ${h1}
