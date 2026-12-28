@@ -1,0 +1,41 @@
+# Checks new guides, brings them to the site standard and rebuilds lists, sitemaps and llms.txt.
+# Pushes made with GITHUB_TOKEN do not start workflows, so the commit below cannot cause a loop.
+name: Site Pipeline
+
+on:
+  push:
+    branches: [main]
+    paths: ["pseo-pages/**", "partials/**", "assets/**", "index.html", "scripts/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: site-pipeline
+  cancel-in-progress: false
+
+jobs:
+  pipeline:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0 # the guard reads the full history
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node scripts/guard.mjs
+      - run: node scripts/normalize.mjs
+      - run: node scripts/build.mjs
+      - name: Commit if changed
+        run: |
+          git add -A
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git commit -m "site: run pipeline"
+          git pull --rebase origin main
+          git push origin HEAD:main
