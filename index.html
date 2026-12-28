@@ -16,6 +16,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <!-- TODO-CLIENT: which LinkedIn page is correct: balaji-springs-p-ltd or balaji-springs-pvt-ltd? -->
   <!-- site-schema:start -->
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://balajisprings.co.in/#organization","name":"Balaji Springs","alternateName":"Balaji Springs Guides","url":"https://balajisprings.co.in/","logo":"https://balajisprings.co.in/assets/Balaji_Logo.webp","foundingDate":"1967","email":"bsplsales@balajisprings.com","sameAs":["https://www.linkedin.com/company/balaji-springs-p-ltd/","https://www.facebook.com/people/Balaji-Springs/61595204947196/","https://x.com/Balajisprings"]},{"@type":"WebSite","@id":"https://balajisprings.co.in/#website","name":"Balaji Springs Guides","url":"https://balajisprings.co.in/","publisher":{"@id":"https://balajisprings.co.in/#organization"}}]}</script>
 <!-- site-schema:end -->
 <link rel="canonical" href="https://balajisprings.co.in/">
 
@@ -29,11 +30,11 @@ OEM spring manufacturer in India">
 
 
  <!-- Balaji Springs Favicon -->
-<link rel="icon" href="assets/favicon.ico" sizes="16x16 32x32 48x48">
-<link rel="icon" type="image/png" sizes="512x512" href="assets/balaji-springs-favicon-512x512.png">  
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" sizes="512x512" href="/assets/balaji-springs-favicon-512x512.png">  
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
 <!-- lpb-head:start — edit partials/head.html, not this block -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <!-- Google tag (gtag.js) -->
@@ -45,6 +46,8 @@ OEM spring manufacturer in India">
 
   gtag('config', 'G-9QQGJND1RY');
 </script>
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
 <!-- lpb-head:end -->
 
 
@@ -1596,6 +1599,9 @@ OEM spring manufacturer in India">
 <!-- lpb-header:start — edit partials/header.html, not this block -->
 <nav id="nav">
   <style>
+    html {
+      scroll-padding-top: 80px;
+    }
     #nav {
       position: fixed;
       top: 0;
@@ -1827,7 +1833,9 @@ OEM spring manufacturer in India">
   <div class="nav-inner">
     <a href="/" class="nav-logo-wrap" aria-label="Balaji Springs — home">
       <img
-        src="assets/Balaji_Logo.webp"
+        src="/assets/Balaji_Logo.webp"
+        width="600"
+        height="200"
         alt="Balaji Springs"
         loading="eager"
         decoding="async"
@@ -1835,14 +1843,15 @@ OEM spring manufacturer in India">
     </a>
 
     <ul class="nav-links" role="list">
-      <li><a href="#industries">Industries</a></li>
-      <li><a href="#spring-types">Spring Types</a></li>
-      <li><a href="#engineering">Spring Engineering</a></li>
-      <li><a href="#custom-requirements">Custom Springs</a></li>
-      <li><a href="#quality">Quality</a></li>
-      <li><a href="#why-us">Why Us</a></li>
-      <li><a href="#faq">FAQ</a></li>
-      <li><a href="#contact" class="nav-cta">Request a Quote</a></li>
+      <li><a href="/#industries">Industries</a></li>
+      <li><a href="/#spring-types">Spring Types</a></li>
+      <li><a href="/#engineering">Spring Engineering</a></li>
+      <li><a href="/#custom-requirements">Custom Springs</a></li>
+      <li><a href="/#quality">Quality</a></li>
+      <li><a href="/#why-us">Why Us</a></li>
+      <li><a href="/pseo-pages/">Guides</a></li>
+      <li><a href="/#faq">FAQ</a></li>
+      <li><a href="/#contact" class="nav-cta">Request a Quote</a></li>
     </ul>
 
     <button
@@ -1859,14 +1868,15 @@ OEM spring manufacturer in India">
 
   <div class="nav-mobile-drawer" id="nav-mobile-menu" aria-hidden="true">
     <ul role="list">
-      <li><a href="#industries">Industries</a></li>
-      <li><a href="#spring-types">Spring Types</a></li>
-      <li><a href="#engineering">Spring Engineering</a></li>
-      <li><a href="#custom-requirements">Custom Springs</a></li>
-      <li><a href="#quality">Quality</a></li>
-      <li><a href="#why-us">Why Us</a></li>
-      <li><a href="#faq">FAQ</a></li>
-      <li><a href="#contact" class="nav-cta">Request a Quote</a></li>
+      <li><a href="/#industries">Industries</a></li>
+      <li><a href="/#spring-types">Spring Types</a></li>
+      <li><a href="/#engineering">Spring Engineering</a></li>
+      <li><a href="/#custom-requirements">Custom Springs</a></li>
+      <li><a href="/#quality">Quality</a></li>
+      <li><a href="/#why-us">Why Us</a></li>
+      <li><a href="/pseo-pages/">Guides</a></li>
+      <li><a href="/#faq">FAQ</a></li>
+      <li><a href="/#contact" class="nav-cta">Request a Quote</a></li>
     </ul>
   </div>
 
@@ -1910,9 +1920,11 @@ OEM spring manufacturer in India">
 
         // Smooth scroll for all in-page anchors
         nav.addEventListener('click', function (e) {
-          var a = e.target.closest('a[href^="#"]');
+          var a = e.target.closest('a[href^="#"], a[href^="/#"]');
           if (!a) return;
-          var target = document.querySelector(a.getAttribute('href'));
+          var hrefVal = a.getAttribute('href');
+          var hashIdx = hrefVal.indexOf('#');
+          var target = hashIdx === -1 ? null : document.getElementById(hrefVal.slice(hashIdx + 1));
           if (!target) return;
           e.preventDefault();
           var navHeight = nav.offsetHeight || 68;
@@ -2322,7 +2334,7 @@ OEM spring manufacturer in India">
         <div class="st-grid">
           <article class="st-card reveal reveal-delay-1">
             <div class="st-media st-media--compression">
-              <img src="assets/compression spring.webp" alt="Compression spring being formed on a spring coiling machine" width="2000" height="1333" loading="lazy">
+              <img src="/assets/compression spring.webp" alt="Black, red and yellow compression springs" width="550" height="542" loading="lazy">
               <span class="st-num">01</span>
             </div>
             <div class="st-body">
@@ -2345,7 +2357,7 @@ OEM spring manufacturer in India">
 
           <article class="st-card reveal reveal-delay-2">
             <div class="st-media st-media--extension">
-              <img src="assets/Tension Springs.JPG.webp" alt="Extension spring with hook ends at both sides" width="2100" height="1500" loading="lazy">
+              <img src="/assets/Tension Springs.JPG.webp" alt="Black extension spring with a hook at each end" width="1100" height="786" loading="lazy">
               <span class="st-num">02</span>
             </div>
             <div class="st-body">
@@ -2368,7 +2380,7 @@ OEM spring manufacturer in India">
 
           <article class="st-card reveal reveal-delay-3">
             <div class="st-media st-media--torsion">
-              <img src="assets\Torsen-spring-new.webp" alt="Hand grippers using coiled torsion springs" width="2000" height="1333" loading="lazy">
+              <!-- TODO-CLIENT: is this a real photo of yours? (Torsen-spring-new.webp) --><img src="/assets/Torsen-spring-new.webp" alt="Coiled steel spring with a ring at each end" width="1100" height="733" loading="lazy">
               <span class="st-num">03</span>
             </div>
             <div class="st-body">
@@ -2391,7 +2403,7 @@ OEM spring manufacturer in India">
 
           <article class="st-card reveal reveal-delay-4">
             <div class="st-media st-media--double">
-              <img src="assets\Double-torsen-spring-new.webp" alt="Double-torsion spring with two coiled sections" width="780" height="585" loading="lazy">
+              <img src="/assets/Double-torsen-spring-new.webp" alt="Coated double-torsion springs with two coils and long straight legs" width="780" height="585" loading="lazy">
               <span class="st-num">04</span>
             </div>
             <div class="st-body">
@@ -2414,7 +2426,7 @@ OEM spring manufacturer in India">
 
           <article class="st-card reveal reveal-delay-5">
             <div class="st-media st-media--agri">
-              <img src="assets\Agri-spring-new.webp" alt="Painted agricultural springs with hook ends in green, blue, yellow and red" width="5616" height="3744" loading="lazy">
+              <!-- TODO-CLIENT: is this a real photo of yours? (Agri-spring-new.webp) --><img src="/assets/Agri-spring-new.webp" alt="Coil springs mounted on a blue farm implement" width="1100" height="1027" loading="lazy">
               <span class="st-num">05</span>
             </div>
             <div class="st-body">
@@ -2437,7 +2449,7 @@ OEM spring manufacturer in India">
 
           <article class="st-card reveal reveal-delay-6">
             <div class="st-media st-media--brake">
-              <img src="assets/Break Springs.JPG.webp" alt="Assorted brake springs with hook ends in black, zinc and red finishes" width="6240" height="4160" loading="lazy">
+              <img src="/assets/Break Springs.JPG.webp" alt="Assorted brake springs with hook ends in different finishes" width="1100" height="733" loading="lazy">
               <span class="st-num">06</span>
             </div>
             <div class="st-body">
@@ -2534,10 +2546,10 @@ OEM spring manufacturer in India">
       <div class="container">
         <div class="custom-layout">
           <div class="custom-image-col reveal">
-            <img
-              src="assets/Company Image one.JPG.webp"
-              alt="Engineer's hands holding a precision spring beside a dimensional drawing, with callipers on a workshop desk"
-              width="1920" height="1080"
+            <!-- TODO-CLIENT: is this a real photo of yours? (Company Image one.JPG.webp) --><img
+              src="/assets/Company Image one.JPG.webp"
+              alt="Rollers of a spring coiling machine, black and white photo"
+              width="1200" height="800"
               loading="lazy"
             >
           </div>
@@ -2594,10 +2606,10 @@ OEM spring manufacturer in India">
       <div class="container">
         <div class="split-band">
           <div class="split-image-col reveal">
-            <img
-              src="assets/industries-manufacturing-floor.jpg"
-              alt="Spring manufacturing floor"
-              width="1200" height="900"
+            <!-- TODO-CLIENT: is this a real photo of yours? (industries-manufacturing-floor.jpg) --><img
+              src="/assets/industries-manufacturing-floor.jpg"
+              alt="Factory floor with machines"
+              width="1376" height="768"
               loading="lazy"
             >
           </div>
@@ -2650,10 +2662,10 @@ OEM spring manufacturer in India">
         </div>
 
         <div class="wws-image-band reveal">
-          <img
-            src="assets/who-we-serve-team.jpg"
-            alt="Production line inside a manufacturing facility"
-            width="1920" height="1080"
+          <!-- TODO-CLIENT: is this a real photo of yours? (who-we-serve-team.jpg) --><img
+            src="/assets/who-we-serve-team.jpg"
+            alt="Production line inside a factory"
+            width="1376" height="768"
             loading="lazy"
           >
           <div class="wws-image-band-scrim" aria-hidden="true"></div>
@@ -2698,6 +2710,14 @@ OEM spring manufacturer in India">
           <div>
             <h3>Latest guides</h3>
           <!-- latest-guides:start -->
+          <ul class="bs-links">
+            <li><a href="/pseo-pages/custom-compression-springs-for-oem-equipment-makers.html">Custom Compression Springs for OEM Makers</a></li>
+            <li><a href="/pseo-pages/extension-springs-for-door-and-shutter-manufacturers.html">Extension Springs for Door and Shutter OEMs</a></li>
+            <li><a href="/pseo-pages/custom-springs-for-electrical-and-electronic-equipment-manufacturers.html">Springs for Electrical and Electronic OEMs</a></li>
+            <li><a href="/pseo-pages/oem-spring-supplier-for-tractor-and-farm-machinery-makers.html">Springs for Tractor and Farm Machinery OEMs</a></li>
+            <li><a href="/pseo-pages/best-spring-manufacturers-in-india.html">Best Spring Manufacturers in India</a></li>
+            <li><a href="/pseo-pages/automotive-spring-supplier-from-india-for-tier-1-manufacturers.html">Automotive Springs from India for Tier-1s</a></li>
+          </ul>
           <!-- latest-guides:end -->
             <a class="bs-more" href="/pseo-pages/">See all guides</a>
           </div>
@@ -2761,7 +2781,7 @@ OEM spring manufacturer in India">
             </div>
 
             <div class="form-intro-photo">
-              <img src="assets/Company Image Two.JPG.webp" alt="Balaji Springs team in a requirement discussion meeting" width="6240" height="4160" loading="lazy">
+              <!-- TODO-CLIENT: is this a real photo of yours? (Company Image Two.JPG.webp) --><img src="/assets/Company Image Two.JPG.webp" alt="People in a meeting around a table" width="1200" height="800" loading="lazy">
             </div>
           </div>
 
@@ -3520,7 +3540,9 @@ OEM spring manufacturer in India">
       <!-- Brand column -->
       <div class="footer-brand">
         <img
-          src="assets/Balaji_Logo.webp"
+          src="/assets/Balaji_Logo.webp"
+          width="600"
+          height="200"
           alt="Balaji Springs"
           class="footer-brand-logo"
           loading="lazy"
@@ -3537,6 +3559,12 @@ OEM spring manufacturer in India">
           </span>
           <a href="mailto:bsplsales@balajisprings.com">bsplsales@balajisprings.com</a>
         </div>
+        <div class="footer-contact-item">
+          <span class="footer-contact-icon-wrap">
+            <svg class="footer-contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg>
+          </span>
+          <a href="https://wa.me/918484932492?text=Hello%2C%20I%20have%20a%20spring%20requirement." target="_blank" rel="noopener">Message us on WhatsApp</a>
+        </div>
         <div class="footer-social-block">
           <p class="footer-social-title">Connect with us</p>
           <ul class="footer-social" role="list">
@@ -3551,13 +3579,14 @@ OEM spring manufacturer in India">
       <div class="footer-col">
         <p class="footer-col-title">Explore</p>
         <ul class="footer-nav-list" role="list">
-          <li><a href="#industries">Industries</a></li>
-          <li><a href="#spring-types">Spring Types</a></li>
-          <li><a href="#engineering">Spring Engineering</a></li>
-          <li><a href="#custom-requirements">Custom Springs</a></li>
-          <li><a href="#quality">Manufacturing &amp; Quality</a></li>
-          <li><a href="#why-us">Why Balaji Springs</a></li>
-          <li><a href="#faq">FAQ</a></li>
+          <li><a href="/#industries">Industries</a></li>
+          <li><a href="/#spring-types">Spring Types</a></li>
+          <li><a href="/#engineering">Spring Engineering</a></li>
+          <li><a href="/#custom-requirements">Custom Springs</a></li>
+          <li><a href="/#quality">Manufacturing &amp; Quality</a></li>
+          <li><a href="/#why-us">Why Balaji Springs</a></li>
+          <li><a href="/pseo-pages/">Guides</a></li>
+          <li><a href="/#faq">FAQ</a></li>
         </ul>
       </div>
 
@@ -3566,7 +3595,7 @@ OEM spring manufacturer in India">
         <p class="footer-col-title">Contact</p>
         <div class="footer-enquiry-block">
           <p>Looking for a standard spring or a custom-engineered solution? Share your application requirements with our team.</p>
-          <a href="#contact" class="footer-enquiry-btn">
+          <a href="/#contact" class="footer-enquiry-btn">
             Request a Quote
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
           </a>
@@ -3577,8 +3606,9 @@ OEM spring manufacturer in India">
 
     <div class="footer-bottom">
       <p class="footer-copy">
-        &copy; <span id="footer-year"></span> Balaji Springs. All rights reserved.
+        &copy; 2026 Balaji Springs. All rights reserved.
       </p>
+      <p class="footer-since">Balaji Springs Guides – by Balaji Springs</p>
       <p class="footer-since">Robust Flexibility <span>Since 1967</span></p>
     </div>
   </div>
@@ -3586,16 +3616,15 @@ OEM spring manufacturer in India">
   <script>
     (function () {
       try {
-        var yearEl = document.getElementById('footer-year');
-        if (yearEl) yearEl.textContent = new Date().getFullYear();
-
         // Smooth scroll for footer anchor links
         var footer = document.getElementById('footer');
         if (footer) {
           footer.addEventListener('click', function (e) {
-            var a = e.target.closest('a[href^="#"]');
+            var a = e.target.closest('a[href^="#"], a[href^="/#"]');
             if (!a) return;
-            var target = document.querySelector(a.getAttribute('href'));
+            var hrefVal = a.getAttribute('href');
+            var hashIdx = hrefVal.indexOf('#');
+            var target = hashIdx === -1 ? null : document.getElementById(hrefVal.slice(hashIdx + 1));
             if (!target) return;
             e.preventDefault();
             var nav = document.getElementById('nav');
@@ -3607,6 +3636,7 @@ OEM spring manufacturer in India">
       } catch (e) {}
     })();
   </script>
+  <a class="bs-wa-float" href="https://wa.me/918484932492?text=Hello%2C%20I%20have%20a%20spring%20requirement." target="_blank" rel="noopener" aria-label="Message Balaji Springs on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.2l-.9 1.1c-.2.2-.3.2-.6.1-1.700-.8-2.900-1.500-4-3.400-.3-.5.300-.5.800-1.500.1-.2 0-.4 0-.5l-.9-2.200c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-1 1-1.300 2.500-.4 4.100 1.600 2.900 3.700 4.900 6.900 6 1.900.7 2.900.5 3.900-.4.6-.5.900-1.300.8-1.700-.1-.3-.3-.4-.8-.7zM12 2a10 10 0 0 0-8.600 15.100L2 22l5-1.300A10 10 0 1 0 12 2zm0 18.200c-1.500 0-3-.4-4.300-1.200l-.3-.2-3 .8.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.200z"/></svg></a>
 </footer>
 <!-- lpb-footer:end -->
 </body>
