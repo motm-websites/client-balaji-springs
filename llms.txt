@@ -10,6 +10,7 @@
 
 ## Guides
 
+- [How to prevent premature spring failure](https://balajisprings.co.in/pseo-pages/how-to-prevent-premature-spring-failure.html): Learn how to prevent premature spring failure through sound design, material selection, installation, inspection, and maintenance.
 - [Why do springs fail prematurely: Causes and Prevention](https://balajisprings.co.in/pseo-pages/why-do-springs-fail-prematurely.html): Learn why do springs fail prematurely, how to investigate fatigue, overload and corrosion, and what can help prevent early failure.
 - [How to improve spring fatigue life: Practical Guide](https://balajisprings.co.in/pseo-pages/how-to-improve-spring-fatigue-life.html): Learn how to improve spring fatigue life through stress control, material selection, surface treatments, corrosion protection, and testing.
 - [What is shot peening in spring manufacturing](https://balajisprings.co.in/pseo-pages/what-is-shot-peening-in-spring-manufacturing.html): Learn what is shot peening in spring manufacturing, how it may improve fatigue resistance, and which process controls buyers should specify.
