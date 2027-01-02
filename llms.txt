@@ -10,6 +10,7 @@
 
 ## Guides
 
+- [How to measure a spring for reordering](https://balajisprings.co.in/pseo-pages/how-to-measure-a-spring-for-reordering.html): Learn how to measure a spring for reordering, including compression, extension and torsion spring dimensions, end styles and operating requirements.
 - [How to avoid dimension mistakes when ordering custom springs](https://balajisprings.co.in/pseo-pages/how-to-avoid-dimension-mistakes-when-ordering-custom-springs.html): Learn how to avoid dimension mistakes when ordering custom springs with measurement, tolerance, drawing, and final order checks.
 - [domestic vs imported springs for Indian OEMs](https://balajisprings.co.in/pseo-pages/domestic-vs-imported-springs-for-indian-oems.html): Compare domestic vs imported springs for Indian OEMs on landed cost, quality, lead times, customization and supply risk.
 - [Garage door spring selection guide](https://balajisprings.co.in/pseo-pages/garage-door-spring-selection-guide.html): Use this garage door spring selection guide to compare spring types, identify key measurements, and discuss a safe replacement with a technician.
